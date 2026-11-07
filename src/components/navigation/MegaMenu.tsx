@@ -6,6 +6,7 @@ import { useNavigation, GLOBAL_NAV_ITEMS } from '../../context/NavigationContext
 import { useCursor } from '../../context/CursorContext';
 import { Eyebrow } from '../ui/Typography';
 import { Button } from '../ui/Button';
+import { useSmoothScroll } from '../../context/SmoothScrollContext';
 
 export const MegaMenu: React.FC = () => {
   const { isMegaMenuOpen, toggleMegaMenu, openEnquiryDrawer, setActiveNavId } = useNavigation();
@@ -25,13 +26,25 @@ export const MegaMenu: React.FC = () => {
   const [hoveredIndex, setHoveredIndex] = useState<number>(findInitialIndex());
   const [expandedMobileId, setExpandedMobileId] = useState<string | null>(null);
 
+  const { stop: stopLenis, start: startLenis } = useSmoothScroll();
+
   useEffect(() => {
     if (isMegaMenuOpen) {
       const idx = findInitialIndex();
       setHoveredIndex(idx);
       setExpandedMobileId(GLOBAL_NAV_ITEMS[idx]?.id || 'home');
+      document.body.style.overflow = 'hidden';
+      stopLenis();
+    } else {
+      document.body.style.overflow = '';
+      startLenis();
     }
-  }, [isMegaMenuOpen, location.pathname]);
+
+    return () => {
+      document.body.style.overflow = '';
+      startLenis();
+    };
+  }, [isMegaMenuOpen, location.pathname, stopLenis, startLenis]);
 
   const activeItem = GLOBAL_NAV_ITEMS[hoveredIndex] || GLOBAL_NAV_ITEMS[0];
 
@@ -65,7 +78,10 @@ export const MegaMenu: React.FC = () => {
           animate={{ opacity: 1 }}
           exit={{ opacity: 0 }}
           transition={{ duration: 0.45, ease: [0.16, 1, 0.3, 1] }}
-          className="fixed inset-0 z-50 bg-[#1A1C1E] text-[#FAF8F5] flex flex-col justify-between overflow-y-auto"
+          data-lenis-prevent
+          role="dialog"
+          aria-modal="true"
+          className="fixed inset-0 z-50 bg-[#1A1C1E] text-[#FAF8F5] flex flex-col justify-between overflow-y-auto overscroll-contain"
         >
           {/* Subtle Deep Charcoal Ambient Architectural Mist & Grid */}
           <div className="absolute inset-0 bg-gradient-to-b from-[#141618] via-[#1A1C1E] to-[#141618] pointer-events-none" />

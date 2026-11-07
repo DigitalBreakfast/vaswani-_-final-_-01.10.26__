@@ -73,7 +73,7 @@ const MILESTONES: Milestone[] = [
       "As Mumbai's older neighbourhoods moved towards redevelopment, we reimagined homes across its most sought-after addresses.",
     photos: [
       {
-        url: 'https://res.cloudinary.com/ds5s7shuo/image/upload/v1790975654/Vaswani_36_AB.png_20261003022855_om2zjx.jpg',
+        url: 'https://res.cloudinary.com/ds5s7shuo/image/upload/v1793882746/36_AB_a3pjpj.png',
         caption: '36 AB — Sculptural tower redevelopment on prime Bandra West avenues',
         tag: 'Bandra West',
       },

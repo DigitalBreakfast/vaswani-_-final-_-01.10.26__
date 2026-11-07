@@ -9,6 +9,35 @@ import {
   PortfolioProject,
 } from '../../data/portfolioData';
 
+const getPortfolioCardPosition = (projectId: string): string => {
+  switch (projectId) {
+    case 'hamara-ghar':
+      return '50% 3%';
+    case 'exotica':
+      return '50% 2%';
+    case 'vastu':
+      return '50% 2%';
+    case '36-ab':
+      return '50% 4%';
+    case 'sea-garden':
+      return '50% 10%';
+    case 'ira-chhaya':
+      return '50% 3%';
+    case 'belvedere':
+      return '50% 8%';
+    case 'vista-one':
+      return '50% 10%';
+    case 'avania-delivered':
+      return '50% 8%';
+    case 'bel-air':
+      return '50% 8%';
+    case 'seascape':
+      return '50% 18%';
+    default:
+      return 'center center';
+  }
+};
+
 export const Portfolio: React.FC = () => {
   const { setCursorVariant, resetCursor } = useCursor();
   const navigate = useNavigate();
@@ -285,7 +314,8 @@ export const Portfolio: React.FC = () => {
                 <img
                   src={project.image}
                   alt={project.name}
-                  className="w-full h-full object-cover object-center transition-transform duration-700 ease-out group-hover:scale-105"
+                  className="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-105"
+                  style={{ objectPosition: getPortfolioCardPosition(project.id) }}
                   loading={idx < 2 ? 'eager' : 'lazy'}
                 />
 

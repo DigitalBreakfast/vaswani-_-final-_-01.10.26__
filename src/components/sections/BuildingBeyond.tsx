@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect, useRef } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
 import {
   ArrowRight,
@@ -10,6 +10,7 @@ import {
 } from 'lucide-react';
 import { useCursor } from '../../context/CursorContext';
 import { useNavigation } from '../../context/NavigationContext';
+import { useSmoothScroll } from '../../context/SmoothScrollContext';
 
 interface FeatureModalData {
   initiative: string;
@@ -70,6 +71,28 @@ export const BuildingBeyond: React.FC = () => {
   const { setCursorVariant, resetCursor } = useCursor();
   const { openEnquiryDrawer } = useNavigation();
   const [activeModal, setActiveModal] = useState<'sparsh' | 'swes' | null>(null);
+  const { stop: stopLenis, start: startLenis } = useSmoothScroll();
+  const modalScrollRef = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    const handleKeyDown = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') {
+        setActiveModal(null);
+      }
+    };
+
+    if (activeModal) {
+      window.addEventListener('keydown', handleKeyDown);
+      document.body.style.overflow = 'hidden';
+      stopLenis();
+    }
+
+    return () => {
+      window.removeEventListener('keydown', handleKeyDown);
+      document.body.style.overflow = '';
+      startLenis();
+    };
+  }, [activeModal, stopLenis, startLenis]);
 
   const luxuryEase = [0.16, 1, 0.3, 1] as const;
 
@@ -254,22 +277,36 @@ export const BuildingBeyond: React.FC = () => {
       {/* ========================================================================= */}
       <AnimatePresence>
         {activeModal && (
-          <div className="fixed inset-0 z-50 flex items-center justify-center p-4 sm:p-6 md:p-10">
+          <div
+            className="fixed inset-0 z-50 flex items-center justify-center p-4 sm:p-6 md:p-10"
+            onWheel={(e) => {
+              if (modalScrollRef.current) {
+                modalScrollRef.current.scrollTop += e.deltaY;
+              }
+            }}
+          >
             <motion.div
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
               exit={{ opacity: 0 }}
               transition={{ duration: 0.3 }}
               onClick={() => setActiveModal(null)}
-              className="absolute inset-0 bg-[#1C443B]/80 backdrop-blur-md"
+              className="absolute inset-0 bg-[#1C443B]/80 backdrop-blur-md cursor-pointer"
             />
 
             <motion.div
+              ref={modalScrollRef}
+              data-lenis-prevent
+              role="dialog"
+              aria-modal="true"
+              onWheel={(e) => {
+                e.stopPropagation();
+              }}
               initial={{ opacity: 0, y: 30, scale: 0.96 }}
               animate={{ opacity: 1, y: 0, scale: 1 }}
               exit={{ opacity: 0, y: 20, scale: 0.96 }}
               transition={{ duration: 0.4, ease: luxuryEase }}
-              className="relative w-full max-w-2xl max-h-[88vh] overflow-y-auto bg-[#FAF8F5] text-[#1C443B] rounded-2xl shadow-2xl p-6 sm:p-8 md:p-10 z-10 border border-[#1C443B]/15"
+              className="relative w-full max-w-2xl max-h-[88vh] overflow-y-auto overscroll-contain bg-[#FAF8F5] text-[#1C443B] rounded-2xl shadow-2xl p-6 sm:p-8 md:p-10 z-10 border border-[#1C443B]/15"
             >
               <button
                 onClick={() => setActiveModal(null)}

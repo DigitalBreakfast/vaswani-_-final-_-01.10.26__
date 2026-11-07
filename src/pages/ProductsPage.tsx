@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect, useRef } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
 import { useSearchParams, useNavigate } from 'react-router-dom';
 import {
@@ -9,12 +9,96 @@ import {
 } from 'lucide-react';
 import { useCursor } from '../context/CursorContext';
 import { useNavigation } from '../context/NavigationContext';
+import { useSmoothScroll } from '../context/SmoothScrollContext';
 import {
   PORTFOLIO_PROJECTS,
   ALL_PROJECTS,
   PortfolioCategory,
   PortfolioProject,
 } from '../data/portfolioData';
+
+// Individual object-fit and object-position tuning per project across all categories
+// to display full architectural elevations in consistent 3:4 portrait format without cropping key features
+const getProjectImageStyle = (
+  projectId: string
+): { objectFit: 'contain' | 'cover'; objectPosition: string; background?: string } => {
+  switch (projectId) {
+    // ─────────────────────────────────────────────────────────────
+    // DELIVERED PROJECTS
+    // ─────────────────────────────────────────────────────────────
+    case 'vastu':
+      // Vaswani Vastu: Slender 18-storey tower.
+      // object-fit: contain preserves 100% of the building height from ground car to curved apex roof cap with zero cropping.
+      return { objectFit: 'contain', objectPosition: 'center center', background: '#F4F1EA' };
+
+    case '36-ab':
+      // Vaswani 36 AB: Natively 3:4 portrait photograph (1760x2352).
+      // Fills the 3:4 container with object-cover, aligned to 50% 4% to showcase the distinctive architectural crown fins and 108 logo.
+      return { objectFit: 'cover', objectPosition: '50% 4%' };
+
+    case 'sea-garden':
+      // Vaswani Sea Garden: Natively 3:4 portrait (896x1200).
+      // object-cover aligned to 50% 10% to display the green V apex emblem, cutout cantilever terrace, and sandstone elevation.
+      return { objectFit: 'cover', objectPosition: '50% 10%' };
+
+    case 'ira-chhaya':
+      // Vaswani IRA Chhaya: High-res 3:4 portrait architectural photograph (1760x2352).
+      // object-cover aligned to 50% 3% showcasing the signature lush rooftop sky garden, geometric solar louvers, and full elevation.
+      return { objectFit: 'cover', objectPosition: '50% 3%' };
+
+    case 'hamara-ghar':
+      // Vaswani Hamara Ghar: High-res portrait architectural photograph (1760x2062).
+      // Fills 3:4 container with object-cover aligned to 50% 3% showcasing complete vertical elevation, rooftop balconies, and lush ground landscaping.
+      return { objectFit: 'cover', objectPosition: '50% 3%' };
+
+    case 'exotica':
+      // Vaswani Exotica: High-res 3:4 portrait architectural photograph (1760x2352).
+      // object-cover aligned to 50% 2% showcasing the iconic circular cutout roof canopy, sky trellis, and multi-tier facade.
+      return { objectFit: 'cover', objectPosition: '50% 2%' };
+
+    case 'belvedere':
+      // Vaswani Belvedere: Natively 3:4 portrait (896x1200).
+      // object-cover aligned to 50% 8% displaying the cascading curved Art-Deco balconies and upper roof parapet.
+      return { objectFit: 'cover', objectPosition: '50% 8%' };
+
+    // ─────────────────────────────────────────────────────────────
+    // RECENTLY HANDED OVER PROJECTS
+    // ─────────────────────────────────────────────────────────────
+    case 'vista-one':
+      // Vista One: Natively 3:4 portrait photograph (896x1200).
+      // Showcases the 19-storey architectural elevation and podium facade with clear focus on the tower.
+      return { objectFit: 'cover', objectPosition: '50% 10%' };
+
+    case 'avania-delivered':
+      // Avania: High-res 3:4 portrait architectural photograph (1493x2000).
+      // Focused on the multi-storey residential elevation, balconies, and upper terrace lines.
+      return { objectFit: 'cover', objectPosition: '50% 8%' };
+
+    case 'bel-air':
+      // Bel Air: Natively 3:4 portrait photograph (896x1200).
+      // Showcases the 14-storey boutique elevation with complete roofline and facade geometry.
+      return { objectFit: 'cover', objectPosition: '50% 8%' };
+
+    // ─────────────────────────────────────────────────────────────
+    // RISING NOW PROJECTS
+    // ─────────────────────────────────────────────────────────────
+    case 'seascape':
+      // Seascape: Natively 3:4 portrait photograph (896x1200).
+      // Coastal sky villa high-rise illuminated at twilight overlooking the sea.
+      return { objectFit: 'cover', objectPosition: '50% 18%' };
+
+    case 'verano-montclaire':
+      // Verano / Montclaire: Contemporary residence with architectural tree and upper storey facade.
+      return { objectFit: 'cover', objectPosition: '42% 35%' };
+
+    case 'viona':
+      // Viona: Contemporary high-end residence interior showcasing living room and courtyard terrace.
+      return { objectFit: 'cover', objectPosition: '45% 65%' };
+
+    default:
+      return { objectFit: 'cover', objectPosition: 'center center', background: '#F4F1EA' };
+  }
+};
 
 export const ProductsPage: React.FC = () => {
   const { setCursorVariant, resetCursor } = useCursor();
@@ -68,12 +152,38 @@ export const ProductsPage: React.FC = () => {
     }
   }, [searchParams, navigate]);
 
+  const { stop: stopLenis, start: startLenis } = useSmoothScroll();
+  const modalScrollRef = useRef<HTMLDivElement>(null);
+
+  // Escape key listener & body scroll lock & Lenis pause for modal
+  useEffect(() => {
+    const handleKeyDown = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') {
+        setSelectedProject(null);
+      }
+    };
+
+    if (selectedProject) {
+      window.addEventListener('keydown', handleKeyDown);
+      document.body.style.overflow = 'hidden';
+      stopLenis();
+    }
+
+    return () => {
+      window.removeEventListener('keydown', handleKeyDown);
+      document.body.style.overflow = '';
+      startLenis();
+    };
+  }, [selectedProject, stopLenis, startLenis]);
+
   const displayedProjects = PORTFOLIO_PROJECTS.filter(
     (p) => p.category === activeTab
   );
 
   const handleCardClick = (project: PortfolioProject) => {
-    if (project.externalUrl) {
+    if (project.category === 'Delivered') {
+      setSelectedProject(project);
+    } else if (project.externalUrl) {
       window.open(project.externalUrl, '_blank', 'noopener,noreferrer');
     } else if (project.category === 'Recently handed over') {
       navigate(`/projects/${project.id}`);
@@ -137,237 +247,296 @@ export const ProductsPage: React.FC = () => {
             </div>
           </div>
 
-          {/* Projects Grid */}
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-7">
-            {displayedProjects.map((project) => (
-              <motion.div
-                key={project.id}
-                initial={{ opacity: 0, y: 25 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true, margin: '-40px' }}
-                transition={{ duration: 0.7, ease: luxuryEase }}
-                onClick={() => handleCardClick(project)}
-                onMouseEnter={() => setCursorVariant('pointer')}
-                onMouseLeave={resetCursor}
-                className="group rounded-[24px] sm:rounded-[28px] bg-[#FAF8F5] border border-[#1C443B]/10 p-4 sm:p-5 hover:bg-white hover:border-[#1C443B]/30 hover:shadow-xl transition-all duration-500 cursor-pointer flex flex-col justify-between"
-              >
-                {/* Image Stage */}
-                <div className="relative w-full aspect-[4/3] rounded-[20px] overflow-hidden bg-[#1C443B] mb-4">
-                  <img
-                    src={project.image}
-                    alt={project.name}
-                    className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700 ease-out"
-                    loading="lazy"
-                  />
+          {/* Projects Grid: 3 columns desktop, 2 columns tablet, 1 column mobile */}
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-7 lg:gap-8">
+            {displayedProjects.map((project) => {
+              const projectImageStyle = getProjectImageStyle(project.id);
 
-                  {/* Status Badge */}
-                  <div className="absolute top-3 left-3 z-10">
-                    <span className="font-sans text-[11px] tracking-wider uppercase text-white font-medium px-3 py-1 rounded-full bg-black/60 backdrop-blur-md border border-white/20">
-                      {project.badge || project.status}
-                    </span>
-                  </div>
+              return (
+                <motion.div
+                  key={project.id}
+                  initial={{ opacity: 0, y: 25 }}
+                  whileInView={{ opacity: 1, y: 0 }}
+                  viewport={{ once: true, margin: '-40px' }}
+                  transition={{ duration: 0.7, ease: luxuryEase }}
+                  onClick={() => handleCardClick(project)}
+                  onMouseEnter={() => setCursorVariant('pointer')}
+                  onMouseLeave={resetCursor}
+                  className="group rounded-[24px] sm:rounded-[28px] overflow-hidden bg-white border border-[#1C443B]/10 hover:border-[#1C443B]/30 hover:shadow-2xl transition-all duration-500 cursor-pointer flex flex-col justify-between"
+                >
+                  {/* 1. Large Architectural Photograph (Universal 3:4 Vertical Portrait ~65-70% of Card) */}
+                  <div className="relative w-full aspect-[3/4] bg-[#F4F1EA] overflow-hidden">
+                    <img
+                      src={project.image}
+                      alt={project.name}
+                      className={`w-full h-full ${
+                        projectImageStyle.objectFit === 'contain'
+                          ? 'object-contain'
+                          : 'object-cover'
+                      } transition-transform duration-700 ease-out group-hover:scale-[1.02]`}
+                      style={{
+                        objectPosition: projectImageStyle.objectPosition,
+                        backgroundColor: projectImageStyle.background || '#F4F1EA',
+                      }}
+                      loading="lazy"
+                    />
 
-                  {/* Corner Action Icon */}
-                  <div className="absolute top-3 right-3 w-9 h-9 rounded-full bg-white/80 backdrop-blur-md text-[#1C443B] flex items-center justify-center opacity-0 group-hover:opacity-100 group-hover:bg-[#1C443B] group-hover:text-white transition-all duration-300">
-                    {project.externalUrl ? (
-                      <ExternalLink className="w-4 h-4" />
-                    ) : (
-                      <ArrowUpRight className="w-4 h-4" />
-                    )}
-                  </div>
-                </div>
+                    {/* Status / Delivered Badge on Top-Left Corner */}
+                    <div className="absolute top-3.5 left-3.5 z-20">
+                      <span className="font-sans text-[11px] tracking-wider uppercase text-white font-medium px-3.5 py-1.5 rounded-full bg-[#1C443B]/90 backdrop-blur-md border border-white/20 shadow-xs">
+                        {project.badge || project.status}
+                      </span>
+                    </div>
 
-                {/* Project Information */}
-                <div className="space-y-3 flex-1 flex flex-col justify-between">
-                  <div>
-                    <h3 className="font-editorial text-[26px] sm:text-[30px] lg:text-[34px] font-light text-[#1C443B] group-hover:text-[#8E6B47] transition-colors leading-[1.15] tracking-tight">
-                      {project.name}
-                    </h3>
-
-                    <div className="flex items-center gap-1.5 text-[14px] font-sans text-[#1C443B]/70 mt-1.5">
-                      <MapPin className="w-3.5 h-3.5 text-[#8E6B47] shrink-0" />
-                      <span>{project.location}</span>
+                    {/* Corner Action Icon */}
+                    <div className="absolute top-3.5 right-3.5 z-20 w-8 h-8 rounded-full bg-white/90 backdrop-blur-md text-[#1C443B] flex items-center justify-center opacity-0 group-hover:opacity-100 group-hover:bg-[#1C443B] group-hover:text-white transition-all duration-300 shadow-xs">
+                      {project.externalUrl ? (
+                        <ExternalLink className="w-3.5 h-3.5" />
+                      ) : (
+                        <ArrowUpRight className="w-3.5 h-3.5" />
+                      )}
                     </div>
                   </div>
 
-                  {/* Delivered Specific Info */}
-                  {project.category === 'Delivered' && (
-                    <div className="space-y-1 pt-3 border-t border-[#1C443B]/10 text-[13px] font-sans text-[#1C443B]/80">
-                      {project.configuration && (
-                        <div>
-                          <span className="text-[#1C443B]/60">Configuration: </span>
-                          <span className="font-medium text-[#1C443B]">{project.configuration}</span>
-                        </div>
-                      )}
-                      <div className="flex items-center gap-3 text-[12px] text-[#1C443B]/70 pt-0.5">
-                        <span>Start: <strong>{project.constructionStart}</strong></span>
-                        <span>•</span>
-                        <span>Possession: <strong>{project.possessionDate}</strong></span>
+                  {/* Card Text Section — Minimal, Understated & Image-Supporting (~30-35% of Card) */}
+                  <div className="p-4 sm:p-5 space-y-3 flex-1 flex flex-col justify-between bg-white">
+                    <div className="space-y-1">
+                      {/* 2. Project Name */}
+                      <h3 className="font-editorial text-[24px] sm:text-[26px] lg:text-[28px] font-light text-[#1C443B] group-hover:text-[#8E6B47] transition-colors leading-[1.15] tracking-tight">
+                        {project.name}
+                      </h3>
+
+                      {/* 3. Location */}
+                      <div className="flex items-center gap-1.5 text-[13px] sm:text-[13.5px] font-sans text-[#1C443B]/65">
+                        <MapPin className="w-3.5 h-3.5 text-[#8E6B47] shrink-0" />
+                        <span>{project.location}</span>
                       </div>
                     </div>
-                  )}
 
-                  {/* Recently handed over Specific Info */}
-                  {project.category === 'Recently handed over' && (
-                    <div className="space-y-1 pt-3 border-t border-[#1C443B]/10 text-[13px] font-sans text-[#1C443B]/80">
-                      {project.buildingHeight && (
-                        <div className="font-medium text-[#1C443B]">
-                          Building Height: {project.buildingHeight}
+                    <div className="space-y-2.5 pt-1">
+                      {/* 4. Year of Possession (Delivered) */}
+                      {project.category === 'Delivered' && (
+                        <div className="pt-2.5 border-t border-[#1C443B]/10 flex items-center justify-between text-[12px] sm:text-[12.5px] font-sans">
+                          <span className="text-[#1C443B]/55 font-medium">Year of Possession</span>
+                          <span className="font-semibold text-[#1C443B] font-mono tracking-tight text-[13px]">
+                            {project.year || project.completedYear}
+                          </span>
                         </div>
                       )}
-                      {project.completedYear && (
-                        <div>
-                          Completed: <span className="font-medium">{project.completedYear}</span>
+
+                      {/* Recently handed over Specific Info */}
+                      {project.category === 'Recently handed over' && (
+                        <div className="space-y-1 pt-2.5 border-t border-[#1C443B]/10 text-[12px] sm:text-[12.5px] font-sans text-[#1C443B]/80">
+                          {project.buildingHeight && (
+                            <div className="font-medium text-[#1C443B]">
+                              Building Height: {project.buildingHeight}
+                            </div>
+                          )}
+                          {project.completedYear && (
+                            <div className="flex items-center justify-between">
+                              <span className="text-[#1C443B]/60">Completed:</span>
+                              <span className="font-medium text-[#1C443B]">{project.completedYear}</span>
+                            </div>
+                          )}
+                          {project.occupancyCertificate && (
+                            <div className="text-[11.5px] text-[#1C443B]/70 flex items-center justify-between">
+                              <span>Occupancy Certificate:</span>
+                              <span className="font-medium text-emerald-800">{project.occupancyCertificate}</span>
+                            </div>
+                          )}
                         </div>
                       )}
-                      {project.occupancyCertificate && (
-                        <div className="text-[12px] text-[#1C443B]/70">
-                          Occupancy Certificate: {project.occupancyCertificate}
+
+                      {/* Rising now Specific Info */}
+                      {project.category === 'Rising now' && project.bedrooms && (
+                        <div className="pt-2.5 border-t border-[#1C443B]/10 flex items-center justify-between text-[12px] sm:text-[12.5px] font-sans">
+                          <span className="text-[#1C443B]/60 font-medium">Configuration</span>
+                          <span className="font-semibold text-[#1C443B]">
+                            {project.bedrooms}
+                          </span>
                         </div>
                       )}
+
+                      {/* 5. View Project Details Link */}
+                      <div className="pt-2 border-t border-[#1C443B]/10 text-[12px] sm:text-[12.5px] font-sans font-medium text-[#1C443B] group-hover:text-[#8E6B47] flex items-center justify-between transition-colors">
+                        <span>
+                          {project.externalUrl
+                            ? 'Visit Seascape Website'
+                            : project.category === 'Recently handed over'
+                            ? 'Explore Project Landing Page'
+                            : project.category === 'Delivered'
+                            ? 'View Project Details'
+                            : 'View Details'}
+                        </span>
+                        <span className="transform group-hover:translate-x-1 transition-transform">→</span>
+                      </div>
                     </div>
-                  )}
-
-                  {/* Click Action Indicator */}
-                  <div className="pt-2 text-[13px] font-sans font-medium text-[#1C443B] group-hover:text-[#8E6B47] flex items-center gap-1.5 transition-colors">
-                    <span>
-                      {project.externalUrl
-                        ? 'Visit Seascape Website →'
-                        : project.category === 'Recently handed over'
-                        ? 'Explore Project Landing Page →'
-                        : 'View Details →'}
-                    </span>
                   </div>
-                </div>
-              </motion.div>
-            ))}
+                </motion.div>
+              );
+            })}
           </div>
         </section>
       </div>
 
       {/* ========================================================================= */}
-      {/* DETAILED PROJECT DOSSIER MODAL                                            */}
+      {/* DETAILED PROJECT INFORMATION MODAL                                        */}
       {/* ========================================================================= */}
       <AnimatePresence>
         {selectedProject && (
-          <div className="fixed inset-0 z-50 flex items-center justify-center p-4 sm:p-6 md:p-10">
+          <div
+            className="fixed inset-0 z-50 flex items-center justify-center p-4 sm:p-6 md:p-10"
+            onWheel={(e) => {
+              if (modalScrollRef.current) {
+                modalScrollRef.current.scrollTop += e.deltaY;
+              }
+            }}
+          >
+            {/* Subtle overlay backdrop with click-outside to close */}
             <motion.div
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
               exit={{ opacity: 0 }}
               onClick={() => setSelectedProject(null)}
-              className="absolute inset-0 bg-[#1C443B]/80 backdrop-blur-md"
+              className="absolute inset-0 bg-[#1C443B]/70 backdrop-blur-sm cursor-pointer"
             />
 
+            {/* Modal Container */}
             <motion.div
-              initial={{ opacity: 0, y: 30, scale: 0.96 }}
+              ref={modalScrollRef}
+              data-lenis-prevent
+              role="dialog"
+              aria-modal="true"
+              onWheel={(e) => {
+                e.stopPropagation();
+              }}
+              initial={{ opacity: 0, y: 25, scale: 0.96 }}
               animate={{ opacity: 1, y: 0, scale: 1 }}
               exit={{ opacity: 0, y: 20, scale: 0.96 }}
-              transition={{ duration: 0.4, ease: luxuryEase }}
-              className="relative w-full max-w-2xl max-h-[90vh] overflow-y-auto bg-[#FAF8F5] text-[#1C443B] rounded-[28px] shadow-2xl p-6 sm:p-9 z-10 border border-[#1C443B]/15"
+              transition={{ duration: 0.35, ease: luxuryEase }}
+              className="relative w-full max-w-2xl max-h-[90vh] overflow-y-auto overscroll-contain bg-[#FAF8F5] text-[#1C443B] rounded-[28px] sm:rounded-[32px] shadow-2xl p-6 sm:p-9 md:p-10 z-10 border border-[#1C443B]/15"
             >
+              {/* Close Button in top-right */}
               <button
                 onClick={() => setSelectedProject(null)}
-                className="absolute top-5 right-5 p-2 rounded-full text-[#1C443B]/70 hover:text-[#1C443B] hover:bg-[#1C443B]/10 transition-colors cursor-pointer"
+                className="absolute top-5 right-5 sm:top-6 sm:right-6 p-2.5 rounded-full text-[#1C443B]/60 hover:text-[#1C443B] hover:bg-[#1C443B]/10 transition-colors cursor-pointer z-20"
                 aria-label="Close modal"
               >
                 <X className="w-5 h-5" />
               </button>
 
-              {/* Tag & Title */}
-              <div className="space-y-2 mb-5 pr-8">
-                <span className="font-sans text-[12px] sm:text-[13px] tracking-[0.25em] uppercase text-[#8E6B47] font-semibold block">
-                  {selectedProject.category} • {selectedProject.status}
+              {/* Header: Project Name & Location */}
+              <div className="space-y-2 mb-5 pr-10">
+                <span className="font-sans text-[11px] sm:text-[12px] tracking-[0.2em] uppercase text-[#8E6B47] font-semibold block">
+                  {selectedProject.category} • {selectedProject.year || selectedProject.completedYear}
                 </span>
-                <h3 className="font-editorial text-[36px] md:text-[44px] lg:text-[50px] font-light text-[#1C443B] leading-[1.1] tracking-tight">
+                <h3 className="font-editorial text-[34px] sm:text-[42px] md:text-[48px] font-light text-[#1C443B] leading-[1.1] tracking-tight">
                   {selectedProject.name}
                 </h3>
-                <p className="font-sans text-[15px] sm:text-[16px] text-[#1C443B]/70">
-                  {selectedProject.location}
-                </p>
+                <div className="flex items-start gap-2 text-[14px] sm:text-[15px] font-sans text-[#1C443B]/75 pt-1">
+                  <MapPin className="w-4 h-4 text-[#8E6B47] shrink-0 mt-0.5" />
+                  <span>{selectedProject.location}</span>
+                </div>
               </div>
 
-              {/* Large Image Banner */}
-              <div className="w-full h-60 sm:h-72 rounded-[20px] overflow-hidden mb-6 bg-[#1C443B]">
+              {/* Vertical Architectural Project Elevation Showcase */}
+              <div className="w-full max-w-[460px] sm:max-w-[480px] mx-auto aspect-[3/4] sm:aspect-[4/5] max-h-[500px] sm:max-h-[540px] rounded-[22px] sm:rounded-[26px] overflow-hidden mb-6 bg-[#ECE8DF] border border-[#1C443B]/12 flex items-center justify-center relative p-3 sm:p-4 shadow-[inset_0_2px_8px_rgba(28,68,59,0.04)]">
+                <div className="absolute inset-0 bg-gradient-to-b from-[#FAF8F5]/90 via-[#ECE8DF] to-[#E2DDD2] pointer-events-none" />
                 <img
                   src={selectedProject.image}
                   alt={selectedProject.name}
-                  className="w-full h-full object-cover"
+                  className="relative z-10 w-full h-full object-contain object-center rounded-[16px] drop-shadow-sm transition-transform duration-500 hover:scale-[1.01]"
+                  loading="eager"
                 />
               </div>
 
-              {/* Minimal Clean Details (No Long Marketing Copy) */}
-              <div className="space-y-4 mb-6">
-                <div className="p-5 rounded-2xl bg-white border border-[#1C443B]/10 space-y-3 font-sans">
-                  <div className="flex items-center justify-between py-1 border-b border-[#1C443B]/10 text-[14px]">
-                    <span className="text-[#1C443B]/70">Project Name:</span>
+              {/* Structured Project Details */}
+              <div className="mb-6">
+                <div className="bg-white/85 rounded-[22px] border border-[#1C443B]/10 divide-y divide-[#1C443B]/10 overflow-hidden font-sans text-[14px] sm:text-[15px]">
+                  {/* Project Name */}
+                  <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-1 px-5 sm:px-6 py-3.5">
+                    <span className="text-[#1C443B]/65 font-medium">Project Name</span>
                     <span className="font-semibold text-[#1C443B]">{selectedProject.name}</span>
                   </div>
 
-                  <div className="flex items-center justify-between py-1 border-b border-[#1C443B]/10 text-[14px]">
-                    <span className="text-[#1C443B]/70">Location:</span>
-                    <span className="font-semibold text-[#1C443B]">{selectedProject.location}</span>
+                  {/* Location */}
+                  <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-1 px-5 sm:px-6 py-3.5">
+                    <span className="text-[#1C443B]/65 font-medium shrink-0">Location</span>
+                    <span className="font-semibold text-[#1C443B] text-left sm:text-right">
+                      {selectedProject.location}
+                    </span>
                   </div>
 
-                  {selectedProject.category === 'Delivered' && (
-                    <>
-                      {selectedProject.configuration && (
-                        <div className="flex items-center justify-between py-1 border-b border-[#1C443B]/10 text-[14px]">
-                          <span className="text-[#1C443B]/70">Configuration:</span>
-                          <span className="font-semibold text-[#1C443B]">{selectedProject.configuration}</span>
-                        </div>
-                      )}
-                      {selectedProject.constructionStart && (
-                        <div className="flex items-center justify-between py-1 border-b border-[#1C443B]/10 text-[14px]">
-                          <span className="text-[#1C443B]/70">Construction Start:</span>
-                          <span className="font-semibold text-[#1C443B]">{selectedProject.constructionStart}</span>
-                        </div>
-                      )}
-                      {selectedProject.possessionDate && (
-                        <div className="flex items-center justify-between py-1 text-[14px]">
-                          <span className="text-[#1C443B]/70">Possession Date:</span>
-                          <span className="font-semibold text-[#1C443B]">{selectedProject.possessionDate}</span>
-                        </div>
-                      )}
-                    </>
+                  {/* Configuration */}
+                  {selectedProject.configuration && (
+                    <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-1 px-5 sm:px-6 py-3.5">
+                      <span className="text-[#1C443B]/65 font-medium">Configuration</span>
+                      <span className="font-semibold text-[#1C443B]">{selectedProject.configuration}</span>
+                    </div>
                   )}
 
-                  {selectedProject.category === 'Recently handed over' && (
-                    <>
-                      {selectedProject.buildingHeight && (
-                        <div className="flex items-center justify-between py-1 border-b border-[#1C443B]/10 text-[14px]">
-                          <span className="text-[#1C443B]/70">Building Height:</span>
-                          <span className="font-semibold text-[#1C443B]">{selectedProject.buildingHeight}</span>
-                        </div>
-                      )}
-                      {selectedProject.completedYear && (
-                        <div className="flex items-center justify-between py-1 border-b border-[#1C443B]/10 text-[14px]">
-                          <span className="text-[#1C443B]/70">Completed:</span>
-                          <span className="font-semibold text-[#1C443B]">{selectedProject.completedYear}</span>
-                        </div>
-                      )}
-                      {selectedProject.occupancyCertificate && (
-                        <div className="flex items-center justify-between py-1 text-[14px]">
-                          <span className="text-[#1C443B]/70">Occupancy Certificate:</span>
-                          <span className="font-semibold text-[#1C443B]">{selectedProject.occupancyCertificate}</span>
-                        </div>
-                      )}
-                    </>
+                  {/* Storeys / Elevation */}
+                  {selectedProject.storeys && (
+                    <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-1 px-5 sm:px-6 py-3.5">
+                      <span className="text-[#1C443B]/65 font-medium">Elevation</span>
+                      <span className="font-semibold text-[#1C443B]">{selectedProject.storeys}</span>
+                    </div>
                   )}
 
-                  {selectedProject.category === 'Rising now' && (
-                    <>
-                      <div className="flex items-center justify-between py-1 border-b border-[#1C443B]/10 text-[14px]">
-                        <span className="text-[#1C443B]/70">Status:</span>
-                        <span className="font-semibold text-[#1C443B]">{selectedProject.status}</span>
-                      </div>
-                      {selectedProject.bedrooms && (
-                        <div className="flex items-center justify-between py-1 text-[14px]">
-                          <span className="text-[#1C443B]/70">Configuration:</span>
-                          <span className="font-semibold text-[#1C443B]">{selectedProject.bedrooms}</span>
-                        </div>
-                      )}
-                    </>
+                  {/* Commencement Certificate (CC) */}
+                  {selectedProject.commencementCertificate && (
+                    <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-1 px-5 sm:px-6 py-3.5">
+                      <span className="text-[#1C443B]/65 font-medium">Commencement Certificate (CC)</span>
+                      <span className="font-semibold text-[#1C443B]">
+                        {selectedProject.commencementCertificate}
+                      </span>
+                    </div>
+                  )}
+
+                  {/* Occupancy Certificate (OC) */}
+                  {selectedProject.occupancyCertificate && (
+                    <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-1 px-5 sm:px-6 py-3.5">
+                      <span className="text-[#1C443B]/65 font-medium">Occupancy Certificate (OC)</span>
+                      <span className="font-semibold text-[#1C443B]">
+                        {selectedProject.occupancyCertificate}
+                      </span>
+                    </div>
+                  )}
+
+                  {/* Starting Year (where provided) */}
+                  {selectedProject.constructionStart && (
+                    <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-1 px-5 sm:px-6 py-3.5">
+                      <span className="text-[#1C443B]/65 font-medium">Starting</span>
+                      <span className="font-semibold text-[#1C443B]">{selectedProject.constructionStart}</span>
+                    </div>
+                  )}
+
+                  {/* Possession Date (where provided) */}
+                  {selectedProject.possessionDate && (
+                    <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-1 px-5 sm:px-6 py-3.5">
+                      <span className="text-[#1C443B]/65 font-medium">Possession</span>
+                      <span className="font-semibold text-[#1C443B]">{selectedProject.possessionDate}</span>
+                    </div>
+                  )}
+
+                  {/* MahaRERA Registration Number (where provided) */}
+                  {selectedProject.reraNumber && (
+                    <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-1 px-5 sm:px-6 py-3.5 bg-[#8E6B47]/[0.03]">
+                      <span className="text-[#1C443B]/65 font-medium">MahaRERA Registration No.</span>
+                      <span className="font-semibold text-[#8E6B47] font-mono tracking-wider">
+                        {selectedProject.reraNumber}
+                      </span>
+                    </div>
+                  )}
+
+                  {/* Amenities (where provided) */}
+                  {selectedProject.amenities && selectedProject.amenities.length > 0 && (
+                    <div className="flex flex-col sm:flex-row sm:items-start justify-between gap-2 px-5 sm:px-6 py-3.5">
+                      <span className="text-[#1C443B]/65 font-medium shrink-0">Amenities</span>
+                      <span className="font-medium text-[#1C443B] text-left sm:text-right">
+                        {selectedProject.amenities.join(', ')}
+                      </span>
+                    </div>
                   )}
                 </div>
               </div>
@@ -379,7 +548,7 @@ export const ProductsPage: React.FC = () => {
                     href={selectedProject.externalUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-[#1C443B] hover:bg-[#1C3D35] text-white font-sans text-[14px] sm:text-[15px] tracking-wide uppercase font-semibold transition-all cursor-pointer shadow-sm"
+                    className="inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-[#1C443B] hover:bg-[#1C3D35] text-white font-sans text-[13px] sm:text-[14px] tracking-wide uppercase font-semibold transition-all cursor-pointer shadow-sm"
                   >
                     <span>Visit Official Seascape Website</span>
                     <ExternalLink className="w-4 h-4" />
@@ -390,16 +559,16 @@ export const ProductsPage: React.FC = () => {
                       setSelectedProject(null);
                       openEnquiryDrawer();
                     }}
-                    className="px-7 py-3.5 rounded-full bg-[#1C443B] hover:bg-[#1C3D35] text-white font-sans text-[14px] sm:text-[15px] tracking-wide uppercase font-semibold transition-all cursor-pointer shadow-sm"
+                    className="px-7 py-3.5 rounded-full bg-[#1C443B] hover:bg-[#1C3D35] text-white font-sans text-[13px] sm:text-[14px] tracking-wide uppercase font-semibold transition-all cursor-pointer shadow-sm"
                   >
                     Enquire About {selectedProject.name}
                   </button>
                 )}
                 <button
                   onClick={() => setSelectedProject(null)}
-                  className="font-sans text-[14px] tracking-wide uppercase text-[#1C443B]/70 hover:text-[#1C443B] transition-colors cursor-pointer"
+                  className="font-sans text-[13px] tracking-wide uppercase text-[#1C443B]/70 hover:text-[#1C443B] transition-colors cursor-pointer"
                 >
-                  Close Dossier
+                  Close
                 </button>
               </div>
             </motion.div>

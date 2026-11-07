@@ -1,7 +1,8 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect, useRef } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
 import { ArrowRight, X } from 'lucide-react';
 import { useCursor } from '../../context/CursorContext';
+import { useSmoothScroll } from '../../context/SmoothScrollContext';
 
 interface InsightArticle {
   id: string;
@@ -60,6 +61,28 @@ const ARTICLES: InsightArticle[] = [
 export const InsightsNews: React.FC = () => {
   const { setCursorVariant, resetCursor } = useCursor();
   const [selectedArticle, setSelectedArticle] = useState<InsightArticle | null>(null);
+  const { stop: stopLenis, start: startLenis } = useSmoothScroll();
+  const modalScrollRef = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    const handleKeyDown = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') {
+        setSelectedArticle(null);
+      }
+    };
+
+    if (selectedArticle) {
+      window.addEventListener('keydown', handleKeyDown);
+      document.body.style.overflow = 'hidden';
+      stopLenis();
+    }
+
+    return () => {
+      window.removeEventListener('keydown', handleKeyDown);
+      document.body.style.overflow = '';
+      startLenis();
+    };
+  }, [selectedArticle, stopLenis, startLenis]);
 
   return (
     <section
@@ -144,13 +167,27 @@ export const InsightsNews: React.FC = () => {
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
-            className="fixed inset-0 z-50 bg-[#135A5C]/85 backdrop-blur-md flex items-center justify-center p-4 sm:p-8"
+            onClick={() => setSelectedArticle(null)}
+            onWheel={(e) => {
+              if (modalScrollRef.current) {
+                modalScrollRef.current.scrollTop += e.deltaY;
+              }
+            }}
+            className="fixed inset-0 z-50 bg-[#135A5C]/85 backdrop-blur-md flex items-center justify-center p-4 sm:p-8 cursor-pointer"
           >
             <motion.div
+              ref={modalScrollRef}
+              data-lenis-prevent
+              role="dialog"
+              aria-modal="true"
+              onClick={(e) => e.stopPropagation()}
+              onWheel={(e) => {
+                e.stopPropagation();
+              }}
               initial={{ scale: 0.95, y: 20 }}
               animate={{ scale: 1, y: 0 }}
               exit={{ scale: 0.95, y: 20 }}
-              className="relative w-full max-w-2xl bg-[#F8F6F2] rounded-[32px] overflow-hidden p-8 sm:p-12 shadow-2xl text-[#135A5C] space-y-6 max-h-[90vh] overflow-y-auto"
+              className="relative w-full max-w-2xl bg-[#F8F6F2] rounded-[32px] overflow-y-auto overscroll-contain p-8 sm:p-12 shadow-2xl text-[#135A5C] space-y-6 max-h-[90vh] cursor-default"
             >
               <button
                 onClick={() => setSelectedArticle(null)}

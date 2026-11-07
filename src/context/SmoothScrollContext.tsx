@@ -39,6 +39,17 @@ export const SmoothScrollProvider: React.FC<{ children: React.ReactNode }> = ({ 
       wheelMultiplier: 0.9,
       touchMultiplier: 1.5,
       infinite: false,
+      prevent: (node) => {
+        if (!node || !(node instanceof HTMLElement)) return false;
+        return (
+          node.hasAttribute('data-lenis-prevent') ||
+          Boolean(node.closest('[data-lenis-prevent]')) ||
+          Boolean(node.closest('[role="dialog"]')) ||
+          Boolean(node.closest('.lenis-prevent')) ||
+          Boolean(node.closest('.overflow-y-auto')) ||
+          Boolean(node.closest('.overflow-auto'))
+        );
+      },
     });
 
     setLenis(lenisInstance);

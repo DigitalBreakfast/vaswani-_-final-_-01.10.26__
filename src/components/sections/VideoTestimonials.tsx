@@ -45,7 +45,7 @@ export const VIDEO_TESTIMONIALS: VideoTestimonialItem[] = [
     youtubeUrl: 'https://www.youtube.com/watch?v=ysz5S6PUM-U',
     duration: '3:15 MIN',
     customThumbnail:
-      'https://res.cloudinary.com/ds5s7shuo/image/upload/v1790975654/vista_one_vaswani_d8lkkw.jpg',
+      'https://res.cloudinary.com/ds5s7shuo/image/upload/v1793882734/Vista_One_tnpcnz.png',
   },
   {
     id: 'video-3',
@@ -57,7 +57,7 @@ export const VIDEO_TESTIMONIALS: VideoTestimonialItem[] = [
     youtubeUrl: 'https://www.youtube.com/watch?v=jNQXAC9IVRw',
     duration: '2:55 MIN',
     customThumbnail:
-      'https://res.cloudinary.com/ds5s7shuo/image/upload/v1790975653/Vaswani_Bel_Air.png_20261003022620_cwxncm.jpg',
+      'https://res.cloudinary.com/ds5s7shuo/image/upload/v1793882741/Bel_Air_oujfd2.png',
   },
 ];
 

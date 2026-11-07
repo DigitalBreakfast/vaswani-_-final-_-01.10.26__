@@ -40,10 +40,13 @@ export interface PortfolioProject {
   // Specific fields for Recently Delivered & Legacy
   completedYear?: string;
   occupancyCertificate?: string;
+  commencementCertificate?: string;
   buildingHeight?: string;
+  storeys?: string;
   configuration?: string;
   constructionStart?: string;
   possessionDate?: string;
+  amenities?: string[];
 
   // Simple details for project dossier
   bedrooms?: string;
@@ -67,98 +70,117 @@ export interface PortfolioProject {
 
 export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
   // ─────────────────────────────────────────────────────────────
-  // 1. DELIVERED
-  // Display (Corrected Locations):
-  // • Belvedere, Khar · 2007
-  // • Ira Chhaya, Santacruz · 2015
-  // • Sea Garden, Santacruz · 2016
-  // • 36 AB, Bandra · 2018
-  // • Vastu, Sion · 2021
+  // 1. DELIVERED (Ordered Latest to Oldest)
+  // 1. Vaswani Vastu | Sion West | 2021
+  // 2. Vaswani 36 AB | Bandra West | 2018
+  // 3. Vaswani Sea Garden | Santacruz West | 2016
+  // 4. Vaswani IRA Chhaya | Santacruz West | 2015
+  // 5. Vaswani Hamara Ghar | Khar West | 2014
+  // 6. Vaswani Exotica | Borivali | 2012
+  // 7. Vaswani Belvedere | Bandra West | 2007
   // ─────────────────────────────────────────────────────────────
   {
-    id: 'belvedere',
-    name: 'Belvedere',
-    location: 'Khar',
-    category: 'Delivered',
-    badge: 'Delivered',
-    year: '2007',
-    completedYear: '2007',
-    configuration: '2 & 3 BHK Luxury Residences',
-    constructionStart: '2004',
-    possessionDate: '2007',
-    image: 'https://res.cloudinary.com/ds5s7shuo/image/upload/v1790975653/vaswani_belvedere_redesigned_sqvfmt.jpg',
-    tagline: 'A Landmark of Understated Elegance in Khar',
-    overview: [
-      'Delivered ahead of schedule in 2007, Belvedere stands as an enduring testament to timeless design in Khar West. Crafted with meticulous architectural restraint, it has matured gracefully over two decades.',
-    ],
-  },
-  {
-    id: 'ira-chhaya',
-    name: 'Ira Chhaya',
-    location: 'Santacruz',
-    category: 'Delivered',
-    badge: 'Delivered',
-    year: '2015',
-    completedYear: '2015',
-    configuration: '3 BHK Exclusive Residences',
-    constructionStart: '2011',
-    possessionDate: '2015',
-    image: 'https://res.cloudinary.com/ds5s7shuo/image/upload/v1790975653/Ira_Chhaya.jpg_20261003023150_xj6tz7.jpg',
-    tagline: 'Private Boutique Sanctuary in Santacruz',
-    overview: [
-      'An intimate residential address nestled within a tranquil residential enclave of Santacruz. Delivered in 2015, Ira Chhaya provides exceptional daylight, cross-ventilation, and privacy.',
-    ],
-  },
-  {
-    id: 'sea-garden',
-    name: 'Sea Garden',
-    location: 'Santacruz',
-    category: 'Delivered',
-    badge: 'Delivered',
-    year: '2016',
-    completedYear: '2016',
-    configuration: '2 & 3 BHK Sea View Residences',
-    constructionStart: '2008',
-    possessionDate: '2016',
-    image: 'https://res.cloudinary.com/ds5s7shuo/image/upload/v1790975652/Sea_Garden.JPG_20261003023534_ookbaq.jpg',
-    tagline: 'Coastal Horizons & Breezy Living in Santacruz',
-    overview: [
-      'Oriented to capture natural sea breezes and sunset horizons, Sea Garden in Santacruz was delivered in 2016 with complete Vaastu harmony and high-spec construction.',
-    ],
-  },
-  {
-    id: '36-ab',
-    name: '36 AB',
-    location: 'Bandra',
-    category: 'Delivered',
-    badge: 'Delivered',
-    year: '2018',
-    completedYear: '2018',
-    configuration: '2 & 3 BHK High-Rise Residences',
-    constructionStart: '2013',
-    possessionDate: '2018',
-    image: 'https://res.cloudinary.com/ds5s7shuo/image/upload/v1790975654/Vaswani_36_AB.png_20261003022855_om2zjx.jpg',
-    tagline: 'Sculptural Modernism in Bandra West',
-    overview: [
-      'Towering over Bandra, 36 AB represents contemporary urban luxury delivered with uncompromised precision in 2018.',
-    ],
-  },
-  {
     id: 'vastu',
-    name: 'Vastu',
-    location: 'Sion',
+    name: 'Vaswani Vastu',
+    location: 'Sion West, Gujarati Society, closer to Matunga Station',
     category: 'Delivered',
     badge: 'Delivered',
     year: '2021',
     completedYear: '2021',
-    configuration: '3 BHK Vastu-Compliant Homes',
-    constructionStart: '2010',
-    possessionDate: '2021',
-    image: 'https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=1200&q=85',
-    tagline: 'Architectural Harmony in Central Mumbai',
-    overview: [
-      'Delivered in 2021, Vastu brings calm geometries, expansive living zones, and serene connectivity to the cultural hub of Sion.',
+    configuration: '3 BHK',
+    storeys: '18 storeys',
+    commencementCertificate: '17 May 2018',
+    occupancyCertificate: '1 November 2021 (Covid delay)',
+    reraNumber: 'P51900016680',
+    image: 'https://res.cloudinary.com/ds5s7shuo/image/upload/v1793882736/Vaswani_Vastu_photoreal_ymvyso.png',
+  },
+  {
+    id: '36-ab',
+    name: 'Vaswani 36 AB',
+    location: 'Bandra West, 36th Road, off Linking Road',
+    category: 'Delivered',
+    badge: 'Delivered',
+    year: '2018',
+    completedYear: '2018',
+    configuration: '2 & 3 BHK',
+    storeys: '13 storeys',
+    commencementCertificate: '10 October 2016',
+    occupancyCertificate: '28 December 2018',
+    reraNumber: 'P51800001726',
+    image: 'https://res.cloudinary.com/ds5s7shuo/image/upload/v1793882746/36_AB_a3pjpj.png',
+  },
+  {
+    id: 'sea-garden',
+    name: 'Vaswani Sea Garden',
+    location: 'Santacruz West, 16th Road, Vithal Das Nagar',
+    category: 'Delivered',
+    badge: 'Delivered',
+    year: '2016',
+    completedYear: '2016',
+    configuration: '2 & 3 BHK',
+    storeys: '12 storeys',
+    commencementCertificate: '5 September 2014',
+    occupancyCertificate: '12 April 2016',
+    image: 'https://res.cloudinary.com/ds5s7shuo/image/upload/v1790975652/Sea_Garden.JPG_20261003023534_ookbaq.jpg',
+  },
+  {
+    id: 'ira-chhaya',
+    name: 'Vaswani IRA Chhaya',
+    location: 'Santacruz West, 19th Road',
+    category: 'Delivered',
+    badge: 'Delivered',
+    year: '2015',
+    completedYear: '2015',
+    configuration: '2, 3 & 4 BHK',
+    commencementCertificate: '30 May 2013',
+    occupancyCertificate: '30 September 2015',
+    image: 'https://res.cloudinary.com/ds5s7shuo/image/upload/v1793882740/Ira_Chaya_ml8lq9.png',
+  },
+  {
+    id: 'hamara-ghar',
+    name: 'Vaswani Hamara Ghar',
+    location: 'Khar West',
+    category: 'Delivered',
+    badge: 'Delivered',
+    year: '2014',
+    completedYear: '2014',
+    configuration: '2 BHK',
+    storeys: '10 storeys',
+    commencementCertificate: '2013',
+    occupancyCertificate: '2014',
+    image: 'https://res.cloudinary.com/ds5s7shuo/image/upload/v1793882744/Hamara_Ghar_z7q3e5.png',
+  },
+  {
+    id: 'exotica',
+    name: 'Vaswani Exotica',
+    location: 'Borivali',
+    category: 'Delivered',
+    badge: 'Delivered',
+    year: '2012',
+    completedYear: '2012',
+    configuration: '2 & 3 BHK',
+    storeys: '13 storeys',
+    commencementCertificate: '2010',
+    occupancyCertificate: '2012',
+    image: 'https://res.cloudinary.com/ds5s7shuo/image/upload/v1793882735/Exotica_a6nrr2.png',
+  },
+  {
+    id: 'belvedere',
+    name: 'Vaswani Belvedere',
+    location: 'Bandra West',
+    category: 'Delivered',
+    badge: 'Delivered',
+    year: '2007',
+    completedYear: '2007',
+    constructionStart: '2005',
+    possessionDate: '30 March 2007',
+    configuration: '3 BHK',
+    amenities: [
+      'Common garden',
+      "Children's play area",
+      'CCTV',
     ],
+    image: 'https://res.cloudinary.com/ds5s7shuo/image/upload/v1790975653/vaswani_belvedere_redesigned_sqvfmt.jpg',
   },
 
   // ─────────────────────────────────────────────────────────────
@@ -178,7 +200,7 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
     completedYear: '2025',
     occupancyCertificate: '23 April 2022',
     buildingHeight: '19 Storeys',
-    image: 'https://res.cloudinary.com/ds5s7shuo/image/upload/v1790975654/vista_one_vaswani_d8lkkw.jpg',
+    image: 'https://res.cloudinary.com/ds5s7shuo/image/upload/v1793882734/Vista_One_tnpcnz.png',
     bedrooms: '2 & 3 BHK Mastercrafted Residences',
     area: '1,100 - 1,950 Sq. Ft.',
     tagline: 'Urban Elevation & Unbroken Horizons in Kandivali West',
@@ -266,7 +288,7 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
     ],
     gallery: [
       {
-        src: 'https://res.cloudinary.com/ds5s7shuo/image/upload/v1790975654/vista_one_vaswani_d8lkkw.jpg',
+        src: 'https://res.cloudinary.com/ds5s7shuo/image/upload/v1793882734/Vista_One_tnpcnz.png',
         caption: 'Vista One Exterior Architectural Tower & Podium Facade',
         category: 'exterior',
       },
@@ -319,7 +341,7 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
     completedYear: '2026',
     occupancyCertificate: 'Full OC Granted',
     buildingHeight: '16 Storeys',
-    image: 'https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1200&q=85',
+    image: 'https://res.cloudinary.com/ds5s7shuo/image/upload/v1793882733/Avania_vxonki.jpg',
     bedrooms: '2, 3 & 4 BHK High-Rise Residences',
     area: '1,400 - 2,800 Sq. Ft.',
     tagline: 'Artisanal Luxury & Timeless Seclusion in Bandra West',
@@ -404,7 +426,7 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
     ],
     gallery: [
       {
-        src: 'https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1200&q=85',
+        src: 'https://res.cloudinary.com/ds5s7shuo/image/upload/v1793882733/Avania_vxonki.jpg',
         caption: 'Avania Architectural Tower Silhouette in Sunset Glow',
         category: 'exterior',
       },
@@ -457,7 +479,7 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
     completedYear: '2024',
     occupancyCertificate: 'Full OC Received',
     buildingHeight: '14 Storeys',
-    image: 'https://res.cloudinary.com/ds5s7shuo/image/upload/v1790975653/Vaswani_Bel_Air.png_20261003022620_cwxncm.jpg',
+    image: 'https://res.cloudinary.com/ds5s7shuo/image/upload/v1793882741/Bel_Air_oujfd2.png',
     bedrooms: '2 & 3 BHK High-Rise Residences',
     area: '1,250 - 2,200 Sq. Ft.',
     tagline: 'A 14-Storey Architectural Jewel in Prime Bandra West',
@@ -542,7 +564,7 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
     ],
     gallery: [
       {
-        src: 'https://res.cloudinary.com/ds5s7shuo/image/upload/v1790975653/Vaswani_Bel_Air.png_20261003022620_cwxncm.jpg',
+        src: 'https://res.cloudinary.com/ds5s7shuo/image/upload/v1793882741/Bel_Air_oujfd2.png',
         caption: 'Bel Air Architectural Facade — 14 Storeys of Refined Bandra Elevation',
         category: 'exterior',
       },
@@ -600,7 +622,7 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
     category: 'Rising now',
     badge: 'Rising now',
     externalUrl: 'https://vaswaniseascape.in',
-    image: 'https://res.cloudinary.com/ds5s7shuo/image/upload/v1779550159/Make_setting_night_time_202605232058_w4cpyk.jpg',
+    image: 'https://res.cloudinary.com/ds5s7shuo/image/upload/v1794083322/Seascape_xwgnaf.png',
     bedrooms: '4 & 5 BHK Coastal Sky Villas',
     area: '2,300 - 4,500 Sq. Ft.',
     tagline: 'Coastal Sky Villas Overlooking the Arabian Sea in Juhu',
@@ -635,34 +657,7 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
   },
 ];
 
-// Additional projects catalog for direct deep links or aliases
-export const ADDITIONAL_PROJECTS: PortfolioProject[] = [
-  {
-    id: 'hamara-ghar',
-    name: 'Hamara Ghar',
-    location: 'Santacruz West',
-    category: 'Delivered',
-    badge: 'Delivered',
-    year: '2005',
-    completedYear: '2005',
-    configuration: '2 & 3 BHK Premium Residences',
-    constructionStart: '2002',
-    possessionDate: '2005',
-    image: 'https://res.cloudinary.com/ds5s7shuo/image/upload/v1790975652/Hamara_Ghar.jpg_20261003023231_b71vrf.jpg',
-  },
-  {
-    id: 'exotica',
-    name: 'Exotica',
-    location: 'Bandra West',
-    category: 'Delivered',
-    badge: 'Delivered',
-    year: '2012',
-    completedYear: '2012',
-    configuration: '3 & 4 BHK Luxury Residences',
-    constructionStart: '2009',
-    possessionDate: '2012',
-    image: 'https://res.cloudinary.com/ds5s7shuo/image/upload/v1790975652/Exotica.png_20261003023004_ukmw81.jpg',
-  },
-];
+// Additional projects catalog (retained for backward compatibility)
+export const ADDITIONAL_PROJECTS: PortfolioProject[] = [];
 
-export const ALL_PROJECTS = [...PORTFOLIO_PROJECTS, ...ADDITIONAL_PROJECTS];
+export const ALL_PROJECTS = PORTFOLIO_PROJECTS;

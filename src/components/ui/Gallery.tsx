@@ -172,7 +172,17 @@ export const FullscreenLightbox: React.FC<{
         initial={{ opacity: 0 }}
         animate={{ opacity: 1 }}
         exit={{ opacity: 0 }}
-        className="fixed inset-0 z-50 bg-[#1A1C1E]/95 backdrop-blur-2xl flex flex-col justify-between p-4 sm:p-8"
+        data-lenis-prevent
+        role="dialog"
+        aria-modal="true"
+        onWheel={(e) => {
+          if (e.deltaY > 25) {
+            handleNext();
+          } else if (e.deltaY < -25) {
+            handlePrev();
+          }
+        }}
+        className="fixed inset-0 z-50 bg-[#1A1C1E]/95 backdrop-blur-2xl flex flex-col justify-between p-4 sm:p-8 select-none"
       >
         {/* Top Controls */}
         <div className="flex items-center justify-between text-[#FAF8F5]">

@@ -159,80 +159,139 @@ export const ProjectDetailPage: React.FC = () => {
 
       <div className="w-full max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-8 space-y-16 sm:space-y-24">
         {/* ───────────────────────────────────────────────────────────── */}
-        {/* 2. HERO SHOWCASE STAGE                                         */}
+        {/* 2. HERO SHOWCASE STAGE — REDESIGNED EDITORIAL SPLIT LAYOUT    */}
+        {/* The building elevation is heroically framed and placed properly */}
+        {/* with dedicated space, zero text occlusion, and refined specs  */}
         {/* ───────────────────────────────────────────────────────────── */}
-        <section className="space-y-8">
-          {/* Main Hero Visual Card */}
-          <div className="relative w-full aspect-[16/10] sm:aspect-[16/9] lg:aspect-[21/9] rounded-[24px] sm:rounded-[36px] overflow-hidden bg-[#1C443B] shadow-[0_25px_70px_-20px_rgba(28,68,59,0.25)] border border-[#1C443B]/15">
-            <img
-              src={project.image}
-              alt={project.name}
-              className="w-full h-full object-cover object-center"
-            />
+        <section className="rounded-[28px] sm:rounded-[36px] bg-[#FAF8F5] border border-[#1C443B]/12 p-6 sm:p-8 lg:p-12 shadow-[0_20px_60px_-15px_rgba(28,68,59,0.08)]">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 xl:gap-16 items-center">
+            
+            {/* LEFT COLUMN: Editorial Narrative, Identity & Key Specifications */}
+            <div className="lg:col-span-6 xl:col-span-7 space-y-6 sm:space-y-8 flex flex-col justify-between order-2 lg:order-1">
+              <div className="space-y-4">
+                {/* Status Badges */}
+                <div className="flex flex-wrap items-center gap-2.5">
+                  <span className="font-sans text-[11px] sm:text-[12px] tracking-[0.2em] uppercase text-white font-medium px-4 py-1.5 rounded-full bg-[#1C443B] shadow-xs">
+                    {project.badge || project.category}
+                  </span>
+                  {project.occupancyCertificate && (
+                    <span className="inline-flex items-center gap-1.5 font-sans text-[11px] sm:text-[12px] tracking-wider uppercase text-[#1C443B] font-medium px-3.5 py-1.5 rounded-full bg-[#8E6B47]/15 border border-[#8E6B47]/30">
+                      <FileCheck className="w-3.5 h-3.5 text-[#8E6B47]" />
+                      <span>OC: {project.occupancyCertificate}</span>
+                    </span>
+                  )}
+                  {project.completedYear && (
+                    <span className="font-sans text-[11px] sm:text-[12px] tracking-wider uppercase text-[#1C443B]/70 font-mono px-3 py-1 rounded-full bg-[#1C443B]/[0.05] border border-[#1C443B]/10">
+                      Handed Over {project.completedYear}
+                    </span>
+                  )}
+                </div>
 
-            {/* Gradient Scrim */}
-            <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-black/20 pointer-events-none" />
+                {/* Project Title */}
+                <div>
+                  <h1 className="font-editorial text-[44px] sm:text-[56px] lg:text-[68px] font-light leading-[1.05] tracking-tight text-[#1C443B]">
+                    {project.name}
+                  </h1>
+                  <div className="flex items-center gap-2 text-[#1C443B]/75 font-sans text-[14px] sm:text-[16px] mt-2">
+                    <MapPin className="w-4 h-4 text-[#8E6B47] shrink-0" />
+                    <span>{project.location}</span>
+                  </div>
+                </div>
 
-            {/* Top Badges */}
-            <div className="absolute top-5 sm:top-8 left-5 sm:left-8 z-10 flex flex-wrap items-center gap-2.5">
-              <span className="font-sans text-[11px] sm:text-[12px] tracking-widest uppercase text-white font-medium px-4 py-1.5 rounded-full bg-black/60 backdrop-blur-md border border-white/20">
-                {project.badge || project.category}
-              </span>
-              {project.occupancyCertificate && (
-                <span className="inline-flex items-center gap-1.5 font-sans text-[11px] sm:text-[12px] tracking-wider uppercase text-[#E8DFD1] font-medium px-3.5 py-1.5 rounded-full bg-[#8E6B47]/80 backdrop-blur-md border border-white/20">
-                  <FileCheck className="w-3.5 h-3.5" />
-                  <span>OC: {project.occupancyCertificate}</span>
-                </span>
-              )}
-            </div>
-
-            {/* Bottom Hero Typography */}
-            <div className="absolute bottom-6 sm:bottom-10 left-6 sm:left-10 right-6 sm:right-10 z-10 text-white space-y-2 sm:space-y-3">
-              <div className="flex items-center gap-2 text-white/80 font-sans text-[13px] sm:text-[15px]">
-                <MapPin className="w-4 h-4 text-[#E8DFD1]" />
-                <span>{project.location}</span>
-                {project.completedYear && (
-                  <>
-                    <span className="text-white/40">•</span>
-                    <span>Handed Over {project.completedYear}</span>
-                  </>
+                {/* Tagline / Subtitle */}
+                {project.tagline && (
+                  <p className="font-sans text-[17px] sm:text-[19px] lg:text-[21px] text-[#1C443B]/85 font-light leading-relaxed border-l-2 border-[#8E6B47] pl-4 pt-1">
+                    {project.tagline}
+                  </p>
                 )}
               </div>
 
-              <h1 className="font-editorial text-[38px] sm:text-[54px] lg:text-[72px] font-light leading-[1.05] tracking-tight text-[#FAF8F5]">
-                {project.name}
-              </h1>
-
-              {project.tagline && (
-                <p className="font-sans text-[16px] sm:text-[19px] lg:text-[21px] text-[#E8DFD1] font-light max-w-3xl leading-relaxed">
-                  {project.tagline}
-                </p>
-              )}
-            </div>
-          </div>
-
-          {/* Quick Metrics Bar */}
-          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3 sm:gap-4 p-4 sm:p-6 rounded-[24px] bg-[#FAF8F5] border border-[#1C443B]/10 shadow-sm">
-            {(project.keyStats || [
-              { label: 'Completion', value: project.completedYear || 'Delivered' },
-              { label: 'Status', value: project.status || 'Handed Over' },
-              { label: 'Location', value: project.location },
-              { label: 'Bedrooms', value: project.bedrooms || '2 & 3 BHK' },
-              { label: 'Carpet Area', value: project.area || 'Spacious Layouts' },
-              { label: 'Height', value: project.buildingHeight || 'High Rise' },
-            ]).map((stat, i) => (
-              <div
-                key={i}
-                className="space-y-1 border-l-2 border-[#8E6B47]/40 pl-3.5 py-1"
-              >
-                <span className="block font-sans text-[11px] sm:text-[12px] uppercase tracking-wider text-[#1C443B]/60 font-medium">
-                  {stat.label}
-                </span>
-                <span className="block font-sans text-[14px] sm:text-[15px] font-semibold text-[#1C443B] leading-tight">
-                  {stat.value}
-                </span>
+              {/* Quick Metrics Grid */}
+              <div className="grid grid-cols-2 sm:grid-cols-3 gap-3 sm:gap-4 p-4 sm:p-5 rounded-[20px] bg-white border border-[#1C443B]/10 shadow-xs">
+                {(project.keyStats || [
+                  { label: 'Completion', value: project.completedYear || 'Delivered' },
+                  { label: 'Status', value: project.status || 'Handed Over' },
+                  { label: 'Location', value: project.location },
+                  { label: 'Bedrooms', value: project.bedrooms || '2 & 3 BHK' },
+                  { label: 'Carpet Area', value: project.area || 'Spacious Layouts' },
+                  { label: 'Height', value: project.buildingHeight || 'High Rise' },
+                ]).slice(0, 6).map((stat, i) => (
+                  <div
+                    key={i}
+                    className="space-y-1 border-l-2 border-[#8E6B47]/30 pl-3 py-0.5"
+                  >
+                    <span className="block font-sans text-[11px] uppercase tracking-wider text-[#1C443B]/60 font-medium">
+                      {stat.label}
+                    </span>
+                    <span className="block font-sans text-[14px] sm:text-[15px] font-semibold text-[#1C443B] leading-tight">
+                      {stat.value}
+                    </span>
+                  </div>
+                ))}
               </div>
-            ))}
+
+              {/* Primary Call to Action Buttons */}
+              <div className="flex flex-wrap items-center gap-4 pt-2">
+                <button
+                  onClick={openEnquiryDrawer}
+                  onMouseEnter={() => setCursorVariant('pointer')}
+                  onMouseLeave={resetCursor}
+                  className="inline-flex items-center gap-2.5 px-7 py-3.5 rounded-full bg-[#1C443B] hover:bg-[#1C3D35] text-white font-sans text-[13px] sm:text-[14px] uppercase tracking-wider font-semibold transition-all cursor-pointer shadow-md hover:scale-[1.02] active:scale-[0.98]"
+                >
+                  <PhoneCall className="w-4 h-4" />
+                  <span>Schedule Private Tour</span>
+                </button>
+
+                <button
+                  onClick={openEnquiryDrawer}
+                  onMouseEnter={() => setCursorVariant('pointer')}
+                  onMouseLeave={resetCursor}
+                  className="inline-flex items-center gap-2 px-6 py-3.5 rounded-full border border-[#1C443B]/25 hover:border-[#1C443B] bg-white text-[#1C443B] font-sans text-[13px] sm:text-[14px] uppercase tracking-wider font-semibold transition-all cursor-pointer shadow-xs hover:bg-[#FAF8F5]"
+                >
+                  <Download className="w-4 h-4 text-[#8E6B47]" />
+                  <span>Brochure</span>
+                </button>
+
+                <button
+                  onClick={handleShare}
+                  onMouseEnter={() => setCursorVariant('pointer')}
+                  onMouseLeave={resetCursor}
+                  className="inline-flex items-center gap-1.5 px-4 py-3.5 rounded-full border border-[#1C443B]/15 hover:border-[#1C443B]/40 bg-white/60 text-[#1C443B]/80 hover:text-[#1C443B] text-[13px] font-sans font-medium transition-all cursor-pointer"
+                  title="Share project"
+                >
+                  <Share2 className="w-4 h-4" />
+                  <span>{copiedLink ? 'Copied' : 'Share'}</span>
+                </button>
+              </div>
+            </div>
+
+            {/* RIGHT COLUMN: The Architectural Elevation Image — Placed with Reverence & Full Clarity */}
+            <div className="lg:col-span-6 xl:col-span-5 order-1 lg:order-2">
+              <div className="relative w-full aspect-[3/4] sm:aspect-[4/5] lg:aspect-[3/4] max-h-[640px] rounded-[24px] sm:rounded-[30px] overflow-hidden bg-[#ECE8DF] border border-[#1C443B]/15 shadow-[0_12px_40px_rgba(28,68,59,0.12)] p-3 sm:p-4 flex items-center justify-center group">
+                {/* Clean Ivory Architectural Pedestal Backdrop (No messy blur duplicate) */}
+                <div className="absolute inset-0 bg-gradient-to-b from-[#FAF8F5]/80 via-[#ECE8DF] to-[#E2DDD2] pointer-events-none" />
+
+                {/* The Architectural Building Elevation Photograph — Properly Placed & Full Height */}
+                <img
+                  src={project.image}
+                  alt={project.name}
+                  className="relative z-10 w-full h-full object-contain rounded-[18px] transition-transform duration-700 ease-out group-hover:scale-[1.02]"
+                />
+
+                {/* Corner Enlarge Action */}
+                <button
+                  onClick={() => setActiveGalleryIndex(0)}
+                  onMouseEnter={() => setCursorVariant('pointer')}
+                  onMouseLeave={resetCursor}
+                  className="absolute bottom-4 right-4 z-20 px-3 py-1.5 rounded-full bg-white/90 hover:bg-white text-[#1C443B] backdrop-blur-md border border-[#1C443B]/10 flex items-center gap-1.5 text-[11px] font-sans font-medium shadow-sm transition-all cursor-pointer"
+                  title="View full elevation"
+                >
+                  <Maximize2 className="w-3.5 h-3.5" />
+                  <span>Enlarge</span>
+                </button>
+              </div>
+            </div>
+
           </div>
         </section>
 
@@ -458,12 +517,12 @@ export const ProjectDetailPage: React.FC = () => {
                 onClick={() => setActiveGalleryIndex(idx)}
                 onMouseEnter={() => setCursorVariant('pointer')}
                 onMouseLeave={resetCursor}
-                className="group relative aspect-[4/3] rounded-[20px] overflow-hidden bg-[#1C443B] cursor-pointer shadow-md"
+                className="group relative aspect-[4/3] rounded-[20px] overflow-hidden bg-[#ECE8DF] border border-[#1C443B]/10 cursor-pointer shadow-sm flex items-center justify-center"
               >
                 <img
                   src={img.src}
                   alt={img.caption}
-                  className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700 ease-out"
+                  className="w-full h-full object-cover transition-transform duration-500 ease-out group-hover:scale-105"
                   loading="lazy"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 p-4 flex flex-col justify-end text-white">
@@ -593,11 +652,11 @@ export const ProjectDetailPage: React.FC = () => {
                   onMouseLeave={resetCursor}
                   className="group rounded-[24px] bg-[#FAF8F5] border border-[#1C443B]/10 p-5 hover:bg-white hover:border-[#1C443B]/30 hover:shadow-xl transition-all duration-300 cursor-pointer flex flex-col sm:flex-row gap-5 items-center"
                 >
-                  <div className="w-full sm:w-44 h-40 sm:h-36 rounded-[18px] overflow-hidden bg-[#1C443B] shrink-0">
+                  <div className="w-full sm:w-44 h-40 sm:h-36 rounded-[18px] overflow-hidden bg-[#ECE8DF] border border-[#1C443B]/10 shrink-0 relative flex items-center justify-center p-2.5">
                     <img
                       src={p.image}
                       alt={p.name}
-                      className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                      className="w-full h-full object-contain rounded-[10px] group-hover:scale-105 transition-transform duration-500"
                     />
                   </div>
                   <div className="space-y-2 flex-1 w-full">
@@ -626,10 +685,26 @@ export const ProjectDetailPage: React.FC = () => {
       {/* ───────────────────────────────────────────────────────────── */}
       <AnimatePresence>
         {activeGalleryIndex !== null && (
-          <div className="fixed inset-0 z-50 flex items-center justify-center p-4 sm:p-8 bg-black/90 backdrop-blur-md">
+          <div
+            data-lenis-prevent
+            role="dialog"
+            aria-modal="true"
+            onWheel={(e) => {
+              if (e.deltaY > 25) {
+                setActiveGalleryIndex((prev) =>
+                  prev !== null ? (prev + 1) % galleryItems.length : null
+                );
+              } else if (e.deltaY < -25) {
+                setActiveGalleryIndex((prev) =>
+                  prev !== null ? (prev - 1 + galleryItems.length) % galleryItems.length : null
+                );
+              }
+            }}
+            className="fixed inset-0 z-50 flex items-center justify-center p-4 sm:p-8 bg-black/90 backdrop-blur-md select-none"
+          >
             <button
               onClick={() => setActiveGalleryIndex(null)}
-              className="absolute top-6 right-6 p-2 rounded-full bg-white/10 hover:bg-white/20 text-white transition-colors cursor-pointer"
+              className="absolute top-6 right-6 p-2 rounded-full bg-white/10 hover:bg-white/20 text-white transition-colors cursor-pointer z-10"
               aria-label="Close image preview"
             >
               <X className="w-6 h-6" />
