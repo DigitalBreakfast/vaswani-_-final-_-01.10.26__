@@ -44,7 +44,7 @@ export const Philosophy: React.FC = () => {
                 viewport={{ once: true, margin: '-40px' }}
                 transition={{ duration: 1.0, delay: 0.08, ease: easeTransition }}
               >
-                <h2 className="font-editorial text-[52px] sm:text-[65px] lg:text-[73px] xl:text-[82px] font-light leading-[1.04] tracking-tight text-[#135A5C]">
+                <h2 className="font-editorial text-[48px] sm:text-[60px] lg:text-[68px] xl:text-[76px] font-light leading-[1.04] tracking-tight text-[#135A5C]">
                   Simply Feels <span className="italic font-normal">Right.</span>
                 </h2>
               </motion.div>

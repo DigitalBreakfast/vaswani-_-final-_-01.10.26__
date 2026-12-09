@@ -135,7 +135,7 @@ export const WhereItAllBegan: React.FC = () => {
                 <span className="font-sans text-[16px] md:text-[17px] lg:text-[18px] tracking-[0.2em] uppercase text-[#E8D6C5] font-semibold block">
                   FOUNDERS & PRINCIPALS
                 </span>
-                <p className="font-editorial text-[39px] md:text-[48px] lg:text-[60px] font-light text-[#FAF8F5] tracking-tight leading-tight">
+                <p className="font-editorial text-[36px] md:text-[44px] lg:text-[56px] font-light text-[#FAF8F5] tracking-tight leading-tight">
                   Mr. Ramesh Vaswani & Mr. Maniklal Vaswani
                 </p>
                 <p className="font-sans text-[16px] md:text-[17px] lg:text-[18px] text-[#D8E6E0] font-light tracking-wide">
@@ -169,7 +169,7 @@ export const WhereItAllBegan: React.FC = () => {
               </div>
 
               {/* Section Heading - Level 02: 56px desktop, 44px tablet, 36px mobile */}
-              <h2 className="font-editorial text-[39px] md:text-[48px] lg:text-[60px] font-light leading-[1.1] tracking-tight text-[#135A5C]">
+              <h2 className="font-editorial text-[36px] md:text-[44px] lg:text-[56px] font-light leading-[1.1] tracking-tight text-[#135A5C]">
                 Where It All <br />
                 <span className="italic font-normal text-[#1A4E40]">Began</span>
               </h2>

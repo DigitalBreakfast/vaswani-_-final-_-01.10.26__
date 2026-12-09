@@ -78,7 +78,7 @@ export const WhatWeStandFor: React.FC = () => {
           </span>
 
           {/* Section Heading - Level 02: Cormorant Garamond */}
-          <h2 className="font-editorial text-[39px] md:text-[48px] lg:text-[60px] font-light leading-[1.1] text-[#1C443B] tracking-tight">
+          <h2 className="font-editorial text-[36px] md:text-[44px] lg:text-[56px] font-light leading-[1.1] text-[#1C443B] tracking-tight">
             What we hold ourselves to.
           </h2>
 
@@ -122,10 +122,10 @@ export const WhatWeStandFor: React.FC = () => {
                   
                   {/* Left Column (5 of 12 cols): Numeral + Title aligned on same baseline */}
                   <div className="lg:col-span-5 flex items-baseline gap-5 sm:gap-6">
-                    <span className="font-editorial text-[39px] sm:text-[43px] lg:text-[48px] font-light text-[#C5A880] leading-none shrink-0 w-12 sm:w-14">
+                    <span className="font-editorial text-[36px] sm:text-[40px] lg:text-[44px] font-light text-[#C5A880] leading-none shrink-0 w-12 sm:w-14">
                       {card.number}
                     </span>
-                    <h3 className="font-editorial text-[26px] sm:text-[32px] lg:text-[37px] font-light text-white tracking-tight leading-[1.2] group-hover:text-[#FAF8F5] transition-colors">
+                    <h3 className="font-editorial text-[26px] sm:text-[30px] lg:text-[34px] font-light text-white tracking-tight leading-[1.2] group-hover:text-[#FAF8F5] transition-colors">
                       {card.title}
                     </h3>
                   </div>

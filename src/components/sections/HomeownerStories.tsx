@@ -131,7 +131,7 @@ export const HomeownerStories: React.FC = () => {
             <span className="font-sans text-[13px] sm:text-[14px] tracking-[0.25em] uppercase text-[#135A5C]/70 font-semibold block">
               VOICES OF OUR RESIDENTS
             </span>
-            <h2 className="font-editorial text-[41px] sm:text-[52px] lg:text-[63px] font-light leading-[1.08] text-[#135A5C] tracking-tight">
+            <h2 className="font-editorial text-[38px] sm:text-[48px] lg:text-[58px] font-light leading-[1.08] text-[#135A5C] tracking-tight">
               Told by the people who live here.
             </h2>
           </motion.div>
@@ -190,7 +190,7 @@ export const HomeownerStories: React.FC = () => {
             >
               {/* Subtle architectural watermark quote */}
               <div 
-                className="absolute top-6 right-8 text-white/[0.05] font-editorial text-[151px] sm:text-[194px] leading-none select-none pointer-events-none"
+                className="absolute top-6 right-8 text-white/[0.05] font-editorial text-[140px] sm:text-[180px] leading-none select-none pointer-events-none"
                 aria-hidden="true"
               >
                 “
@@ -214,7 +214,7 @@ export const HomeownerStories: React.FC = () => {
                     </div>
 
                     {/* Main Quote */}
-                    <blockquote className="font-editorial text-[24px] sm:text-[28px] lg:text-[37px] font-light leading-[1.38] text-white tracking-tight">
+                    <blockquote className="font-editorial text-[24px] sm:text-[28px] lg:text-[34px] font-light leading-[1.38] text-white tracking-tight">
                       “{TESTIMONIALS[activeIndex].quote}”
                     </blockquote>
                   </div>

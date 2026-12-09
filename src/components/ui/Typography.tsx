@@ -28,7 +28,7 @@ export const HeroDisplay: React.FC<BaseTypographyProps & { uppercase?: boolean; 
 }) => {
   return (
     <Component
-      className={`font-editorial text-[56px] md:text-[78px] lg:text-[95px] font-light text-[#1A1C1E] tracking-tight leading-[1.02] ${
+      className={`font-editorial text-[52px] md:text-[72px] lg:text-[88px] font-light text-[#1A1C1E] tracking-tight leading-[1.02] ${
         uppercase ? 'uppercase tracking-wide' : ''
       } ${italic ? 'italic' : ''} ${className}`}
       {...props}
@@ -64,7 +64,7 @@ export const SectionHeading: React.FC<BaseTypographyProps & {
     <div className="space-y-4">
       {badge && <Eyebrow dot>{badge}</Eyebrow>}
       <Component
-        className={`font-editorial text-[39px] md:text-[48px] lg:text-[60px] font-light text-[#1A1C1E] tracking-tight leading-[1.1] ${
+        className={`font-editorial text-[36px] md:text-[44px] lg:text-[56px] font-light text-[#1A1C1E] tracking-tight leading-[1.1] ${
           italic ? 'italic' : ''
         } ${className}`}
         {...props}
@@ -90,7 +90,7 @@ export const DisplayLarge: React.FC<BaseTypographyProps & { uppercase?: boolean;
 }) => {
   return (
     <Component
-      className={`font-editorial text-[39px] md:text-[48px] lg:text-[60px] font-light text-[#1A1C1E] tracking-tight leading-[1.1] ${
+      className={`font-editorial text-[36px] md:text-[44px] lg:text-[56px] font-light text-[#1A1C1E] tracking-tight leading-[1.1] ${
         uppercase ? 'uppercase tracking-wider' : ''
       } ${italic ? 'italic' : ''} ${className}`}
       {...props}
@@ -239,7 +239,7 @@ export const EditorialQuote: React.FC<BaseTypographyProps & {
 }) => {
   return (
     <blockquote className={`relative pl-6 sm:pl-8 border-l-2 border-[#1E5E45] space-y-4 my-8 ${className}`} {...props}>
-      <p className="font-editorial italic font-light text-[39px] md:text-[48px] lg:text-[60px] leading-[1.1] text-[#1A1C1E]">
+      <p className="font-editorial italic font-light text-[36px] md:text-[44px] lg:text-[56px] leading-[1.1] text-[#1A1C1E]">
         "{children}"
       </p>
       {(author || role) && (
@@ -277,7 +277,7 @@ export const AgencyStat: React.FC<{
     <div className={`space-y-2 ${className}`}>
       <div className="flex items-baseline gap-2">
         <span
-          className={`font-editorial font-light text-[39px] md:text-[48px] lg:text-[60px] text-[#1A1C1E] leading-none ${
+          className={`font-editorial font-light text-[36px] md:text-[44px] lg:text-[56px] text-[#1A1C1E] leading-none ${
             stroke ? 'text-transparent [-webkit-text-stroke:1.5px_#1A1C1E]' : ''
           }`}
         >
@@ -311,7 +311,7 @@ export const AgencyNumber: React.FC<BaseTypographyProps & { stroke?: boolean }> 
 }) => {
   return (
     <span
-      className={`font-editorial font-light leading-none inline-block text-[56px] md:text-[78px] lg:text-[95px] ${
+      className={`font-editorial font-light leading-none inline-block text-[52px] md:text-[72px] lg:text-[88px] ${
         stroke
           ? 'text-transparent [-webkit-text-stroke:1.5px_rgba(26,28,30,0.22)]'
           : 'text-[#1A1C1E]/20'

@@ -202,7 +202,7 @@ export const ProductsPage: React.FC = () => {
           {/* Header Strip with Category Filter Tabs */}
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 border-b border-[#1C443B]/10 pb-6 pt-2 sm:pt-4">
             <div>
-              <h2 className="font-editorial text-[39px] md:text-[48px] lg:text-[58px] font-light text-[#1C443B] tracking-tight leading-[1.1]">
+              <h2 className="font-editorial text-[36px] md:text-[44px] lg:text-[54px] font-light text-[#1C443B] tracking-tight leading-[1.1]">
                 Our Projects
               </h2>
             </div>
@@ -430,7 +430,7 @@ export const ProductsPage: React.FC = () => {
                 <span className="font-sans text-[12px] sm:text-[12px] tracking-[0.2em] uppercase text-[#8E6B47] font-semibold block">
                   {selectedProject.category} • {selectedProject.year || selectedProject.completedYear}
                 </span>
-                <h3 className="font-editorial text-[37px] sm:text-[45px] md:text-[52px] font-light text-[#1C443B] leading-[1.1] tracking-tight">
+                <h3 className="font-editorial text-[34px] sm:text-[42px] md:text-[48px] font-light text-[#1C443B] leading-[1.1] tracking-tight">
                   {selectedProject.name}
                 </h3>
                 <div className="flex items-start gap-2 text-[14px] sm:text-[15px] font-sans text-[#1C443B]/75 pt-1">

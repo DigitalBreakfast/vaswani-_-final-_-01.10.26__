@@ -78,7 +78,7 @@ export const AboutFinalCTA: React.FC<AboutFinalCTAProps> = ({
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: '-60px' }}
             transition={{ duration: 1, delay: 0.1, ease: luxuryEase }}
-            className="font-editorial text-[39px] md:text-[48px] lg:text-[60px] font-light leading-[1.08] tracking-tight text-white mb-6 sm:mb-8"
+            className="font-editorial text-[36px] md:text-[44px] lg:text-[56px] font-light leading-[1.08] tracking-tight text-white mb-6 sm:mb-8"
           >
             <span className="block">Find A Place That</span>
             <span className="block italic font-normal text-[#F4EFE6]">

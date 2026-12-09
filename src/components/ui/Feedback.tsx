@@ -26,7 +26,7 @@ export const EmptyState: React.FC<{
         {icon}
       </div>
       <div className="space-y-2">
-        <h4 className="font-editorial text-[39px] md:text-[48px] font-light text-[#1A1C1E] leading-[1.1]">{title}</h4>
+        <h4 className="font-editorial text-[36px] md:text-[44px] font-light text-[#1A1C1E] leading-[1.1]">{title}</h4>
         <p className="font-sans text-[16px] md:text-[17px] lg:text-[18px] text-[#6C7382] max-w-sm leading-relaxed">{description}</p>
       </div>
       {actionText && (

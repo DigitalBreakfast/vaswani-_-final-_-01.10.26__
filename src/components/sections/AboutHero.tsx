@@ -82,7 +82,7 @@ export const AboutHero: React.FC<AboutHeroProps> = () => {
             initial={{ opacity: 0, y: 35 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 1.1, delay: 0.25, ease: [0.16, 1, 0.3, 1] }}
-            className="font-editorial text-[56px] md:text-[78px] lg:text-[95px] font-light leading-[1.02] tracking-tight text-[#1C443B]"
+            className="font-editorial text-[52px] md:text-[72px] lg:text-[88px] font-light leading-[1.02] tracking-tight text-[#1C443B]"
           >
             <span className="block">Building Places That</span>
             <span className="block mt-1 sm:mt-2">

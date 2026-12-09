@@ -39,7 +39,7 @@ export const GrowingAcrossIndia: React.FC = () => {
         {/* ========================================================================= */}
         <div className="pb-6 border-b border-[#135A5C]/15">
           <div className="space-y-2 max-w-2xl">
-            <h2 className="font-editorial text-[39px] md:text-[48px] lg:text-[56px] font-light leading-[1.1] text-[#135A5C] tracking-tight">
+            <h2 className="font-editorial text-[36px] md:text-[44px] lg:text-[52px] font-light leading-[1.1] text-[#135A5C] tracking-tight">
               Growing Across{' '}
               <span className="italic font-normal text-[#1E5E45]">India.</span>
             </h2>
@@ -67,7 +67,7 @@ export const GrowingAcrossIndia: React.FC = () => {
                     </span>
                   </div>
 
-                  <h3 className="font-editorial text-[39px] sm:text-[48px] lg:text-[52px] font-light text-white tracking-tight leading-[1.05]">
+                  <h3 className="font-editorial text-[36px] sm:text-[44px] lg:text-[48px] font-light text-white tracking-tight leading-[1.05]">
                     {city.name}
                   </h3>
 

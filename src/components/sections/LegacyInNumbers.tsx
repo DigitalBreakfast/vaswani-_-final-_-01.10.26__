@@ -161,7 +161,7 @@ export const LegacyInNumbers: React.FC = () => {
             {/* Monumental Editorial Number - Level 02 Scale */}
             <div className="relative">
               <span
-                className="font-editorial text-[39px] md:text-[48px] lg:text-[60px] font-light leading-none text-[#1A1C1E] transition-all duration-500 block"
+                className="font-editorial text-[36px] md:text-[44px] lg:text-[56px] font-light leading-none text-[#1A1C1E] transition-all duration-500 block"
               >
                 {count72}
               </span>
@@ -209,7 +209,7 @@ export const LegacyInNumbers: React.FC = () => {
             {/* Monumental Editorial Number - Level 02 Scale */}
             <div className="relative">
               <span
-                className="font-editorial text-[39px] md:text-[48px] lg:text-[60px] font-light leading-none text-[#1A1C1E] transition-all duration-500 block"
+                className="font-editorial text-[36px] md:text-[44px] lg:text-[56px] font-light leading-none text-[#1A1C1E] transition-all duration-500 block"
               >
                 {count113}
                 <span className="text-[#1E5E45] font-light ml-1">M</span>
@@ -261,7 +261,7 @@ export const LegacyInNumbers: React.FC = () => {
             {/* Monumental Editorial Number - Level 02 Scale */}
             <div className="relative">
               <span
-                className="font-editorial text-[39px] md:text-[48px] lg:text-[60px] font-light leading-none text-[#1A1C1E] transition-all duration-500 block"
+                className="font-editorial text-[36px] md:text-[44px] lg:text-[56px] font-light leading-none text-[#1A1C1E] transition-all duration-500 block"
               >
                 {count5000}
                 <span className="text-[#1E5E45] font-light ml-1">+</span>

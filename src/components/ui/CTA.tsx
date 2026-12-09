@@ -34,7 +34,7 @@ export const EditorialSplitCTA: React.FC<{
           <span className="font-sans text-[16px] md:text-[17px] lg:text-[18px] uppercase tracking-wide text-[#1E5E45] font-semibold block">
             {subtitle}
           </span>
-          <h3 className="font-editorial text-[39px] md:text-[48px] lg:text-[60px] font-light text-[#1A1C1E] leading-[1.1]">
+          <h3 className="font-editorial text-[36px] md:text-[44px] lg:text-[56px] font-light text-[#1A1C1E] leading-[1.1]">
             {title}
           </h3>
           <p className="font-sans text-[16px] md:text-[17px] lg:text-[18px] text-[#525866] leading-relaxed max-w-xl">
@@ -93,7 +93,7 @@ export const FullscreenCTA: React.FC<{
       <span className="font-sans text-[16px] md:text-[17px] lg:text-[18px] uppercase tracking-wide text-[#1E5E45] font-semibold block">
         The Vaswani Experience
       </span>
-      <h3 className="font-editorial text-[39px] md:text-[48px] lg:text-[60px] font-light text-[#1A1C1E] leading-[1.1] max-w-3xl mx-auto">
+      <h3 className="font-editorial text-[36px] md:text-[44px] lg:text-[56px] font-light text-[#1A1C1E] leading-[1.1] max-w-3xl mx-auto">
         {title}
       </h3>
       <p className="font-sans text-[20px] md:text-[22px] lg:text-[24px] text-[#525866] max-w-[700px] mx-auto font-light leading-[1.5]">
@@ -139,7 +139,7 @@ export const ImageBannerCTA: React.FC<{
         <span className="px-4 py-1.5 rounded-full bg-[#1E5E45]/80 text-[#FAF8F5] font-sans text-[16px] md:text-[17px] lg:text-[18px] uppercase tracking-wide font-semibold backdrop-blur-md inline-block">
           {subtitle}
         </span>
-        <h3 className="font-editorial text-[39px] md:text-[48px] lg:text-[60px] font-light leading-[1.1]">
+        <h3 className="font-editorial text-[36px] md:text-[44px] lg:text-[56px] font-light leading-[1.1]">
           {title}
         </h3>
         <Button variant="primary" size="md" onClick={onAction || openEnquiryDrawer} showArrow>

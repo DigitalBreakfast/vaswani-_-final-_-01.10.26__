@@ -131,7 +131,7 @@ export const BuildingBeyond: React.FC = () => {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: '-50px' }}
             transition={{ duration: 0.8, delay: 0.1, ease: luxuryEase }}
-            className="font-editorial text-[41px] sm:text-[50px] lg:text-[60px] font-light leading-[1.1] tracking-tight text-[#1C443B] mb-4"
+            className="font-editorial text-[38px] sm:text-[46px] lg:text-[56px] font-light leading-[1.1] tracking-tight text-[#1C443B] mb-4"
           >
             Building beyond <span className="italic font-normal text-[#8E6B47]">homes.</span>
           </motion.h2>
@@ -194,7 +194,7 @@ export const BuildingBeyond: React.FC = () => {
                 <span className="font-sans text-[12px] sm:text-[13px] tracking-[0.25em] uppercase text-[#8E6B47] font-semibold block mb-2">
                   SWES PARTNERSHIP
                 </span>
-                <h3 className="font-editorial text-[28px] sm:text-[37px] lg:text-[41px] font-light leading-tight text-[#1C443B] group-hover:text-[#8E6B47] transition-colors mb-3.5">
+                <h3 className="font-editorial text-[28px] sm:text-[34px] lg:text-[38px] font-light leading-tight text-[#1C443B] group-hover:text-[#8E6B47] transition-colors mb-3.5">
                   Empowering young minds.
                 </h3>
                 <p className="font-sans text-[16px] sm:text-[17px] text-[#1C443B]/80 font-normal leading-relaxed">
@@ -253,7 +253,7 @@ export const BuildingBeyond: React.FC = () => {
                 <span className="font-sans text-[12px] sm:text-[13px] tracking-[0.25em] uppercase text-[#8E6B47] font-semibold block mb-2">
                   SPARSH INITIATIVE
                 </span>
-                <h3 className="font-editorial text-[28px] sm:text-[37px] lg:text-[41px] font-light leading-tight text-[#1C443B] group-hover:text-[#8E6B47] transition-colors mb-3.5">
+                <h3 className="font-editorial text-[28px] sm:text-[34px] lg:text-[38px] font-light leading-tight text-[#1C443B] group-hover:text-[#8E6B47] transition-colors mb-3.5">
                   Clean water, for every family.
                 </h3>
                 <p className="font-sans text-[16px] sm:text-[17px] text-[#1C443B]/80 font-normal leading-relaxed">
@@ -321,7 +321,7 @@ export const BuildingBeyond: React.FC = () => {
                 <span className="font-sans text-[14px] sm:text-[15px] tracking-[0.25em] uppercase text-[#8E6B47] font-semibold block">
                   {modalDetails[activeModal].initiative}
                 </span>
-                <h3 className="font-editorial text-[37px] sm:text-[45px] lg:text-[52px] font-light text-[#1C443B] leading-tight">
+                <h3 className="font-editorial text-[34px] sm:text-[42px] lg:text-[48px] font-light text-[#1C443B] leading-tight">
                   {modalDetails[activeModal].title}
                 </h3>
               </div>
@@ -343,7 +343,7 @@ export const BuildingBeyond: React.FC = () => {
               <div className="grid grid-cols-3 gap-3 mb-6 p-4 rounded-xl bg-white border border-[#1C443B]/10 text-center">
                 {modalDetails[activeModal].metrics.map((m, idx) => (
                   <div key={idx} className={idx === 1 ? 'border-x border-[#1C443B]/10' : ''}>
-                    <div className="font-editorial text-[26px] sm:text-[35px] font-light text-[#1C443B]">{m.value}</div>
+                    <div className="font-editorial text-[26px] sm:text-[32px] font-light text-[#1C443B]">{m.value}</div>
                     <div className="font-sans text-[12px] sm:text-[13px] tracking-wider uppercase text-[#8E6B47] font-medium">{m.label}</div>
                   </div>
                 ))}

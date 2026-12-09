@@ -152,7 +152,7 @@ export const ArchitecturalPerspectives: React.FC = () => {
               </div>
 
               {/* Project Title - Level 02: Cormorant Garamond 56px desktop, 44px tablet, 36px mobile */}
-              <h3 className="font-editorial text-[39px] md:text-[48px] lg:text-[60px] text-white font-light leading-[1.08] tracking-tight">
+              <h3 className="font-editorial text-[36px] md:text-[44px] lg:text-[56px] text-white font-light leading-[1.08] tracking-tight">
                 {frame.name}
               </h3>
 

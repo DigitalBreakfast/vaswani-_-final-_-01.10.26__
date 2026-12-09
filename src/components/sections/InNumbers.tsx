@@ -123,7 +123,7 @@ export const InNumbers: React.FC<InNumbersProps> = ({ className = '' }) => {
                 <div>
                   {/* Metric Numeral */}
                   <div className="flex items-baseline mb-1">
-                    <span className="font-editorial text-[43px] sm:text-[56px] lg:text-[69px] font-light leading-none tracking-tight text-[#135A5C]">
+                    <span className="font-editorial text-[40px] sm:text-[52px] lg:text-[64px] font-light leading-none tracking-tight text-[#135A5C]">
                       {item.numeral}
                       {item.suffix && (
                         <span className="font-editorial font-light text-[#C4A265] ml-0.5">

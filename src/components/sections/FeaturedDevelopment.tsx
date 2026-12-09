@@ -106,7 +106,7 @@ export const FeaturedDevelopment: React.FC = () => {
               {/* Section Heading / Project Title - Level 02 */}
               <motion.h2
                 variants={itemVariants}
-                className="font-editorial text-[39px] md:text-[48px] lg:text-[60px] font-light leading-[1.08] tracking-tight"
+                className="font-editorial text-[36px] md:text-[44px] lg:text-[56px] font-light leading-[1.08] tracking-tight"
               >
                 <span className="block italic font-normal text-[#d7c2a3]">
                   SEASCAPE
