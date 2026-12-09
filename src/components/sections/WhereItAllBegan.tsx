@@ -95,7 +95,7 @@ export const WhereItAllBegan: React.FC = () => {
 
               {/* Carousel Navigation Pill Controls */}
               <div className="absolute top-5 right-5 z-20 flex items-center gap-2">
-                <div className="flex items-center gap-1.5 px-3 py-1 rounded-full bg-black/45 backdrop-blur-md border border-white/20 text-white font-sans text-[11px] sm:text-[12px] tracking-wider uppercase font-medium">
+                <div className="flex items-center gap-1.5 px-3 py-1 rounded-full bg-black/45 backdrop-blur-md border border-white/20 text-white font-sans text-[12px] sm:text-[12px] tracking-wider uppercase font-medium">
                   <span>{String(currentImageIndex + 1).padStart(2, '0')}</span>
                   <span className="text-white/40">/</span>
                   <span className="text-white/60">{String(FOUNDER_IMAGES.length).padStart(2, '0')}</span>

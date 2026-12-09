@@ -88,7 +88,7 @@ export const Footer: React.FC = () => {
                 aria-label="Vaswani on Instagram"
                 onMouseEnter={() => setCursorVariant('pointer')}
                 onMouseLeave={resetCursor}
-                className="group inline-flex items-center gap-1.5 text-[14px] md:text-[15px] font-sans text-white/70 hover:text-white transition-colors duration-300"
+                className="group inline-flex items-center gap-1.5 py-2 text-[14px] md:text-[15px] font-sans text-white/70 hover:text-white transition-colors duration-300"
               >
                 <Instagram className="w-3.5 h-3.5 stroke-[1.5]" />
                 <span className="relative">
@@ -104,7 +104,7 @@ export const Footer: React.FC = () => {
                 aria-label="Vaswani on LinkedIn"
                 onMouseEnter={() => setCursorVariant('pointer')}
                 onMouseLeave={resetCursor}
-                className="group inline-flex items-center gap-1.5 text-[14px] md:text-[15px] font-sans text-white/70 hover:text-white transition-colors duration-300"
+                className="group inline-flex items-center gap-1.5 py-2 text-[14px] md:text-[15px] font-sans text-white/70 hover:text-white transition-colors duration-300"
               >
                 <Linkedin className="w-3.5 h-3.5 stroke-[1.5]" />
                 <span className="relative">
@@ -120,7 +120,7 @@ export const Footer: React.FC = () => {
                 aria-label="Vaswani on YouTube"
                 onMouseEnter={() => setCursorVariant('pointer')}
                 onMouseLeave={resetCursor}
-                className="group inline-flex items-center gap-1.5 text-[14px] md:text-[15px] font-sans text-white/70 hover:text-white transition-colors duration-300"
+                className="group inline-flex items-center gap-1.5 py-2 text-[14px] md:text-[15px] font-sans text-white/70 hover:text-white transition-colors duration-300"
               >
                 <Youtube className="w-3.5 h-3.5 stroke-[1.5]" />
                 <span className="relative">
@@ -150,7 +150,7 @@ export const Footer: React.FC = () => {
                     }}
                     onMouseEnter={() => setCursorVariant('pointer')}
                     onMouseLeave={resetCursor}
-                    className="group relative inline-block text-[14px] md:text-[15px] font-sans text-white/70 hover:text-white font-light tracking-wide transition-colors duration-300 cursor-pointer text-left py-0.5"
+                    className="group relative inline-block text-[14px] md:text-[15px] font-sans text-white/70 hover:text-white font-light tracking-wide transition-colors duration-300 cursor-pointer text-left py-1.5"
                   >
                     <span>{link.label}</span>
                     <span className="absolute left-0 bottom-0 w-0 h-[1px] bg-white/70 transition-all duration-300 group-hover:w-full" />
@@ -176,7 +176,7 @@ export const Footer: React.FC = () => {
                   href={`tel:${CONTACT.phoneTel}`}
                   onMouseEnter={() => setCursorVariant('pointer')}
                   onMouseLeave={resetCursor}
-                  className="group relative inline-block text-white/70 hover:text-white transition-colors duration-300"
+                  className="group relative inline-block py-1 text-white/70 hover:text-white transition-colors duration-300"
                 >
                   <span>{CONTACT.phoneDisplay}</span>
                   <span className="absolute left-0 bottom-0 w-0 h-[1px] bg-white/70 transition-all duration-300 group-hover:w-full" />
@@ -188,7 +188,7 @@ export const Footer: React.FC = () => {
                   href="mailto:sales.mumbai@vaswanigroup.com"
                   onMouseEnter={() => setCursorVariant('pointer')}
                   onMouseLeave={resetCursor}
-                  className="group relative inline-block text-white/70 hover:text-white transition-colors duration-300"
+                  className="group relative inline-block py-1 text-white/70 hover:text-white transition-colors duration-300"
                 >
                   <span>sales.mumbai@vaswanigroup.com</span>
                   <span className="absolute left-0 bottom-0 w-0 h-[1px] bg-white/70 transition-all duration-300 group-hover:w-full" />
@@ -235,7 +235,7 @@ export const Footer: React.FC = () => {
                 onClick={() => navigate('/about')}
                 onMouseEnter={() => setCursorVariant('pointer')}
                 onMouseLeave={resetCursor}
-                className="group relative hover:text-white/80 transition-colors duration-300 cursor-pointer"
+                className="group relative py-1.5 hover:text-white/80 transition-colors duration-300 cursor-pointer"
               >
                 <span>Privacy Policy</span>
                 <span className="absolute left-0 bottom-0 w-0 h-[1px] bg-white/40 transition-all duration-300 group-hover:w-full" />
@@ -245,7 +245,7 @@ export const Footer: React.FC = () => {
                 onClick={() => navigate('/about')}
                 onMouseEnter={() => setCursorVariant('pointer')}
                 onMouseLeave={resetCursor}
-                className="group relative hover:text-white/80 transition-colors duration-300 cursor-pointer"
+                className="group relative py-1.5 hover:text-white/80 transition-colors duration-300 cursor-pointer"
               >
                 <span>Terms & Conditions</span>
                 <span className="absolute left-0 bottom-0 w-0 h-[1px] bg-white/40 transition-all duration-300 group-hover:w-full" />
@@ -255,7 +255,7 @@ export const Footer: React.FC = () => {
                 onClick={() => navigate('/products')}
                 onMouseEnter={() => setCursorVariant('pointer')}
                 onMouseLeave={resetCursor}
-                className="group relative hover:text-white/80 transition-colors duration-300 cursor-pointer"
+                className="group relative py-1.5 hover:text-white/80 transition-colors duration-300 cursor-pointer"
               >
                 <span>RERA Information</span>
                 <span className="absolute left-0 bottom-0 w-0 h-[1px] bg-white/40 transition-all duration-300 group-hover:w-full" />

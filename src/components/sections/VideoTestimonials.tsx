@@ -170,7 +170,7 @@ export const VideoTestimonials: React.FC = () => {
                   {/* Duration Tag */}
                   {item.duration && (
                     <div className="absolute top-4 left-4 z-10">
-                      <span className="font-sans text-[11px] font-medium tracking-wider uppercase text-white px-2.5 py-1 rounded-full bg-black/60 backdrop-blur-md border border-white/20">
+                      <span className="font-sans text-[12px] font-medium tracking-wider uppercase text-white px-2.5 py-1 rounded-full bg-black/60 backdrop-blur-md border border-white/20">
                         {item.duration}
                       </span>
                     </div>
@@ -199,7 +199,7 @@ export const VideoTestimonials: React.FC = () => {
                     <span className="font-sans text-[12px] uppercase tracking-[0.18em] font-medium text-[#C4A265]">
                       {item.project}
                     </span>
-                    <span className="text-[11px] font-sans text-white/60 uppercase tracking-wider">
+                    <span className="text-[12px] font-sans text-white/60 uppercase tracking-wider">
                       YouTube Video
                     </span>
                   </div>

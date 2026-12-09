@@ -233,7 +233,7 @@ export const ProductsPage: React.FC = () => {
                     )}
                     <span className="relative z-10">{label}</span>
                     <span
-                      className={`relative z-10 text-[10px] sm:text-[11px] font-mono px-2 py-0.5 rounded-full transition-colors ${
+                      className={`relative z-10 text-[12px] sm:text-[12px] font-mono px-2 py-0.5 rounded-full transition-colors ${
                         isActive
                           ? 'bg-[#8E6B47]/30 text-[#E8DFD1] border border-[#8E6B47]/30'
                           : 'bg-[#1C443B]/[0.07] text-[#1C443B]/60'
@@ -283,7 +283,7 @@ export const ProductsPage: React.FC = () => {
 
                     {/* Status / Delivered Badge on Top-Left Corner */}
                     <div className="absolute top-3.5 left-3.5 z-20">
-                      <span className="font-sans text-[11px] tracking-wider uppercase text-white font-medium px-3.5 py-1.5 rounded-full bg-[#1C443B]/90 backdrop-blur-md border border-white/20 shadow-xs">
+                      <span className="font-sans text-[12px] tracking-wider uppercase text-white font-medium px-3.5 py-1.5 rounded-full bg-[#1C443B]/90 backdrop-blur-md border border-white/20 shadow-xs">
                         {project.badge || project.status}
                       </span>
                     </div>
@@ -427,7 +427,7 @@ export const ProductsPage: React.FC = () => {
 
               {/* Header: Project Name & Location */}
               <div className="space-y-2 mb-5 pr-10">
-                <span className="font-sans text-[11px] sm:text-[12px] tracking-[0.2em] uppercase text-[#8E6B47] font-semibold block">
+                <span className="font-sans text-[12px] sm:text-[12px] tracking-[0.2em] uppercase text-[#8E6B47] font-semibold block">
                   {selectedProject.category} • {selectedProject.year || selectedProject.completedYear}
                 </span>
                 <h3 className="font-editorial text-[34px] sm:text-[42px] md:text-[48px] font-light text-[#1C443B] leading-[1.1] tracking-tight">

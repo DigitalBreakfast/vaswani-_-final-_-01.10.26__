@@ -150,7 +150,7 @@ export const ContactPage: React.FC = () => {
             </div>
 
             <div className="min-w-0 flex-1">
-              <span className="block font-sans text-[11px] font-semibold text-[#B58263] uppercase tracking-wider mb-0.5">
+              <span className="block font-sans text-[12px] font-semibold text-[#B58263] uppercase tracking-wider mb-0.5">
                 Office Location
               </span>
               <h3 className="font-sans font-semibold text-sm sm:text-[15px] text-[#1A1C1E] leading-snug truncate">
@@ -174,13 +174,13 @@ export const ContactPage: React.FC = () => {
             </div>
 
             <div className="min-w-0 flex-1">
-              <span className="block font-sans text-[11px] font-semibold text-[#B58263] uppercase tracking-wider mb-0.5">
+              <span className="block font-sans text-[12px] font-semibold text-[#B58263] uppercase tracking-wider mb-0.5">
                 Email Address
               </span>
               <h3 className="font-sans font-semibold text-sm sm:text-[15px] text-[#1A1C1E] leading-snug truncate">
                 <a 
                   href={`mailto:${activeOffice.email}`}
-                  className="hover:text-[#B58263] transition-colors"
+                  className="inline-block py-1.5 -my-1.5 hover:text-[#B58263] transition-colors"
                 >
                   {activeOffice.email}
                 </a>
@@ -203,13 +203,13 @@ export const ContactPage: React.FC = () => {
             </div>
 
             <div className="min-w-0 flex-1">
-              <span className="block font-sans text-[11px] font-semibold text-[#B58263] uppercase tracking-wider mb-0.5">
+              <span className="block font-sans text-[12px] font-semibold text-[#B58263] uppercase tracking-wider mb-0.5">
                 Hotline
               </span>
               <h3 className="font-sans font-semibold text-sm sm:text-[15px] text-[#1A1C1E] leading-snug truncate">
                 <a 
                   href={`tel:${activeOffice.phone.replace(/[^0-9+]/g, '')}`}
-                  className="hover:text-[#B58263] transition-colors"
+                  className="inline-block py-1.5 -my-1.5 hover:text-[#B58263] transition-colors"
                 >
                   {activeOffice.phone}
                 </a>
@@ -265,13 +265,13 @@ export const ContactPage: React.FC = () => {
                 <p className="font-sans text-xs text-[#555E68] leading-relaxed">
                   {activeOffice.address}
                 </p>
-                <div className="pt-2 flex items-center justify-between border-t border-[#F0EBE1] text-[11px]">
+                <div className="pt-2 flex items-center justify-between border-t border-[#F0EBE1] text-[12px]">
                   <span className="text-[#889098]">{activeOffice.coords}</span>
                   <a
                     href={`https://www.google.com/maps/search/?api=1&query=${activeOffice.mapQuery}`}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="text-[#B58263] font-semibold hover:underline flex items-center gap-1"
+                    className="text-[#B58263] font-semibold hover:underline flex items-center gap-1 py-2 -my-2"
                   >
                     <span>Directions</span>
                     <ExternalLink className="w-3 h-3" />

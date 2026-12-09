@@ -7,6 +7,15 @@ interface InNumbersProps {
   className?: string;
 }
 
+// Hairline dividers: a 2x2 grid below lg, a single row of four from lg up.
+const LINE = 'border-[#135A5C]/12';
+const DIVIDERS = [
+  '',
+  `border-l ${LINE}`,
+  `border-t lg:border-t-0 lg:border-l ${LINE}`,
+  `border-t border-l lg:border-t-0 ${LINE}`,
+];
+
 export const InNumbers: React.FC<InNumbersProps> = ({ className = '' }) => {
   const containerRef = useRef<HTMLElement>(null);
   const isInView = useInView(containerRef, { once: true, margin: '-40px' });
@@ -88,7 +97,7 @@ export const InNumbers: React.FC<InNumbersProps> = ({ className = '' }) => {
     >
       <div className="w-full max-w-[1440px] mx-auto px-6 sm:px-10 lg:px-16">
         {/* Compact, Confident Architectural Statistics Band */}
-        <div className="grid grid-cols-2 lg:grid-cols-4 divide-y sm:divide-y-0 sm:divide-x divide-[#135A5C]/12">
+        <div className="grid grid-cols-2 lg:grid-cols-4">
           {stats.map((item, idx) => {
             const isHovered = hoveredIdx === idx;
             const isDimmed = hoveredIdx !== null && !isHovered;
@@ -107,7 +116,7 @@ export const InNumbers: React.FC<InNumbersProps> = ({ className = '' }) => {
                   setHoveredIdx(null);
                   resetCursor();
                 }}
-                className={`py-4 sm:py-2 px-4 sm:px-6 lg:px-8 transition-opacity duration-300 cursor-pointer flex flex-col justify-between ${
+                className={`py-5 lg:py-2 px-4 sm:px-6 lg:px-8 transition-opacity duration-300 cursor-pointer flex flex-col justify-start ${DIVIDERS[idx]} ${
                   isDimmed ? 'opacity-40' : 'opacity-100'
                 }`}
               >
@@ -131,7 +140,7 @@ export const InNumbers: React.FC<InNumbersProps> = ({ className = '' }) => {
                 </div>
 
                 {/* Subtitle */}
-                <p className="font-sans text-[11px] sm:text-[12px] text-[#135A5C]/60 mt-1.5 leading-relaxed hidden md:block">
+                <p className="font-sans text-[12px] text-[#135A5C]/60 mt-1.5 leading-relaxed hidden md:block">
                   {item.sublabel}
                 </p>
               </motion.div>

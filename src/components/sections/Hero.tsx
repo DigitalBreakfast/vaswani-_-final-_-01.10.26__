@@ -329,7 +329,7 @@ export const Hero: React.FC = () => {
             onClick={() => setIsPaused((prev) => !prev)}
             onMouseEnter={() => setCursorVariant('pointer')}
             onMouseLeave={resetCursor}
-            className="flex items-center gap-2 text-[16px] md:text-[17px] lg:text-[18px] tracking-[0.15em] uppercase text-white/70 hover:text-white transition-colors cursor-pointer"
+            className="flex items-center gap-2 p-2 -m-2 text-[16px] md:text-[17px] lg:text-[18px] tracking-[0.15em] uppercase text-white/70 hover:text-white transition-colors cursor-pointer"
             aria-label={isPaused ? 'Resume auto scroll' : 'Pause auto scroll'}
           >
             {isPaused ? (

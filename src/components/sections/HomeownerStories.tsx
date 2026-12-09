@@ -309,7 +309,7 @@ export const HomeownerStories: React.FC = () => {
                   onMouseEnter={() => setCursorVariant('pointer')}
                   onMouseLeave={resetCursor}
                   aria-label={`Jump to testimonial ${i + 1}`}
-                  className={`h-1.5 rounded-full transition-all duration-300 cursor-pointer ${
+                  className={`relative h-1.5 rounded-full transition-all duration-300 cursor-pointer before:absolute before:-inset-x-1 before:-inset-y-3 before:content-[''] ${
                     i === activeIndex
                       ? 'w-8 bg-[#2D1B16]'
                       : 'w-2 bg-[#2D1B16]/20 hover:bg-[#2D1B16]/40'

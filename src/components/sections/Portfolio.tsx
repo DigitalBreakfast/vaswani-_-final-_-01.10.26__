@@ -325,7 +325,7 @@ export const Portfolio: React.FC = () => {
 
                 {/* Top Status Badge */}
                 <div className="absolute top-5 sm:top-6 left-5 sm:left-6 z-20">
-                  <span className="font-sans text-[11px] sm:text-xs tracking-[0.2em] uppercase text-white font-medium px-3 py-1.5 rounded-full bg-black/60 backdrop-blur-md border border-white/20 inline-flex items-center gap-1.5 shadow-sm">
+                  <span className="font-sans text-[12px] sm:text-xs tracking-[0.2em] uppercase text-white font-medium px-3 py-1.5 rounded-full bg-black/60 backdrop-blur-md border border-white/20 inline-flex items-center gap-1.5 shadow-sm">
                     {project.badge}
                   </span>
                 </div>
@@ -372,7 +372,7 @@ export const Portfolio: React.FC = () => {
                       </span>
                     </span>
                     {project.externalUrl && (
-                      <span className="text-[11px] uppercase tracking-wider text-white/60">
+                      <span className="text-[12px] uppercase tracking-wider text-white/60">
                         Dedicated Site
                       </span>
                     )}

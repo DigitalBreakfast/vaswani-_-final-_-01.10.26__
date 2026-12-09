@@ -106,7 +106,7 @@ export const ArchitecturalPerspectives: React.FC = () => {
             <div className="absolute top-7 sm:top-9 left-7 sm:left-9 right-7 sm:right-9 flex items-start justify-between z-20 pointer-events-none">
               <div className="flex items-center gap-2.5">
                 {frame.status && (
-                  <span className="font-sans text-[11px] sm:text-xs tracking-[0.2em] uppercase text-emerald-300 font-medium px-2.5 sm:px-3 py-1 rounded-full bg-emerald-950/60 backdrop-blur-md border border-emerald-500/30 flex items-center gap-1.5">
+                  <span className="font-sans text-[12px] sm:text-xs tracking-[0.2em] uppercase text-emerald-300 font-medium px-2.5 sm:px-3 py-1 rounded-full bg-emerald-950/60 backdrop-blur-md border border-emerald-500/30 flex items-center gap-1.5">
                     <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse" />
                     <span>{frame.status}</span>
                   </span>

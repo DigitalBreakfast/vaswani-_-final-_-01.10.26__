@@ -51,7 +51,7 @@ export const EditorialImageBreak: React.FC<EditorialImageBreakProps> = ({
           <div className="absolute inset-0 bg-gradient-to-r from-black/40 via-transparent to-transparent pointer-events-none" />
 
           {/* Top Edge Accent Bar */}
-          <div className="absolute top-6 sm:top-8 left-6 sm:left-10 right-6 sm:right-10 flex items-center justify-between text-white/70 text-[11px] sm:text-[12px] font-sans tracking-[0.25em] uppercase font-medium">
+          <div className="absolute top-6 sm:top-8 left-6 sm:left-10 right-6 sm:right-10 flex items-center justify-between text-white/70 text-[12px] sm:text-[12px] font-sans tracking-[0.25em] uppercase font-medium">
             <span>VASWANI PORTFOLIO</span>
             <span className="hidden sm:inline">ESTABLISHED 1985</span>
           </div>
@@ -68,7 +68,7 @@ export const EditorialImageBreak: React.FC<EditorialImageBreakProps> = ({
             </div>
 
             <div className="text-left md:text-right shrink-0 pt-2 md:pt-0 border-t md:border-t-0 border-white/20">
-              <span className="font-sans text-[11px] sm:text-[12px] tracking-[0.2em] uppercase text-[#E8D6C5]/80 block font-medium">
+              <span className="font-sans text-[12px] sm:text-[12px] tracking-[0.2em] uppercase text-[#E8D6C5]/80 block font-medium">
                 {projectName}
               </span>
               <span className="font-sans text-[14px] sm:text-[15px] text-white/90 font-light mt-0.5 block">
