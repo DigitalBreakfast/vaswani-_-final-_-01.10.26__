@@ -145,7 +145,7 @@ export const Timeline: React.FC = () => {
             <span className="font-sans text-[15px] sm:text-[16px] md:text-[17px] tracking-[0.25em] uppercase text-[#1A4E40] font-semibold block">
               OUR JOURNEY
             </span>
-            <h2 className="font-editorial text-[36px] md:text-[44px] lg:text-[56px] font-light leading-[1.1] text-[#135A5C] tracking-tight">
+            <h2 className="font-editorial text-[39px] md:text-[48px] lg:text-[60px] font-light leading-[1.1] text-[#135A5C] tracking-tight">
               Four decades of building what matters.
             </h2>
           </div>
@@ -254,14 +254,14 @@ export const Timeline: React.FC = () => {
                       CHAPTER {activeMilestone.chapter}
                     </span>
                     <span className="w-8 h-[1px] bg-[#1A4E40]/30" />
-                    <span className="font-editorial text-[26px] sm:text-[32px] text-[#135A5C] font-light">
+                    <span className="font-editorial text-[26px] sm:text-[35px] text-[#135A5C] font-light">
                       {activeMilestone.year}
                     </span>
                   </div>
                 </div>
 
                 {/* Chapter Title */}
-                <h3 className="font-editorial text-[32px] sm:text-[40px] lg:text-[48px] font-normal leading-[1.15] text-[#135A5C] tracking-tight">
+                <h3 className="font-editorial text-[35px] sm:text-[43px] lg:text-[52px] font-normal leading-[1.15] text-[#135A5C] tracking-tight">
                   {activeMilestone.headline}
                 </h3>
 

@@ -88,7 +88,7 @@ export const SimplyFeelsRight: React.FC = () => {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: '-60px' }}
             transition={{ duration: 1.2, delay: 0.1, ease: [0.16, 1, 0.3, 1] }}
-            className="font-editorial text-[36px] md:text-[44px] lg:text-[56px] font-light tracking-tight leading-[1.08] text-[#FAF8F5]"
+            className="font-editorial text-[39px] md:text-[48px] lg:text-[60px] font-light tracking-tight leading-[1.08] text-[#FAF8F5]"
           >
             Simply Feels{' '}
             <span className="italic font-normal text-[#E8D6C5]">

@@ -99,7 +99,7 @@ export const Preloader: React.FC<{
                 transition={{ duration: 24, repeat: Infinity, ease: 'linear' }}
                 className="absolute inset-2.5 rounded-xl border border-white/5 border-b-[#1E5E45]"
               />
-              <span className="font-editorial text-[52px] sm:text-[72px] font-light tracking-wider text-[#FAF8F5]">
+              <span className="font-editorial text-[56px] sm:text-[78px] font-light tracking-wider text-[#FAF8F5]">
                 V
               </span>
             </motion.div>
@@ -109,7 +109,7 @@ export const Preloader: React.FC<{
                 initial={{ y: 20, opacity: 0 }}
                 animate={{ y: 0, opacity: 1 }}
                 transition={{ duration: 0.85, delay: 0.3, ease: LUXURY_EASE }}
-                className="font-editorial text-[36px] md:text-[44px] lg:text-[56px] font-light tracking-tight text-[#FAF8F5] leading-[1.1]"
+                className="font-editorial text-[39px] md:text-[48px] lg:text-[60px] font-light tracking-tight text-[#FAF8F5] leading-[1.1]"
               >
                 Simply Feels Right
               </motion.h2>

@@ -79,7 +79,7 @@ export const ProjectDetailPage: React.FC = () => {
           <span className="font-sans text-[13px] tracking-[0.25em] uppercase text-[#8E6B47] font-semibold block">
             VASWANI PORTFOLIO
           </span>
-          <h1 className="font-editorial text-[36px] sm:text-[44px] font-light text-[#1C443B]">
+          <h1 className="font-editorial text-[39px] sm:text-[48px] font-light text-[#1C443B]">
             Project Not Found
           </h1>
           <p className="font-sans text-[16px] text-[#1C443B]/70 leading-relaxed">
@@ -189,7 +189,7 @@ export const ProjectDetailPage: React.FC = () => {
 
                 {/* Project Title */}
                 <div>
-                  <h1 className="font-editorial text-[44px] sm:text-[56px] lg:text-[68px] font-light leading-[1.05] tracking-tight text-[#1C443B]">
+                  <h1 className="font-editorial text-[48px] sm:text-[60px] lg:text-[73px] font-light leading-[1.05] tracking-tight text-[#1C443B]">
                     {project.name}
                   </h1>
                   <div className="flex items-center gap-2 text-[#1C443B]/75 font-sans text-[14px] sm:text-[16px] mt-2">
@@ -303,7 +303,7 @@ export const ProjectDetailPage: React.FC = () => {
             <span className="font-sans text-[12px] sm:text-[13px] tracking-[0.25em] uppercase text-[#8E6B47] font-semibold block">
               ARCHITECTURAL NARRATIVE
             </span>
-            <h2 className="font-editorial text-[32px] sm:text-[42px] lg:text-[48px] font-light leading-[1.12] text-[#1C443B] tracking-tight">
+            <h2 className="font-editorial text-[35px] sm:text-[45px] lg:text-[52px] font-light leading-[1.12] text-[#1C443B] tracking-tight">
               Crafted with restraint. <br />
               <span className="italic font-normal text-[#8E6B47]">
                 Delivered without compromise.
@@ -392,7 +392,7 @@ export const ProjectDetailPage: React.FC = () => {
                 <span className="font-sans text-[12px] sm:text-[13px] tracking-[0.25em] uppercase text-[#8E6B47] font-semibold block">
                   DISTINCTIVE ADVANTAGES
                 </span>
-                <h2 className="font-editorial text-[32px] sm:text-[42px] font-light text-[#1C443B] leading-tight tracking-tight mt-1">
+                <h2 className="font-editorial text-[35px] sm:text-[45px] font-light text-[#1C443B] leading-tight tracking-tight mt-1">
                   Living at {project.name}
                 </h2>
               </div>
@@ -435,7 +435,7 @@ export const ProjectDetailPage: React.FC = () => {
               <span className="font-sans text-[12px] sm:text-[13px] tracking-[0.25em] uppercase text-[#8E6B47] font-semibold block">
                 TECHNICAL RIGOR
               </span>
-              <h2 className="font-editorial text-[32px] sm:text-[42px] font-light text-[#1C443B] tracking-tight">
+              <h2 className="font-editorial text-[35px] sm:text-[45px] font-light text-[#1C443B] tracking-tight">
                 Architectural Specifications
               </h2>
               <p className="font-sans text-[15px] sm:text-[16px] text-[#1C443B]/70">
@@ -499,7 +499,7 @@ export const ProjectDetailPage: React.FC = () => {
               <span className="font-sans text-[12px] sm:text-[13px] tracking-[0.25em] uppercase text-[#8E6B47] font-semibold block">
                 PHOTOGRAPHY & SPATIAL VISTAS
               </span>
-              <h2 className="font-editorial text-[32px] sm:text-[42px] font-light text-[#1C443B] tracking-tight mt-1">
+              <h2 className="font-editorial text-[35px] sm:text-[45px] font-light text-[#1C443B] tracking-tight mt-1">
                 Visual Gallery
               </h2>
             </div>
@@ -547,7 +547,7 @@ export const ProjectDetailPage: React.FC = () => {
               <span className="font-sans text-[12px] sm:text-[13px] tracking-[0.25em] uppercase text-[#8E6B47] font-semibold block">
                 LOCATION ADVANTAGE
               </span>
-              <h2 className="font-editorial text-[32px] sm:text-[42px] font-light text-[#1C443B] tracking-tight mt-1">
+              <h2 className="font-editorial text-[35px] sm:text-[45px] font-light text-[#1C443B] tracking-tight mt-1">
                 Connected to Mumbai’s Lifelines
               </h2>
               <p className="font-sans text-[15px] sm:text-[16px] text-[#1C443B]/70 mt-1">
@@ -591,7 +591,7 @@ export const ProjectDetailPage: React.FC = () => {
             <span className="font-sans text-[12px] sm:text-[13px] tracking-[0.25em] uppercase text-[#E8DFD1] font-semibold block">
               PRIVATE CONSULTATION
             </span>
-            <h2 className="font-editorial text-[36px] sm:text-[48px] lg:text-[56px] font-light leading-[1.08] tracking-tight text-[#FAF8F5]">
+            <h2 className="font-editorial text-[39px] sm:text-[52px] lg:text-[60px] font-light leading-[1.08] tracking-tight text-[#FAF8F5]">
               Experience {project.name} in person.
             </h2>
             <p className="font-sans text-[16px] sm:text-[18px] text-[#D8E6E0] font-light leading-relaxed">
@@ -630,7 +630,7 @@ export const ProjectDetailPage: React.FC = () => {
                 <span className="font-sans text-[12px] sm:text-[13px] tracking-[0.25em] uppercase text-[#8E6B47] font-semibold block">
                   CONTINUE EXPLORING
                 </span>
-                <h3 className="font-editorial text-[28px] sm:text-[36px] font-light text-[#1C443B] tracking-tight mt-1">
+                <h3 className="font-editorial text-[28px] sm:text-[39px] font-light text-[#1C443B] tracking-tight mt-1">
                   Other Recently Handed Over Projects
                 </h3>
               </div>

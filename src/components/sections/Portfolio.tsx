@@ -214,7 +214,7 @@ export const Portfolio: React.FC = () => {
           <span className="font-sans text-[13px] sm:text-[14px] tracking-[0.25em] uppercase text-[#1C443B]/70 font-semibold block">
             OUR PORTFOLIO
           </span>
-          <h2 className="font-editorial text-[42px] sm:text-[54px] lg:text-[68px] font-light leading-[1.05] text-[#1C443B] tracking-tight">
+          <h2 className="font-editorial text-[45px] sm:text-[58px] lg:text-[73px] font-light leading-[1.05] text-[#1C443B] tracking-tight">
             Homes that kept their promise.
           </h2>
           <p className="font-sans text-[16px] sm:text-[18px] text-[#1C443B]/80 font-normal leading-relaxed pt-1">
@@ -359,7 +359,7 @@ export const Portfolio: React.FC = () => {
                   )}
 
                   {/* Project Name (Hero Typography) */}
-                  <h3 className="font-editorial text-[28px] sm:text-[34px] lg:text-[38px] font-light text-white tracking-tight leading-[1.1] mb-3">
+                  <h3 className="font-editorial text-[28px] sm:text-[37px] lg:text-[41px] font-light text-white tracking-tight leading-[1.1] mb-3">
                     {project.name}
                   </h3>
 

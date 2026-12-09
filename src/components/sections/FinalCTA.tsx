@@ -48,7 +48,7 @@ export const FinalCTA: React.FC = () => {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: '-40px' }}
           transition={{ duration: 0.85, delay: 0.1, ease: [0.16, 1, 0.3, 1] }}
-          className="font-editorial text-[40px] sm:text-[54px] lg:text-[68px] xl:text-[76px] font-light leading-[1.06] tracking-tight text-white max-w-4xl"
+          className="font-editorial text-[43px] sm:text-[58px] lg:text-[73px] xl:text-[82px] font-light leading-[1.06] tracking-tight text-white max-w-4xl"
         >
           Find the home that{' '}
           <span className="italic font-editorial font-normal text-[#E8D6C5]">

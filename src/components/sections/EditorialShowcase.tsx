@@ -108,7 +108,7 @@ export const EditorialShowcase: React.FC = () => {
               </div>
 
               {/* Large Editorial Headline - Level 02 */}
-              <h2 className="font-editorial text-[36px] md:text-[44px] lg:text-[56px] font-light text-[#FAF8F5] tracking-tight leading-[1.08]">
+              <h2 className="font-editorial text-[39px] md:text-[48px] lg:text-[60px] font-light text-[#FAF8F5] tracking-tight leading-[1.08]">
                 Seascape,<br />
                 <span className="italic font-normal text-[#68C29F]">Juhu</span>
               </h2>
@@ -233,7 +233,7 @@ export const EditorialShowcase: React.FC = () => {
               <span className="font-sans text-[16px] md:text-[17px] lg:text-[18px] tracking-[0.25em] uppercase text-[#68C29F] font-semibold block">
                 CURATED SPECIFICATIONS
               </span>
-              <h3 className="font-editorial text-[36px] md:text-[44px] lg:text-[56px] font-light text-[#FAF8F5] tracking-tight leading-[1.1]">
+              <h3 className="font-editorial text-[39px] md:text-[48px] lg:text-[60px] font-light text-[#FAF8F5] tracking-tight leading-[1.1]">
                 Completed Projects
               </h3>
               <p className="font-sans text-[16px] md:text-[17px] lg:text-[18px] text-[#B3B9C4] font-light leading-relaxed">
@@ -329,7 +329,7 @@ export const EditorialShowcase: React.FC = () => {
                   Phase I Ready
                 </span>
               </div>
-              <h3 className="font-editorial text-[36px] md:text-[44px] lg:text-[56px] font-light text-[#FAF8F5] tracking-tight leading-[1.1]">
+              <h3 className="font-editorial text-[39px] md:text-[48px] lg:text-[60px] font-light text-[#FAF8F5] tracking-tight leading-[1.1]">
                 Vaswani Menlo Park
               </h3>
               <div className="flex items-center gap-2 font-sans text-[16px] md:text-[17px] lg:text-[18px] text-[#B3B9C4]">

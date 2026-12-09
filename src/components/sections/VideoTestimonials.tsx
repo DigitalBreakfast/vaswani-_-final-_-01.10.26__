@@ -120,7 +120,7 @@ export const VideoTestimonials: React.FC = () => {
             <span className="font-sans text-[12px] sm:text-[13px] tracking-[0.25em] uppercase text-[#C4A265] font-semibold block">
               VOICES OF OUR RESIDENTS
             </span>
-            <h2 className="font-editorial text-[38px] sm:text-[50px] lg:text-[62px] font-light leading-[1.08] text-white tracking-tight">
+            <h2 className="font-editorial text-[41px] sm:text-[54px] lg:text-[67px] font-light leading-[1.08] text-white tracking-tight">
               VIDEO TESTIMONIALS
             </h2>
           </div>

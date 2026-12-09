@@ -49,7 +49,7 @@ export const ProjectCard: React.FC<{
               </div>
             </div>
 
-            <h3 className="font-editorial text-[36px] md:text-[44px] lg:text-[56px] font-light text-[#1A1C1E] group-hover:text-[#1E5E45] transition-colors duration-300 leading-[1.1]">
+            <h3 className="font-editorial text-[39px] md:text-[48px] lg:text-[60px] font-light text-[#1A1C1E] group-hover:text-[#1E5E45] transition-colors duration-300 leading-[1.1]">
               {project.title}
             </h3>
 
@@ -115,7 +115,7 @@ export const ProjectCard: React.FC<{
       <div className="p-6 space-y-4">
         <div className="flex items-start justify-between gap-4">
           <div className="space-y-1">
-            <h3 className="font-editorial text-[36px] md:text-[44px] lg:text-[56px] font-light text-[#1A1C1E] group-hover:text-[#1E5E45] transition-colors duration-300 leading-[1.1]">
+            <h3 className="font-editorial text-[39px] md:text-[48px] lg:text-[60px] font-light text-[#1A1C1E] group-hover:text-[#1E5E45] transition-colors duration-300 leading-[1.1]">
               {project.title}
             </h3>
             <p className="font-sans text-[16px] md:text-[17px] lg:text-[18px] text-[#6C7382] flex items-center gap-2">
@@ -192,7 +192,7 @@ export const ArticleCard: React.FC<{
             <span>•</span>
             <span className="flex items-center gap-1.5"><Clock className="w-4 h-4" /> {article.readTime}</span>
           </div>
-          <h3 className="font-editorial text-[36px] md:text-[44px] lg:text-[56px] font-light text-[#1A1C1E] group-hover:text-[#1E5E45] transition-colors leading-[1.1]">
+          <h3 className="font-editorial text-[39px] md:text-[48px] lg:text-[60px] font-light text-[#1A1C1E] group-hover:text-[#1E5E45] transition-colors leading-[1.1]">
             {article.title}
           </h3>
           <p className="font-sans text-[16px] md:text-[17px] lg:text-[18px] text-[#525866] line-clamp-2 leading-relaxed">
@@ -265,7 +265,7 @@ export const AwardCard: React.FC<{
             {award.year}
           </span>
         </div>
-        <h4 className="font-editorial text-[36px] md:text-[44px] lg:text-[56px] font-light text-[#1A1C1E] leading-[1.1]">
+        <h4 className="font-editorial text-[39px] md:text-[48px] lg:text-[60px] font-light text-[#1A1C1E] leading-[1.1]">
           {award.title}
         </h4>
         <p className="font-sans text-[16px] md:text-[17px] lg:text-[18px] text-[#6C7382]">
@@ -304,7 +304,7 @@ export const LeadershipCard: React.FC<{
         <span className="font-sans text-[16px] md:text-[17px] lg:text-[18px] uppercase tracking-wide font-semibold text-[#1E5E45] block">
           {leader.title}
         </span>
-        <h4 className="font-editorial text-[36px] md:text-[44px] lg:text-[56px] font-light text-[#1A1C1E] leading-[1.1]">
+        <h4 className="font-editorial text-[39px] md:text-[48px] lg:text-[60px] font-light text-[#1A1C1E] leading-[1.1]">
           {leader.name}
         </h4>
         <p className="font-sans text-[16px] md:text-[17px] lg:text-[18px] text-[#525866] leading-relaxed line-clamp-3">
@@ -349,7 +349,7 @@ export const CSRCard: React.FC<{
 
       <div className="p-6 space-y-4">
         <div className="space-y-2">
-          <h4 className="font-editorial text-[36px] md:text-[44px] lg:text-[56px] font-light text-[#1A1C1E] group-hover:text-[#1E5E45] transition-colors leading-[1.1]">
+          <h4 className="font-editorial text-[39px] md:text-[48px] lg:text-[60px] font-light text-[#1A1C1E] group-hover:text-[#1E5E45] transition-colors leading-[1.1]">
             {initiative.title}
           </h4>
           <p className="font-sans text-[16px] md:text-[17px] lg:text-[18px] text-[#525866] leading-relaxed line-clamp-3">
@@ -361,7 +361,7 @@ export const CSRCard: React.FC<{
           <span className="uppercase tracking-wide font-medium text-[#6C7382]">
             {initiative.metricLabel}
           </span>
-          <span className="font-editorial text-[36px] md:text-[44px] font-light text-[#1E5E45]">
+          <span className="font-editorial text-[39px] md:text-[48px] font-light text-[#1E5E45]">
             {initiative.metric}
           </span>
         </div>

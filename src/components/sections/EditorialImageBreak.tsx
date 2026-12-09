@@ -62,7 +62,7 @@ export const EditorialImageBreak: React.FC<EditorialImageBreakProps> = ({
               <span className="font-sans text-[12px] sm:text-[13px] tracking-[0.25em] uppercase text-[#E8D6C5] font-semibold block">
                 {eyebrow}
               </span>
-              <h3 className="font-editorial text-[24px] sm:text-[32px] lg:text-[40px] font-light leading-[1.18] text-white tracking-tight">
+              <h3 className="font-editorial text-[24px] sm:text-[35px] lg:text-[43px] font-light leading-[1.18] text-white tracking-tight">
                 {quote}
               </h3>
             </div>

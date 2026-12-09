@@ -160,7 +160,7 @@ export const MegaMenu: React.FC = () => {
                           <span className="font-sans font-medium text-[16px] md:text-[17px] lg:text-[18px] text-[#6C7382] group-hover:text-[#68C29F] transition-colors tracking-tight">
                             0{index + 1}
                           </span>
-                          <span className={`font-editorial text-[36px] md:text-[44px] lg:text-[56px] font-light leading-[1.1] transition-all duration-300 ${
+                          <span className={`font-editorial text-[39px] md:text-[48px] lg:text-[60px] font-light leading-[1.1] transition-all duration-300 ${
                             isHovered || isActive
                               ? 'text-[#FAF8F5] translate-x-2'
                               : 'text-[#D5D9E2]/70 group-hover:text-[#FAF8F5]'

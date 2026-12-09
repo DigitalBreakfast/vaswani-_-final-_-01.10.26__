@@ -30,7 +30,7 @@ export const EditorialPullQuote: React.FC<QuoteProps & { largeMark?: boolean }> 
         </span>
       )}
 
-      <blockquote className="font-editorial text-[36px] md:text-[44px] lg:text-[56px] font-light text-[#1A1C1E] leading-[1.1] italic">
+      <blockquote className="font-editorial text-[39px] md:text-[48px] lg:text-[60px] font-light text-[#1A1C1E] leading-[1.1] italic">
         {quote}
       </blockquote>
 
@@ -94,7 +94,7 @@ export const PhilosophyStatementQuote: React.FC<{
       <span className="font-sans text-[16px] md:text-[17px] lg:text-[18px] uppercase tracking-wider text-[#1E5E45] font-semibold block">
         {topic}
       </span>
-      <p className="font-editorial text-[36px] md:text-[44px] lg:text-[56px] text-[#1A1C1E] italic leading-[1.1] max-w-4xl font-light">
+      <p className="font-editorial text-[39px] md:text-[48px] lg:text-[60px] text-[#1A1C1E] italic leading-[1.1] max-w-4xl font-light">
         {statement}
       </p>
     </div>

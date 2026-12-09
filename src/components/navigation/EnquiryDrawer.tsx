@@ -125,7 +125,7 @@ export const EnquiryDrawer: React.FC = () => {
                 <span className="font-sans text-[16px] md:text-[17px] lg:text-[18px] uppercase tracking-wider text-[#1C443B] font-semibold block">
                   Private Office Advisory
                 </span>
-                <h3 className="font-editorial text-[36px] md:text-[44px] lg:text-[56px] font-light text-[#1A1C1E] mt-1 leading-[1.1]">
+                <h3 className="font-editorial text-[39px] md:text-[48px] lg:text-[60px] font-light text-[#1A1C1E] mt-1 leading-[1.1]">
                   Enquire with Vaswani
                 </h3>
               </div>
@@ -151,7 +151,7 @@ export const EnquiryDrawer: React.FC = () => {
                     <span className="font-sans text-[16px] md:text-[17px] lg:text-[18px] uppercase tracking-wider text-[#1C443B] font-semibold block">
                       Consultation Requested
                     </span>
-                    <h4 className="font-editorial text-[36px] md:text-[44px] lg:text-[56px] font-light text-[#1A1C1E] leading-[1.1]">
+                    <h4 className="font-editorial text-[39px] md:text-[48px] lg:text-[60px] font-light text-[#1A1C1E] leading-[1.1]">
                       Thank You, {formData.name}
                     </h4>
                     <p className="font-sans text-[16px] md:text-[17px] lg:text-[18px] text-[#525866] leading-relaxed">

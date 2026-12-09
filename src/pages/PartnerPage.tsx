@@ -53,7 +53,7 @@ export const PartnerPage: React.FC = () => {
             </div>
 
             {/* Page Hero Title - Level 01: Cormorant Garamond 88px desktop, 72px tablet, 52px mobile */}
-            <h1 className="font-editorial text-[52px] md:text-[72px] lg:text-[88px] font-light leading-[1.02] tracking-tight text-[#135A5C]">
+            <h1 className="font-editorial text-[56px] md:text-[78px] lg:text-[95px] font-light leading-[1.02] tracking-tight text-[#135A5C]">
               Partner With Four Decades of{' '}
               <span className="italic font-normal text-[#1A4E40]">
                 Integrity & Excellence.
@@ -95,7 +95,7 @@ export const PartnerPage: React.FC = () => {
               COLLABORATION PILLARS
             </span>
             {/* Section Heading - Level 02: Cormorant Garamond 56px desktop, 44px tablet, 36px mobile */}
-            <h2 className="font-editorial text-[36px] md:text-[44px] lg:text-[56px] font-light leading-[1.1] tracking-tight text-[#135A5C]">
+            <h2 className="font-editorial text-[39px] md:text-[48px] lg:text-[60px] font-light leading-[1.1] tracking-tight text-[#135A5C]">
               Flexible, Transparent Partnership Structures
             </h2>
           </div>
@@ -118,7 +118,7 @@ export const PartnerPage: React.FC = () => {
                     </div>
 
                     {/* Model Title - Level 02: Cormorant Garamond */}
-                    <h3 className="font-editorial text-[36px] md:text-[44px] lg:text-[56px] font-light text-[#135A5C] leading-snug">
+                    <h3 className="font-editorial text-[39px] md:text-[48px] lg:text-[60px] font-light text-[#135A5C] leading-snug">
                       {model.title}
                     </h3>
 

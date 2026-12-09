@@ -96,7 +96,7 @@ export const InsightsNews: React.FC = () => {
         {/* SECTION HEADER: Compact, Clean Eyebrow & Title                            */}
         {/* ========================================================================= */}
         <div className="pb-6 border-b border-[#135A5C]/12">
-          <h2 className="font-editorial text-[34px] sm:text-[42px] lg:text-[48px] font-light leading-[1.1] tracking-tight text-[#135A5C]">
+          <h2 className="font-editorial text-[37px] sm:text-[45px] lg:text-[52px] font-light leading-[1.1] tracking-tight text-[#135A5C]">
             Stories Worth{' '}
             <span className="italic font-editorial text-[#C4A265]">
               Following.
@@ -201,7 +201,7 @@ export const InsightsNews: React.FC = () => {
                 <span className="font-sans text-[13px] md:text-[14px] tracking-wide uppercase text-[#1C443B] font-semibold">
                   {selectedArticle.category} • {selectedArticle.readTime}
                 </span>
-                <h3 className="font-editorial text-[26px] md:text-[32px] lg:text-[36px] text-[#135A5C] leading-[1.15] tracking-tight font-light">
+                <h3 className="font-editorial text-[26px] md:text-[35px] lg:text-[39px] text-[#135A5C] leading-[1.15] tracking-tight font-light">
                   {selectedArticle.title}
                 </h3>
               </div>

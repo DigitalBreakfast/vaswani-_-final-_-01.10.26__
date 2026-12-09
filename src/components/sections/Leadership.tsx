@@ -112,7 +112,7 @@ export const Leadership: React.FC = () => {
           </span>
 
           {/* Section Heading - Level 02: Cormorant Garamond */}
-          <h2 className="font-editorial text-[36px] md:text-[44px] lg:text-[56px] font-light leading-[1.1] text-[#135A5C] tracking-tight">
+          <h2 className="font-editorial text-[39px] md:text-[48px] lg:text-[60px] font-light leading-[1.1] text-[#135A5C] tracking-tight">
             The people behind <span className="italic font-normal">the vision.</span>
           </h2>
         </motion.div>
@@ -187,7 +187,7 @@ export const Leadership: React.FC = () => {
                           {leader.designation}
                         </span>
                       </div>
-                      <h3 className="font-editorial text-[36px] md:text-[44px] lg:text-[54px] font-light text-white tracking-tight leading-[1.1]">
+                      <h3 className="font-editorial text-[39px] md:text-[48px] lg:text-[58px] font-light text-white tracking-tight leading-[1.1]">
                         {leader.name}
                       </h3>
                     </div>
