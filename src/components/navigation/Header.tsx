@@ -68,6 +68,13 @@ export const Header: React.FC = () => {
         transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
         className="absolute top-0 left-0 right-0 z-50 pointer-events-none h-[100px] sm:h-[112px] lg:h-[120px]"
       >
+        {/* Soft top scrim so the logo and menu stay legible over the hero film */}
+        {location.pathname === '/' && (
+          <div
+            aria-hidden="true"
+            className="absolute inset-x-0 top-0 h-[200px] bg-gradient-to-b from-black/50 via-black/15 to-transparent"
+          />
+        )}
         <div className="w-full max-w-[1440px] h-full mx-auto px-6 sm:px-10 lg:px-16 flex items-center justify-between">
           {/* ========================================================================= */}
           {/* LEFT: Vaswani Logo (Placed naturally, quiet architectural frame)          */}
@@ -83,7 +90,7 @@ export const Header: React.FC = () => {
               <img
                 src="https://res.cloudinary.com/ds5s7shuo/image/upload/v1788429433/WhatsApp_Image_2026-09-03_at_15.24.36-removebg-preview_ce4ow7.png"
                 alt="Vaswani Group"
-                className="h-full max-h-[92px] sm:max-h-[104px] lg:max-h-[114px] w-auto object-contain transition-all duration-300 group-hover:opacity-85 scale-110 sm:scale-120 origin-left"
+                className={`h-full max-h-[92px] sm:max-h-[104px] lg:max-h-[114px] w-auto object-contain transition-all duration-300 group-hover:opacity-85 scale-110 sm:scale-120 origin-left ${location.pathname === '/' ? 'brightness-0 invert' : ''}`}
               />
             </button>
           </div>
@@ -91,7 +98,7 @@ export const Header: React.FC = () => {
           {/* ========================================================================= */}
           {/* CENTER: Understated Editorial Menu Pills with High-Legibility Hover       */}
           {/* ========================================================================= */}
-          <nav className="hidden md:flex items-center justify-center gap-3 sm:gap-3.5 lg:gap-4 bg-transparent pointer-events-auto">
+          <nav className="hidden md:flex items-center justify-center gap-0.5 p-1 rounded-full bg-white/70 backdrop-blur-xl border border-[#1C443B]/10 shadow-[0_8px_30px_rgba(28,68,59,0.10)] pointer-events-auto">
             {navLinks.map((item, index) => {
               const isHome = item.path === '/';
               const isHashLink = item.path.startsWith('/#');
@@ -115,13 +122,13 @@ export const Header: React.FC = () => {
                   onClick={() => handleNavClick(item.path)}
                   onMouseEnter={() => setCursorVariant('pointer')}
                   onMouseLeave={resetCursor}
-                  className={`relative px-4 sm:px-4.5 lg:px-5 py-2 rounded-full select-none cursor-pointer outline-none focus-visible:outline-none flex items-center justify-center transition-all duration-300 ease-[cubic-bezier(0.16,1,0.3,1)] hover:scale-[1.02] border backdrop-blur-md ${
+                  className={`relative px-4 sm:px-5 lg:px-6 py-2 rounded-full select-none cursor-pointer outline-none focus-visible:outline-none flex items-center justify-center transition-colors duration-300 ease-[cubic-bezier(0.16,1,0.3,1)] ${
                     isActive
-                      ? 'bg-white/85 text-[#1C443B] border-[#1C443B]/35 shadow-[0_2px_8px_rgba(28, 68, 59,0.06)] font-semibold hover:bg-[#1C443B] hover:text-[#FAF8F5] hover:border-[#1C443B] hover:shadow-[0_4px_16px_rgba(28, 68, 59,0.2)]'
-                      : 'bg-white/50 text-[#1C443B] border-[#1C443B]/18 shadow-[0_2px_6px_rgba(28, 68, 59,0.02)] hover:bg-[#1C443B] hover:text-[#FAF8F5] hover:border-[#1C443B] hover:shadow-[0_4px_16px_rgba(28, 68, 59,0.2)]'
+                      ? 'bg-[#1C443B] text-[#FAF8F5]'
+                      : 'text-[#1C443B]/75 hover:text-[#1C443B] hover:bg-[#1C443B]/[0.07]'
                   }`}
                 >
-                  <span className="text-[13px] sm:text-[13.5px] lg:text-[14px] tracking-[0.05em] transition-colors duration-200 leading-none">
+                  <span className="text-[13px] sm:text-[13.5px] lg:text-[14px] font-medium tracking-[0.04em] transition-colors duration-200 leading-none">
                     {item.label}
                   </span>
                 </motion.button>
@@ -137,9 +144,9 @@ export const Header: React.FC = () => {
               onClick={openEnquiryDrawer}
               onMouseEnter={() => setCursorVariant('pointer')}
               onMouseLeave={resetCursor}
-              className="relative px-4.5 sm:px-5 lg:px-5.5 py-2 rounded-full select-none cursor-pointer outline-none focus-visible:outline-none flex items-center justify-center transition-all duration-300 ease-[cubic-bezier(0.16,1,0.3,1)] hover:scale-[1.02] border backdrop-blur-md bg-white/70 text-[#1C443B] border-[#1C443B]/30 shadow-[0_2px_8px_rgba(28, 68, 59,0.04)] hover:bg-[#1C443B] hover:text-[#FAF8F5] hover:border-[#1C443B] hover:shadow-[0_4px_16px_rgba(28, 68, 59,0.2)]"
+              className="relative px-5 sm:px-6 py-2.5 rounded-full select-none cursor-pointer outline-none focus-visible:outline-none flex items-center justify-center transition-colors duration-300 ease-[cubic-bezier(0.16,1,0.3,1)] bg-[#1C443B] text-[#FAF8F5] shadow-[0_8px_24px_rgba(28,68,59,0.25)] hover:bg-[#143328]"
             >
-              <span className="text-[13px] sm:text-[13.5px] lg:text-[14px] font-medium tracking-[0.05em] transition-colors duration-200 leading-none">
+              <span className="text-[13px] sm:text-[13.5px] lg:text-[14px] font-medium tracking-[0.04em] transition-colors duration-200 leading-none">
                 Enquire
               </span>
             </button>

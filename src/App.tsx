@@ -35,16 +35,7 @@ const AppLayout: React.FC = () => {
       {/* ───────────────────────────────────────────────────────────── */}
       {/* GLOBAL ARCHITECTURAL CANVAS BACKGROUND (WHOLE WEBSITE)         */}
       {/* ───────────────────────────────────────────────────────────── */}
-      <div className="fixed inset-0 w-full h-full pointer-events-none z-0 overflow-hidden">
-        <img
-          src="https://res.cloudinary.com/ds5s7shuo/image/upload/v1788810470/21b04289-48cd-402d-aa31-2fb617cdba2a.png"
-          alt="Vaswani Architectural Texture Canvas"
-          className="w-full h-full object-cover object-center"
-          referrerPolicy="no-referrer"
-        />
-        {/* Soft luxury ivory veil to maintain pristine typography readability */}
-        <div className="absolute inset-0 bg-[#F8F6F2]/75 backdrop-blur-[0.5px]" />
-      </div>
+      <div className="fixed inset-0 w-full h-full pointer-events-none z-0 bg-[#F8F6F2] bg-[radial-gradient(1100px_600px_at_50%_-10%,#FFFFFF_0%,transparent_65%)]" />
 
       {/* Scroll restoration to top on route changes */}
       <ScrollToTop />
