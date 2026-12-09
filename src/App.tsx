@@ -5,7 +5,7 @@
 
 import React from 'react';
 import { BrowserRouter, Routes, Route, useLocation } from 'react-router-dom';
-import { AnimatePresence } from 'motion/react';
+import { AnimatePresence, motion } from 'motion/react';
 import { CursorProvider } from './context/CursorContext';
 import { NavigationProvider } from './context/NavigationContext';
 import { ThemeProvider } from './context/ThemeContext';
@@ -18,6 +18,8 @@ import { ScrollToTop } from './components/navigation/ScrollToTop';
 import { FloatingActions } from './components/navigation/FloatingActions';
 import { Footer } from './components/layout/Footer';
 import { AmbientParticles } from './components/ui/AmbientParticles';
+import { RouteCurtain } from './components/layout/RouteCurtain';
+import { ScrollProgress } from './components/layout/ScrollProgress';
 
 // Pages
 import { HomePage } from './pages/HomePage';
@@ -40,6 +42,9 @@ const AppLayout: React.FC = () => {
       {/* Scroll restoration to top on route changes */}
       <ScrollToTop />
 
+      <RouteCurtain />
+      <ScrollProgress />
+
       {/* Custom Interactive Cursor */}
       <CustomCursor />
 
@@ -57,8 +62,14 @@ const AppLayout: React.FC = () => {
 
       {/* Main Routed Page Content */}
       <main className="flex-1 w-full relative z-10">
-        <AnimatePresence mode="wait">
-          <div key={location.pathname} className="w-full">
+        <AnimatePresence mode="wait" initial={false}>
+          <motion.div
+            key={location.pathname}
+            className="w-full"
+            initial={{ opacity: 0, y: 28 }}
+            animate={{ opacity: 1, y: 0, transition: { duration: 0.8, delay: 0.15, ease: [0.16, 1, 0.3, 1] } }}
+            exit={{ opacity: 0, y: -16, transition: { duration: 0.4, ease: [0.76, 0, 0.24, 1] } }}
+          >
             <Routes location={location}>
               <Route path="/" element={<HomePage />} />
               <Route path="/about" element={<AboutPage />} />
@@ -72,7 +83,7 @@ const AppLayout: React.FC = () => {
               {/* Fallback */}
               <Route path="*" element={<HomePage />} />
             </Routes>
-          </div>
+          </motion.div>
         </AnimatePresence>
       </main>
 

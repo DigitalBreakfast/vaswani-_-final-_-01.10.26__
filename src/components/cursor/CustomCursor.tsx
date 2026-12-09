@@ -5,7 +5,11 @@ import { ArrowLeftRight, Play, Pause, Compass } from 'lucide-react';
 import { usePrefersReducedMotion } from '../../hooks/usePrefersReducedMotion';
 
 export const CustomCursor: React.FC = () => {
-  const { variant, label } = useCursor();
+  const { variant: ctxVariant, label } = useCursor();
+  const [overInteractive, setOverInteractive] = useState(false);
+  const [pressed, setPressed] = useState(false);
+  // Any link or button gets the pointer look automatically unless a component asked for something specific.
+  const variant = ctxVariant === 'default' && overInteractive ? 'pointer' : ctxVariant;
   const [isVisible, setIsVisible] = useState(false);
   const [isTouchDevice, setIsTouchDevice] = useState(false);
   const prefersReducedMotion = usePrefersReducedMotion();
@@ -14,7 +18,7 @@ export const CustomCursor: React.FC = () => {
   const mouseY = useMotionValue(-100);
 
   // High quality spring dampening for follower ring with zero jitter
-  const springConfig = { damping: 28, stiffness: 350, mass: 0.45 };
+  const springConfig = { damping: 26, stiffness: 230, mass: 0.6 };
   const cursorX = useSpring(mouseX, springConfig);
   const cursorY = useSpring(mouseY, springConfig);
 
@@ -41,7 +45,17 @@ export const CustomCursor: React.FC = () => {
       setIsVisible(true);
     };
 
+    const handleOver = (e: MouseEvent) => {
+      const el = e.target as Element | null;
+      setOverInteractive(!!el?.closest?.('a, button, [role="button"], summary, select'));
+    };
+    const handleDown = () => setPressed(true);
+    const handleUp = () => setPressed(false);
+
     window.addEventListener('mousemove', handleMouseMove);
+    window.addEventListener('mouseover', handleOver);
+    window.addEventListener('mousedown', handleDown);
+    window.addEventListener('mouseup', handleUp);
     document.addEventListener('mouseleave', handleMouseLeave);
     document.addEventListener('mouseenter', handleMouseEnter);
 
@@ -50,6 +64,9 @@ export const CustomCursor: React.FC = () => {
 
     return () => {
       window.removeEventListener('mousemove', handleMouseMove);
+      window.removeEventListener('mouseover', handleOver);
+      window.removeEventListener('mousedown', handleDown);
+      window.removeEventListener('mouseup', handleUp);
       document.removeEventListener('mouseleave', handleMouseLeave);
       document.removeEventListener('mouseenter', handleMouseEnter);
       document.body.classList.remove('custom-cursor-active');
@@ -82,9 +99,9 @@ export const CustomCursor: React.FC = () => {
           translateY: '-50%',
         }}
         animate={{
-          scale: isSpecialPill ? 1 : isPointer ? 1.4 : isDrag ? 1.4 : isMagnetic ? 1.6 : isText ? 0.8 : 1,
-          width: isExplore ? 56 : isViewMode ? 48 : isPlay || isPause ? 40 : isText ? 4 : 36,
-          height: isExplore ? 56 : isViewMode ? 48 : isPlay || isPause ? 40 : isText ? 28 : 36,
+          scale: (isSpecialPill ? 1 : isPointer ? 1.55 : isDrag ? 1.4 : isMagnetic ? 1.6 : isText ? 0.8 : 1) * (pressed ? 0.82 : 1),
+          width: isExplore ? 56 : isViewMode ? 48 : isPlay || isPause ? 40 : isText ? 4 : 32,
+          height: isExplore ? 56 : isViewMode ? 48 : isPlay || isPause ? 40 : isText ? 28 : 32,
           borderRadius: isText ? '2px' : '9999px',
           backgroundColor: isViewMode
             ? 'rgba(28, 68, 59, 0.94)'
@@ -93,7 +110,7 @@ export const CustomCursor: React.FC = () => {
             : isPlay || isPause
             ? 'rgba(26, 28, 30, 0.92)'
             : isPointer
-            ? 'rgba(28, 68, 59, 0.12)'
+            ? 'rgba(28, 68, 59, 0.08)'
             : isMagnetic
             ? 'rgba(28, 68, 59, 0.2)'
             : isText
@@ -107,7 +124,7 @@ export const CustomCursor: React.FC = () => {
             ? 'transparent'
             : 'rgba(26, 28, 30, 0.2)',
         }}
-        transition={{ type: 'spring', damping: 25, stiffness: 320 }}
+        transition={{ type: 'spring', damping: 24, stiffness: 260, mass: 0.6 }}
         className="border backdrop-blur-xs flex items-center justify-center text-center shadow-md pointer-events-none transition-colors"
       >
         {isViewMode && (

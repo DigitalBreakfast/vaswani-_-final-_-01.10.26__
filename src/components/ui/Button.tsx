@@ -79,7 +79,7 @@ export const Button = React.forwardRef<HTMLButtonElement, ButtonProps>(
     }[size];
 
     const baseShared =
-      'relative inline-flex items-center justify-center font-sans uppercase font-semibold select-none outline-none transition-all duration-300 disabled:opacity-40 disabled:pointer-events-none focus-visible:ring-2 focus-visible:ring-[#1C443B] focus-visible:ring-offset-2 focus-visible:ring-offset-[#FAF8F5] cursor-pointer';
+      'relative inline-flex items-center justify-center font-sans uppercase font-semibold select-none outline-none transition-all duration-500 active:scale-[0.97] disabled:opacity-40 disabled:pointer-events-none focus-visible:ring-2 focus-visible:ring-[#1C443B] focus-visible:ring-offset-2 focus-visible:ring-offset-[#FAF8F5] cursor-pointer';
 
     // 1. Primary: Solid #1C443B background
     const primaryStyle = `rounded-full bg-[#1C443B] hover:bg-[#1C3D35] active:bg-[#0E201C] text-[#FAF8F5] border border-[#234A41]/50 shadow-md shadow-[#0E201C]/25 group overflow-hidden ${sizeClasses}`;
@@ -123,6 +123,12 @@ export const Button = React.forwardRef<HTMLButtonElement, ButtonProps>(
         {...(props as any)}
       >
         {/* Subtle light sweep on primary & secondary hover */}
+        {variant === 'primary' && (
+          <span className="absolute inset-0 translate-y-full group-hover:translate-y-0 transition-transform duration-500 bg-[#B89B6A]/25 pointer-events-none rounded-full" />
+        )}
+        {variant === 'secondary' && (
+          <span className="absolute inset-0 translate-y-full group-hover:translate-y-0 transition-transform duration-500 bg-[#1C443B]/[0.07] pointer-events-none rounded-full" />
+        )}
         {(variant === 'primary' || variant === 'secondary') && (
           <span className="absolute inset-0 -translate-x-full group-hover:translate-x-full transition-transform duration-700 bg-gradient-to-r from-transparent via-white/15 to-transparent pointer-events-none" />
         )}

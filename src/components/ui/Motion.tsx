@@ -28,7 +28,7 @@ export const Reveal: React.FC<RevealProps> = ({
   children,
   variant = 'fadeUp',
   delay = 0,
-  duration = 0.8,
+  duration = 1,
   className = '',
   once = true,
 }) => {
@@ -40,8 +40,8 @@ export const Reveal: React.FC<RevealProps> = ({
 
   const variants = {
     fadeUp: {
-      hidden: { opacity: 0, y: 32 },
-      visible: { opacity: 1, y: 0 },
+      hidden: { opacity: 0, y: 40, filter: 'blur(6px)' },
+      visible: { opacity: 1, y: 0, filter: 'blur(0px)' },
     },
     fade: {
       hidden: { opacity: 0 },
@@ -56,8 +56,8 @@ export const Reveal: React.FC<RevealProps> = ({
       visible: { opacity: 1, x: 0 },
     },
     scaleUp: {
-      hidden: { opacity: 0, scale: 0.96 },
-      visible: { opacity: 1, scale: 1 },
+      hidden: { opacity: 0, scale: 0.94, filter: 'blur(6px)' },
+      visible: { opacity: 1, scale: 1, filter: 'blur(0px)' },
     },
     curtainLeft: {
       hidden: { opacity: 0, clipPath: 'inset(0 100% 0 0)' },

@@ -1,6 +1,7 @@
 @import "tailwindcss";
 
 @theme {
+  --default-transition-timing-function: cubic-bezier(0.16, 1, 0.3, 1);
   --font-sans: "Plus Jakarta Sans", sans-serif;
   --font-serif: "Cormorant Garamond", Georgia, serif;
   --font-editorial: "Cormorant Garamond", Georgia, serif;
