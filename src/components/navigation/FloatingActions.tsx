@@ -4,6 +4,7 @@ import { ArrowUp, MessageCircle } from 'lucide-react';
 import { useSmoothScroll } from '../../context/SmoothScrollContext';
 import { useCursor } from '../../context/CursorContext';
 
+import { CONTACT } from '../../config/contact';
 export const FloatingActions: React.FC = () => {
   const [showScrollTop, setShowScrollTop] = useState(false);
   const { scrollTo } = useSmoothScroll();
@@ -27,7 +28,7 @@ export const FloatingActions: React.FC = () => {
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 
-  const whatsappNumber = '917738893992';
+  const whatsappNumber = CONTACT.whatsappNumber;
   const whatsappMessage = encodeURIComponent(
     'Hello Vaswani Group, I would like to enquire about your properties.'
   );

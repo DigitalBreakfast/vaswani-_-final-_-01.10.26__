@@ -1,6 +1,7 @@
 import React, { createContext, useContext, useState, useEffect } from 'react';
 import { NavItem } from '../types';
 
+import { CONTACT } from '../config/contact';
 export const GLOBAL_NAV_ITEMS: NavItem[] = [
   {
     id: 'home',
@@ -56,17 +57,16 @@ export const GLOBAL_NAV_ITEMS: NavItem[] = [
     id: 'contact',
     label: 'CONTACT',
     href: '/contact',
-    description: 'Discrete private consultations with our principal architects and client advisory partners.',
+    description: 'Reach our team for project enquiries and redevelopment.',
     tag: 'Private Office',
     image: 'https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=1200&q=80',
     visualTitle: 'Vaswani Private Client Lounge',
-    visualLocation: 'Mumbai • Bengaluru • Dubai',
-    visualCredit: 'By Appointment Only • Discrete Advisory',
+    visualLocation: 'Mumbai • Bengaluru',
+    visualCredit: 'By Appointment Only',
     subItems: [
       { label: 'Mumbai Office', href: '/contact', description: '601 Kalpak Optimus, Turner Road, Bandra (West)' },
-      { label: 'Bengaluru Headquarters', href: '/contact', description: 'Vaswani Victoria, Victoria Road' },
-      { label: 'Dubai Advisory Lounge', href: '/contact', description: 'DIFC Gate Precinct, Downtown Dubai' },
-      { label: 'Private Consultation Request', href: '/contact', description: 'Schedule a confidential advisory session' },
+      { label: 'Bengaluru Office', href: '/contact', description: 'Vaswani Victoria, Victoria Road' },
+      { label: 'Private Consultation Request', href: '/contact', description: 'Request a call from our team' },
     ],
   },
   {
@@ -81,7 +81,7 @@ export const GLOBAL_NAV_ITEMS: NavItem[] = [
     visualCredit: 'Direct Partner Access • Dedicated Confidential Desks',
     subItems: [
       { label: 'Request a Consultation', href: '#enquire', description: 'Open private enquiry drawer' },
-      { label: 'Direct Phone', href: 'tel:+917738893992', description: '+91 7738893992' },
+      { label: 'Direct Phone', href: `tel:${CONTACT.phoneTel}`, description: CONTACT.phoneDisplay },
       { label: 'Direct Email', href: 'mailto:sales.mumbai@vaswanigroup.com', description: 'sales.mumbai@vaswanigroup.com' },
     ],
   },

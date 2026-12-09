@@ -5,6 +5,7 @@ import { Instagram, Linkedin, Youtube } from 'lucide-react';
 import { useCursor } from '../../context/CursorContext';
 import { useNavigation } from '../../context/NavigationContext';
 
+import { CONTACT } from '../../config/contact';
 export const Footer: React.FC = () => {
   const { setCursorVariant, resetCursor } = useCursor();
   const { openEnquiryDrawer } = useNavigation();
@@ -73,7 +74,9 @@ export const Footer: React.FC = () => {
             </button>
 
             <p className="font-sans text-[14px] md:text-[15px] text-white/70 font-light leading-relaxed">
-              Homes shaped by four decades of trust. Mumbai · Bengaluru ·
+              Crafting marquee developments since 1985.
+              <br />
+              Mumbai · Bengaluru
             </p>
 
             {/* Social Media Links */}
@@ -170,12 +173,12 @@ export const Footer: React.FC = () => {
 
               <p>
                 <a
-                  href="tel:+917738893992"
+                  href={`tel:${CONTACT.phoneTel}`}
                   onMouseEnter={() => setCursorVariant('pointer')}
                   onMouseLeave={resetCursor}
                   className="group relative inline-block text-white/70 hover:text-white transition-colors duration-300"
                 >
-                  <span>+91 7738893992</span>
+                  <span>{CONTACT.phoneDisplay}</span>
                   <span className="absolute left-0 bottom-0 w-0 h-[1px] bg-white/70 transition-all duration-300 group-hover:w-full" />
                 </a>
               </p>
