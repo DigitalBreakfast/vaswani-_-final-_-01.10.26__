@@ -38,6 +38,8 @@ const AppLayout: React.FC = () => {
       {/* GLOBAL ARCHITECTURAL CANVAS BACKGROUND (WHOLE WEBSITE)         */}
       {/* ───────────────────────────────────────────────────────────── */}
       <div className="fixed inset-0 w-full h-full pointer-events-none z-0 bg-[#F8F6F2] bg-[radial-gradient(1100px_600px_at_50%_-10%,#FFFFFF_0%,transparent_65%)]" />
+      {/* Soft linen grain over the ivory canvas (visible only in the open, light areas) */}
+      <div className="linen-grain fixed inset-0 w-full h-full pointer-events-none z-0" />
 
       {/* Scroll restoration to top on route changes */}
       <ScrollToTop />
