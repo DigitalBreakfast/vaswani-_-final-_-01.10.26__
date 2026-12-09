@@ -1,18 +1,14 @@
 @import "tailwindcss";
 
 @theme {
-  /* Type system: Instrument Serif for display, Inter for text and interface */
-  --font-sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
-  --font-serif: "Instrument Serif", "Times New Roman", Georgia, serif;
-  --font-editorial: "Instrument Serif", "Times New Roman", Georgia, serif;
-  --font-display: "Instrument Serif", "Times New Roman", Georgia, serif;
-  --font-heading: "Instrument Serif", "Times New Roman", Georgia, serif;
-  --font-futura: "Inter", system-ui, sans-serif;
-  --font-agency: "Inter", system-ui, sans-serif;
-  --font-mono: "Inter", system-ui, sans-serif;
-
-  /* Inter reads thin at 300 on screen; 350 keeps the light feel with better legibility */
-  --font-weight-light: 350;
+  --font-sans: "Plus Jakarta Sans", sans-serif;
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-editorial: "Cormorant Garamond", Georgia, serif;
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-heading: "Cormorant Garamond", Georgia, serif;
+  --font-futura: "Plus Jakarta Sans", sans-serif;
+  --font-agency: "Plus Jakarta Sans", sans-serif;
+  --font-mono: "Plus Jakarta Sans", sans-serif;
 
   /* Primary Brand Colors */
   --color-luxury-dark: #135A5C;
@@ -90,7 +86,6 @@
 
 /* Base Styles */
 html {
-  font-optical-sizing: auto;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
@@ -102,7 +97,6 @@ body {
   font-family: var(--font-sans);
   font-size: 16px;
   line-height: 1.6;
-  letter-spacing: -0.003em;
   overflow-x: hidden;
 }
 
@@ -129,7 +123,7 @@ body {
   font-family: var(--font-editorial);
   font-size: 52px;
   line-height: 1.02;
-  letter-spacing: -0.015em;
+  letter-spacing: -0.02em;
 }
 
 @media (min-width: 768px) {
