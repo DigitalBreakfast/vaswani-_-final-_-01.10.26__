@@ -148,7 +148,7 @@ export const Preloader: React.FC<{
             </div>
 
             <div className="flex items-center justify-between font-sans text-[16px] md:text-[17px] lg:text-[18px] text-[#6C7382] pt-1">
-              <span>EST. 1985 • BENGALURU • MUMBAI • DUBAI</span>
+              <span>EST. 1985 • MUMBAI • BENGALURU</span>
               <span className="tracking-wide text-[#8990A0] font-semibold">
                 12°58'N 77°35'E
               </span>

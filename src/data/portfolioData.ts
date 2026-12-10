@@ -20,6 +20,13 @@ export interface ProjectGalleryImage {
   category?: 'exterior' | 'interior' | 'amenity' | 'aerial';
 }
 
+/** Client-facing tab names. Internal keys are kept so routes and links keep working. */
+export const CATEGORY_LABEL: Record<PortfolioCategory, string> = {
+  'Rising now': 'Rising now',
+  'Recently handed over': 'Delivered',
+  'Delivered': 'Completed',
+};
+
 export interface LocationHub {
   category: string;
   distance: string;
@@ -84,7 +91,7 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
     name: 'Vaswani Vastu',
     location: 'Sion West, Gujarati Society, closer to Matunga Station',
     category: 'Delivered',
-    badge: 'Delivered',
+    badge: 'Completed',
     year: '2021',
     completedYear: '2021',
     configuration: '3 BHK',
@@ -99,7 +106,7 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
     name: 'Vaswani 36 AB',
     location: 'Bandra West, 36th Road, off Linking Road',
     category: 'Delivered',
-    badge: 'Delivered',
+    badge: 'Completed',
     year: '2018',
     completedYear: '2018',
     configuration: '2 & 3 BHK',
@@ -114,7 +121,7 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
     name: 'Vaswani Sea Garden',
     location: 'Santacruz West, 16th Road, Vithal Das Nagar',
     category: 'Delivered',
-    badge: 'Delivered',
+    badge: 'Completed',
     year: '2016',
     completedYear: '2016',
     configuration: '2 & 3 BHK',
@@ -128,7 +135,7 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
     name: 'Vaswani IRA Chhaya',
     location: 'Santacruz West, 19th Road',
     category: 'Delivered',
-    badge: 'Delivered',
+    badge: 'Completed',
     year: '2015',
     completedYear: '2015',
     configuration: '2, 3 & 4 BHK',
@@ -141,7 +148,7 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
     name: 'Vaswani Hamara Ghar',
     location: 'Khar West',
     category: 'Delivered',
-    badge: 'Delivered',
+    badge: 'Completed',
     year: '2014',
     completedYear: '2014',
     configuration: '2 BHK',
@@ -155,7 +162,7 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
     name: 'Vaswani Exotica',
     location: 'Borivali',
     category: 'Delivered',
-    badge: 'Delivered',
+    badge: 'Completed',
     year: '2012',
     completedYear: '2012',
     configuration: '2 & 3 BHK',
@@ -169,7 +176,7 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
     name: 'Vaswani Belvedere',
     location: 'Bandra West',
     category: 'Delivered',
-    badge: 'Delivered',
+    badge: 'Completed',
     year: '2007',
     completedYear: '2007',
     constructionStart: '2005',
@@ -195,7 +202,7 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
     name: 'Vista One',
     location: 'Kandivali West, Mumbai',
     category: 'Recently handed over',
-    badge: 'Recently handed over',
+    badge: 'Delivered',
     year: '2025',
     completedYear: '2025',
     occupancyCertificate: '23 April 2022',
@@ -336,7 +343,7 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
     name: 'Avania',
     location: 'Bandra West, Mumbai',
     category: 'Recently handed over',
-    badge: 'Recently handed over',
+    badge: 'Delivered',
     year: '2026',
     completedYear: '2026',
     occupancyCertificate: 'Full OC Granted',
@@ -474,7 +481,7 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
     name: 'Bel Air',
     location: 'Bandra West, Mumbai',
     category: 'Recently handed over',
-    badge: 'Recently handed over',
+    badge: 'Delivered',
     year: '2024',
     completedYear: '2024',
     occupancyCertificate: 'Full OC Received',

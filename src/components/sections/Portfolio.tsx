@@ -6,6 +6,7 @@ import { useCursor } from '../../context/CursorContext';
 import {
   PORTFOLIO_PROJECTS,
   PortfolioCategory,
+  CATEGORY_LABEL,
   PortfolioProject,
 } from '../../data/portfolioData';
 
@@ -43,7 +44,7 @@ export const Portfolio: React.FC = () => {
   const navigate = useNavigate();
 
   const [activeTab, setActiveTab] =
-    useState<PortfolioCategory>('Delivered');
+    useState<PortfolioCategory>('Rising now');
   const carouselRef = useRef<HTMLDivElement>(null);
   const [activeIndex, setActiveIndex] = useState<number>(0);
   const [isHovered, setIsHovered] = useState<boolean>(false);
@@ -53,9 +54,9 @@ export const Portfolio: React.FC = () => {
   const dragDistanceRef = useRef<number>(0);
 
   const TABS: PortfolioCategory[] = [
-    'Delivered',
-    'Recently handed over',
     'Rising now',
+    'Recently handed over',
+    'Delivered',
   ];
 
   const displayedProjects = PORTFOLIO_PROJECTS.filter(
@@ -246,7 +247,7 @@ export const Portfolio: React.FC = () => {
                       : 'text-[#1C443B]/75 hover:text-[#1C443B] hover:bg-[#1C443B]/5 border border-[#1C443B]/20 bg-transparent'
                   }`}
                 >
-                  {tab}
+                  {CATEGORY_LABEL[tab]}
                 </button>
               );
             })}
