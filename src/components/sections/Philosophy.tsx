@@ -58,25 +58,31 @@ export const Philosophy: React.FC = () => {
                 viewport={{ once: true, margin: '-40px' }}
                 transition={{ duration: 0.85, delay: 0.25, ease: easeTransition }}
               >
-                You know it the moment you step inside. The light settles where you hoped it would. The noise of the city drops away. Your shoulders ease before you have put down your keys.
+                Over four decades of building homes have taught us something profound; when something is truly right, it needs no persuasion.
               </motion.p>
-
               <motion.p
                 initial={{ opacity: 0, y: 16 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, margin: '-40px' }}
                 transition={{ duration: 0.85, delay: 0.35, ease: easeTransition }}
               >
-                For over four decades, we have believed that the right home never needs to be sold. We build for that first moment, and for the thousands of ordinary evenings that follow it.
+                When design is thoughtful, quality is uncompromising, intent is sincere, experiences are meaningful and trust is unwavering, the feeling is instinctive. It simply feels right.
               </motion.p>
-
               <motion.p
                 initial={{ opacity: 0, y: 16 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, margin: '-40px' }}
                 transition={{ duration: 0.85, delay: 0.45, ease: easeTransition }}
               >
-                Every decision, from the first sketch to the day we hand over the keys, answers to the same test. Will this home still feel right when the children have grown and the walls have heard a lifetime?
+                This is the belief we have built our legacy upon. To create spaces and relationships that inspire confidence, offer assurance and stand true to everyone who becomes a part of our journey.
+              </motion.p>
+              <motion.p
+                initial={{ opacity: 0, y: 16 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true, margin: '-40px' }}
+                transition={{ duration: 0.85, delay: 0.55, ease: easeTransition }}
+              >
+                Because for us, building a home is never just about today. It is about creating something that feels right today, remains right tomorrow, and continues to hold meaning for generations to come.
               </motion.p>
             </div>
 

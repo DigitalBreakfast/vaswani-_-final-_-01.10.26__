@@ -97,9 +97,9 @@ export const InsightsNews: React.FC = () => {
         {/* ========================================================================= */}
         <div className="pb-6 border-b border-[#135A5C]/12">
           <h2 className="font-editorial text-[34px] sm:text-[42px] lg:text-[48px] font-light leading-[1.1] tracking-tight text-[#135A5C]">
-            Stories Worth{' '}
+            Insights. Trends.{' '}
             <span className="italic font-editorial text-[#C4A265]">
-              Following.
+              Perspectives.
             </span>
           </h2>
         </div>

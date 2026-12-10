@@ -218,7 +218,7 @@ export const Portfolio: React.FC = () => {
             Homes that kept their promise.
           </h2>
           <p className="font-sans text-[16px] sm:text-[18px] text-[#1C443B]/80 font-normal leading-relaxed pt-1">
-            Residences of quiet distinction, each one built to be lived in and loved for a lifetime.
+            Every development reflects a belief of creating spaces that stand the test of time.
           </p>
         </motion.div>
 

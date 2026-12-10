@@ -64,15 +64,15 @@ export const InNumbers: React.FC<InNumbersProps> = ({ className = '' }) => {
   const stats = [
     {
       numeral: count40,
-      suffix: '',
+      suffix: '+',
       label: 'Years of Legacy',
-      sublabel: 'Four decades of architectural leadership',
+      sublabel: 'Four decades of development excellence',
     },
     {
       numeral: count72,
       suffix: '',
-      label: 'Projects Completed',
-      sublabel: 'Delivered across prime urban corridors',
+      label: 'Projects',
+      sublabel: 'Delivered & defining across prime urban corridors',
     },
     {
       numeral: count113,
@@ -84,7 +84,7 @@ export const InNumbers: React.FC<InNumbersProps> = ({ className = '' }) => {
       numeral: count5000.toLocaleString(),
       suffix: '+',
       label: 'Happy Families',
-      sublabel: 'Generations placing their trust in Vaswani',
+      sublabel: 'Generations placing their trust in Vaswani Group',
     },
   ];
 
