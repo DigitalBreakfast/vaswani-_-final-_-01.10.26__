@@ -87,7 +87,7 @@ export const ArchitecturalPerspectives: React.FC = () => {
             onMouseEnter={() => setCursorVariant('pointer')}
             onMouseLeave={resetCursor}
             onClick={() => handleFrameClick(frame)}
-            className="group relative w-full h-[70vh] md:h-screen min-h-[550px] overflow-hidden bg-[#1A1C1E] cursor-pointer"
+            className="group relative w-full h-[70vh] md:h-screen min-h-[550px] overflow-hidden bg-[#2B1D16] cursor-pointer"
           >
             {/* Full-bleed Background Image with Warm Brown Tone Filter Default and Full Color on Hover */}
             <img
@@ -98,7 +98,7 @@ export const ArchitecturalPerspectives: React.FC = () => {
             />
 
             {/* Warm Brown Tint & Cinematic Gradient Overlays */}
-            <div className="absolute inset-0 bg-[#1A1C1E]/25 mix-blend-color transition-opacity duration-700 group-hover:opacity-0 pointer-events-none" />
+            <div className="absolute inset-0 bg-[#2B1D16]/25 mix-blend-color transition-opacity duration-700 group-hover:opacity-0 pointer-events-none" />
             <div className="absolute inset-0 bg-gradient-to-t from-black/95 via-black/35 to-black/25 transition-opacity duration-700 group-hover:opacity-85 pointer-events-none" />
             <div className="absolute inset-0 bg-gradient-to-b from-black/60 via-transparent to-transparent pointer-events-none" />
 

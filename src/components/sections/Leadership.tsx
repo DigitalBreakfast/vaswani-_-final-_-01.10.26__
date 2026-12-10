@@ -132,7 +132,7 @@ export const Leadership: React.FC = () => {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, margin: '-60px' }}
                 transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
-                className="bg-[#1A1C1E] rounded-[28px] p-6 sm:p-8 lg:p-12 border border-[#1A1C1E]/50 shadow-[0_20px_50px_rgba(26,28,30,0.18)] text-white"
+                className="bg-[#2B1D16] rounded-[28px] p-6 sm:p-8 lg:p-12 border border-[#1A1C1E]/50 shadow-[0_20px_50px_rgba(26,28,30,0.18)] text-white"
               >
                 <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-14 items-center">
                   
@@ -143,7 +143,7 @@ export const Leadership: React.FC = () => {
                     }`}
                   >
                     <div
-                      className="relative w-full max-w-[440px] mx-auto lg:mx-0 rounded-2xl overflow-hidden bg-[#1A1C1E] border border-[#1A1C1E]/70 shadow-[0_16px_40px_rgba(0,0,0,0.35)] group cursor-pointer"
+                      className="relative w-full max-w-[440px] mx-auto lg:mx-0 rounded-2xl overflow-hidden bg-[#2B1D16] border border-[#1A1C1E]/70 shadow-[0_16px_40px_rgba(0,0,0,0.35)] group cursor-pointer"
                       onClick={() => setSelectedLeader(leader)}
                       onMouseEnter={() => setCursorVariant('explore', 'VIEW PHOTO')}
                       onMouseLeave={resetCursor}
@@ -274,7 +274,7 @@ export const Leadership: React.FC = () => {
               animate={{ scale: 1, opacity: 1 }}
               exit={{ scale: 0.95, opacity: 0 }}
               transition={{ duration: 0.3 }}
-              className="relative max-w-4xl max-h-[92vh] flex flex-col items-center bg-[#1A1C1E] rounded-2xl p-4 sm:p-6 border border-[#1A1C1E] shadow-2xl overflow-hidden"
+              className="relative max-w-4xl max-h-[92vh] flex flex-col items-center bg-[#2B1D16] rounded-2xl p-4 sm:p-6 border border-[#1A1C1E] shadow-2xl overflow-hidden"
               onClick={(e) => e.stopPropagation()}
             >
               <button

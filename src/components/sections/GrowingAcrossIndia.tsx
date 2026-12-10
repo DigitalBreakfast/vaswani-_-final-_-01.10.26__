@@ -49,7 +49,7 @@ export const GrowingAcrossIndia: React.FC = () => {
         {/* ========================================================================= */}
         {/* 2. DUAL-PANEL ARCHITECTURAL SPREAD                                        */}
         {/* ========================================================================= */}
-        <div className="bg-[#1A1C1E] rounded-3xl border border-[#1A1C1E]/50 shadow-[0_16px_45px_rgba(26,28,30,0.18)] overflow-hidden text-white">
+        <div className="bg-[#2B1D16] rounded-3xl border border-[#1A1C1E]/50 shadow-[0_16px_45px_rgba(26,28,30,0.18)] overflow-hidden text-white">
           <div className="grid grid-cols-1 md:grid-cols-2 divide-y md:divide-y-0 md:divide-x divide-white/15">
             {CITIES.map((city, idx) => (
               <motion.article
@@ -58,7 +58,7 @@ export const GrowingAcrossIndia: React.FC = () => {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.5, delay: idx * 0.1, ease: [0.16, 1, 0.3, 1] }}
-                className="bg-[#1A1C1E] p-8 sm:p-10 lg:p-12 flex flex-col justify-between hover:bg-[#1A1C1E] transition-colors duration-500 text-white"
+                className="bg-[#2B1D16] p-8 sm:p-10 lg:p-12 flex flex-col justify-between hover:bg-[#2B1D16] transition-colors duration-500 text-white"
               >
                 <div className="space-y-5">
                   <div className="flex items-center justify-between">

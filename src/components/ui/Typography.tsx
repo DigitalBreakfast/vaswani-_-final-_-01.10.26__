@@ -347,7 +347,7 @@ export const EditorialDivider: React.FC<{ className?: string; subtle?: boolean; 
     <div
       className={`w-full h-px ${
         subtle
-          ? 'bg-gradient-to-r from-transparent via-[#1A1C1E]/6 to-transparent'
+          ? 'bg-gradient-to-r from-transparent via-[#2B1D16]/6 to-transparent'
           : 'bg-[#EAE4D6]'
       } ${className}`}
     />

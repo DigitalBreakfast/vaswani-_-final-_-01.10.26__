@@ -137,7 +137,7 @@ export const LegacyInNumbers: React.FC = () => {
           initial={{ scaleX: 0 }}
           animate={isInView ? { scaleX: 1 } : {}}
           transition={{ duration: 1.2, ease: [0.16, 1, 0.3, 1] }}
-          className="w-full h-[1px] bg-gradient-to-r from-transparent via-[#1A1C1E]/15 to-transparent origin-center mb-12 sm:mb-16 lg:mb-20"
+          className="w-full h-[1px] bg-gradient-to-r from-transparent via-[#2B1D16]/15 to-transparent origin-center mb-12 sm:mb-16 lg:mb-20"
         />
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12 sm:gap-14 lg:gap-16 items-start">
@@ -298,7 +298,7 @@ export const LegacyInNumbers: React.FC = () => {
           initial={{ scaleX: 0 }}
           animate={isInView ? { scaleX: 1 } : {}}
           transition={{ duration: 1.2, delay: 0.2, ease: [0.16, 1, 0.3, 1] }}
-          className="w-full h-[1px] bg-gradient-to-r from-transparent via-[#1A1C1E]/15 to-transparent origin-center mt-12 sm:mb-16 lg:mt-20"
+          className="w-full h-[1px] bg-gradient-to-r from-transparent via-[#2B1D16]/15 to-transparent origin-center mt-12 sm:mb-16 lg:mt-20"
         />
 
       </div>

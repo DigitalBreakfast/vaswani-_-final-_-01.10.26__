@@ -102,8 +102,8 @@ export const ContactPage: React.FC = () => {
             className="w-full h-full object-cover object-[center_35%]"
           />
           {/* Moody Architectural Dusk Contrast Gradient Overlay */}
-          <div className="absolute inset-0 bg-gradient-to-r from-[#1A1C1E]/95 via-[#1A1C1E]/85 to-[#1A1C1E]/65" />
-          <div className="absolute inset-0 bg-gradient-to-t from-[#1A1C1E]/90 via-transparent to-[#1A1C1E]/70" />
+          <div className="absolute inset-0 bg-gradient-to-r from-[#2B1D16]/95 via-[#2B1D16]/85 to-[#2B1D16]/65" />
+          <div className="absolute inset-0 bg-gradient-to-t from-[#2B1D16]/90 via-transparent to-[#2B1D16]/70" />
         </div>
 
         {/* Hero Title */}
@@ -427,7 +427,7 @@ export const ContactPage: React.FC = () => {
                   disabled={isSubmitting}
                   onMouseEnter={() => setCursorVariant('pointer')}
                   onMouseLeave={resetCursor}
-                  className="w-full py-4 px-8 rounded-lg bg-[#1A1C1E] hover:bg-[#1A1C1E] active:bg-[#1A1C1E] text-white font-sans text-base font-semibold tracking-wide shadow-md hover:shadow-[0_8px_24px_rgba(26,28,30,0.28)] transition-all duration-300 cursor-pointer flex items-center justify-center gap-2"
+                  className="w-full py-4 px-8 rounded-lg bg-[#2B1D16] hover:bg-[#2B1D16] active:bg-[#2B1D16] text-white font-sans text-base font-semibold tracking-wide shadow-md hover:shadow-[0_8px_24px_rgba(26,28,30,0.28)] transition-all duration-300 cursor-pointer flex items-center justify-center gap-2"
                 >
                   {isSubmitting ? (
                     <div className="w-5 h-5 border-2 border-white/30 border-t-white rounded-full animate-spin" />

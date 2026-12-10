@@ -137,7 +137,7 @@ export const ColorPaletteExplorer: React.FC = () => {
       {/* Swatches Grid */}
       <div className="space-y-12">
         {renderSwatchGrid('Primary Base: Warm Ivory Palette', '80% Dominant Base', primaryIvory, 'bg-[#FAF8F5] text-[#1A1C1E] border border-[#EAE4D6]')}
-        {renderSwatchGrid('Primary Text & Surface: Deep Charcoal', '15% High-Contrast Weight', primaryCharcoal, 'bg-[#1A1C1E] text-[#FAF8F5]')}
+        {renderSwatchGrid('Primary Text & Surface: Deep Charcoal', '15% High-Contrast Weight', primaryCharcoal, 'bg-[#2B1D16] text-[#FAF8F5]')}
         {renderSwatchGrid('Primary Brand Accent: Sea Green', '5% Interactive Accent', primarySeaGreen, 'bg-[#1C443B] text-[#FAF8F5]')}
         {renderSwatchGrid('Secondary Heritage Accents', 'Subtle Architectural Accents', secondaryPalette, 'bg-[#9E6D38]/20 text-[#9E6D38] border border-[#9E6D38]/30')}
       </div>

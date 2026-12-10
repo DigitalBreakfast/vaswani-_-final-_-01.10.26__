@@ -49,7 +49,7 @@ export const Preloader: React.FC<{
             clipPath: 'inset(0 0 100% 0)',
             transition: { duration: 0.95, ease: CURTAIN_EASE },
           }}
-          className="fixed inset-0 z-50 bg-[#1A1C1E] text-[#FAF8F5] flex flex-col justify-between p-6 sm:p-12 select-none overflow-hidden"
+          className="fixed inset-0 z-50 bg-[#2B1D16] text-[#FAF8F5] flex flex-col justify-between p-6 sm:p-12 select-none overflow-hidden"
         >
           {/* Subtle Ambient Daylight Glow in Dark Canvas */}
           <div className="absolute inset-0 bg-radial from-[#1C443B]/15 via-transparent to-transparent pointer-events-none blur-3xl opacity-60" />

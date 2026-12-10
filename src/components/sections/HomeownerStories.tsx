@@ -186,7 +186,7 @@ export const HomeownerStories: React.FC = () => {
             
             {/* PRIMARY HIGHLIGHT CARD (Large Typographic Stage) */}
             <div 
-              className="lg:col-span-8 flex flex-col justify-between p-8 sm:p-12 lg:p-14 rounded-2xl bg-[#1A1C1E] text-[#FAF8F5] border border-[#1A1C1E] shadow-[0_16px_40px_rgba(26,28,30,0.28)] relative min-h-[380px] sm:min-h-[420px] overflow-hidden"
+              className="lg:col-span-8 flex flex-col justify-between p-8 sm:p-12 lg:p-14 rounded-2xl bg-[#2B1D16] text-[#FAF8F5] border border-[#1A1C1E] shadow-[0_16px_40px_rgba(26,28,30,0.28)] relative min-h-[380px] sm:min-h-[420px] overflow-hidden"
             >
               {/* Subtle architectural watermark quote */}
               <div 
@@ -255,8 +255,8 @@ export const HomeownerStories: React.FC = () => {
                     onMouseLeave={resetCursor}
                     className={`text-left p-4 sm:p-5 rounded-xl transition-all duration-300 relative border group flex items-start gap-4 cursor-pointer ${
                       isCurrent
-                        ? 'bg-[#1A1C1E] text-white border-[#1A1C1E] shadow-[0_6px_24px_rgba(26,28,30,0.25)] ring-1 ring-white/15'
-                        : 'bg-[#1A1C1E]/5 border-[#1A1C1E]/10 hover:bg-[#1A1C1E]/10 hover:border-[#1A1C1E]/20'
+                        ? 'bg-[#2B1D16] text-white border-[#1A1C1E] shadow-[0_6px_24px_rgba(26,28,30,0.25)] ring-1 ring-white/15'
+                        : 'bg-[#2B1D16]/5 border-[#1A1C1E]/10 hover:bg-[#2B1D16]/10 hover:border-[#1A1C1E]/20'
                     }`}
                   >
                     {/* Minimalist Accent Line */}
@@ -264,7 +264,7 @@ export const HomeownerStories: React.FC = () => {
                       className={`w-1 self-stretch rounded-full transition-all duration-300 shrink-0 ${
                         isCurrent 
                           ? 'bg-[#D7C2A3]' 
-                          : 'bg-transparent group-hover:bg-[#1A1C1E]/30'
+                          : 'bg-transparent group-hover:bg-[#2B1D16]/30'
                       }`}
                     />
 
@@ -311,8 +311,8 @@ export const HomeownerStories: React.FC = () => {
                   aria-label={`Jump to testimonial ${i + 1}`}
                   className={`relative h-1.5 rounded-full transition-all duration-300 cursor-pointer before:absolute before:-inset-x-1 before:-inset-y-3 before:content-[''] ${
                     i === activeIndex
-                      ? 'w-8 bg-[#1A1C1E]'
-                      : 'w-2 bg-[#1A1C1E]/20 hover:bg-[#1A1C1E]/40'
+                      ? 'w-8 bg-[#2B1D16]'
+                      : 'w-2 bg-[#2B1D16]/20 hover:bg-[#2B1D16]/40'
                   }`}
                 />
               ))}

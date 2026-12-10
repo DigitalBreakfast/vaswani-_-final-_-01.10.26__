@@ -85,7 +85,7 @@ export const Button = React.forwardRef<HTMLButtonElement, ButtonProps>(
     const primaryStyle = `rounded-full bg-[#1C443B] hover:bg-[#1C443B] active:bg-[#061D19] text-[#FAF8F5] border border-[#1C443B]/50 shadow-md shadow-[#061D19]/25 group overflow-hidden ${sizeClasses}`;
 
     // 2. Secondary: Minimal outline
-    const secondaryStyle = `rounded-full bg-[#1A1C1E]/[0.03] hover:bg-[#1A1C1E]/[0.08] active:bg-[#1A1C1E]/[0.12] text-[#1A1C1E] border border-[#1A1C1E]/15 hover:border-[#1C443B]/40 backdrop-blur-sm group overflow-hidden ${sizeClasses}`;
+    const secondaryStyle = `rounded-full bg-[#2B1D16]/[0.03] hover:bg-[#2B1D16]/[0.08] active:bg-[#2B1D16]/[0.12] text-[#1A1C1E] border border-[#1A1C1E]/15 hover:border-[#1C443B]/40 backdrop-blur-sm group overflow-hidden ${sizeClasses}`;
 
     // 3. Text Button: No border, animated underline, arrow movement, editorial style
     const textStyle = `bg-transparent hover:text-[#1C443B] active:text-[#061D19] text-[#1A1C1E] p-0 border-b-2 border-transparent hover:border-[#1C443B] rounded-none group tracking-wide gap-2 text-[16px] md:text-[17px] lg:text-[18px]`;

@@ -192,7 +192,7 @@ export const MotionShowcase: React.FC = () => {
             {/* Grid ticks */}
             <div className="absolute inset-0 flex justify-between px-6 pointer-events-none opacity-20">
               {Array.from({ length: 10 }).map((_, i) => (
-                <div key={i} className="h-full w-px bg-[#1A1C1E]" />
+                <div key={i} className="h-full w-px bg-[#2B1D16]" />
               ))}
             </div>
 
@@ -391,7 +391,7 @@ export const MotionShowcase: React.FC = () => {
                 alt="Sky Suites"
                 className="w-full h-full object-cover"
               />
-              <div className="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-[#1A1C1E]/80 text-[#FAF8F5] text-[10px] font-futura uppercase tracking-wider backdrop-blur-xs">
+              <div className="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-[#2B1D16]/80 text-[#FAF8F5] text-[10px] font-futura uppercase tracking-wider backdrop-blur-xs">
                 Residential
               </div>
             </div>
@@ -410,7 +410,7 @@ export const MotionShowcase: React.FC = () => {
                 alt="Sky Suites"
                 className="w-full h-full object-cover"
               />
-              <div className="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-[#1A1C1E]/80 text-[#FAF8F5] text-[10px] font-futura uppercase tracking-wider backdrop-blur-xs">
+              <div className="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-[#2B1D16]/80 text-[#FAF8F5] text-[10px] font-futura uppercase tracking-wider backdrop-blur-xs">
                 Commercial
               </div>
             </div>
@@ -429,7 +429,7 @@ export const MotionShowcase: React.FC = () => {
                 alt="Sky Suites"
                 className="w-full h-full object-cover"
               />
-              <div className="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-[#1A1C1E]/80 text-[#FAF8F5] text-[10px] font-futura uppercase tracking-wider backdrop-blur-xs">
+              <div className="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-[#2B1D16]/80 text-[#FAF8F5] text-[10px] font-futura uppercase tracking-wider backdrop-blur-xs">
                 Masterplan
               </div>
             </div>

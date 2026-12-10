@@ -11,7 +11,7 @@ export const CategoryChip: React.FC<{
 }> = ({ label, variant = 'ivory', className = '' }) => {
   const styles = {
     ivory: 'bg-white border-[#EAE4D6] text-[#1A1C1E]',
-    charcoal: 'bg-[#1A1C1E] border-[#1A1C1E] text-[#FAF8F5]',
+    charcoal: 'bg-[#2B1D16] border-[#1A1C1E] text-[#FAF8F5]',
     green: 'bg-[#1C443B]/10 border-[#1C443B]/30 text-[#1C443B]',
   }[variant];
 

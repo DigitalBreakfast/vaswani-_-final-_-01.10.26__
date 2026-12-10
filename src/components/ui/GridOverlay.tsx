@@ -26,7 +26,7 @@ export const GridOverlay: React.FC = () => {
       </div>
 
       {/* Grid status indicator pill */}
-      <div className="fixed bottom-6 right-6 z-50 pointer-events-auto bg-[#1A1C1E]/90 border border-white/20 backdrop-blur-md px-5 py-2.5 rounded-full shadow-2xl flex items-center gap-3 font-sans text-[16px] md:text-[17px] lg:text-[18px]">
+      <div className="fixed bottom-6 right-6 z-50 pointer-events-auto bg-[#2B1D16]/90 border border-white/20 backdrop-blur-md px-5 py-2.5 rounded-full shadow-2xl flex items-center gap-3 font-sans text-[16px] md:text-[17px] lg:text-[18px]">
         <span className="w-2 h-2 rounded-full bg-red-500 animate-ping" />
         <span className="text-white font-medium">
           12-Col Architectural Grid Active

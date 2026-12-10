@@ -132,7 +132,7 @@ export const FoundationShowcase: React.FC<{
               </div>
               <div
                 style={{ width: '15%' }}
-                className="h-full bg-[#1A1C1E] border-r border-[#1A1C1E] flex items-center justify-center font-sans text-[16px] text-[#FAF8F5] uppercase"
+                className="h-full bg-[#2B1D16] border-r border-[#1A1C1E] flex items-center justify-center font-sans text-[16px] text-[#FAF8F5] uppercase"
                 title="15% Deep Charcoal Typography"
               >
                 15% Text

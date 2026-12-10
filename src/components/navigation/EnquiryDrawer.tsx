@@ -103,7 +103,7 @@ export const EnquiryDrawer: React.FC = () => {
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
             onClick={closeEnquiryDrawer}
-            className="fixed inset-0 bg-[#1A1C1E]/50 backdrop-blur-sm transition-opacity cursor-pointer"
+            className="fixed inset-0 bg-[#2B1D16]/50 backdrop-blur-sm transition-opacity cursor-pointer"
           />
 
           {/* Drawer Panel */}
@@ -136,7 +136,7 @@ export const EnquiryDrawer: React.FC = () => {
                 onClick={closeEnquiryDrawer}
                 onMouseEnter={() => setCursorVariant('pointer')}
                 onMouseLeave={resetCursor}
-                className="w-10 h-10 rounded-full bg-[#1A1C1E]/[0.04] hover:bg-[#1A1C1E]/[0.08] border border-[#EAE4D6] flex items-center justify-center text-[#6C7382] hover:text-[#1A1C1E] transition-colors cursor-pointer"
+                className="w-10 h-10 rounded-full bg-[#2B1D16]/[0.04] hover:bg-[#2B1D16]/[0.08] border border-[#EAE4D6] flex items-center justify-center text-[#6C7382] hover:text-[#1A1C1E] transition-colors cursor-pointer"
               >
                 <X className="w-5 h-5" />
               </button>

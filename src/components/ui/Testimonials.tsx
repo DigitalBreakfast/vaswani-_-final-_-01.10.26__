@@ -24,7 +24,7 @@ export const SingleFeatureTestimonial: React.FC<{
           className="w-full h-full object-cover"
         />
         <div className="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent pointer-events-none" />
-        <div className="absolute bottom-4 left-4 p-4 rounded-xl bg-[#1A1C1E]/80 backdrop-blur-md text-[#FAF8F5] font-sans text-[16px] md:text-[17px] lg:text-[18px]">
+        <div className="absolute bottom-4 left-4 p-4 rounded-xl bg-[#2B1D16]/80 backdrop-blur-md text-[#FAF8F5] font-sans text-[16px] md:text-[17px] lg:text-[18px]">
           <p className="font-semibold uppercase tracking-wider">{testimonial.residence}</p>
           <p className="text-[#FAF8F5]/80">Bengaluru, India</p>
         </div>

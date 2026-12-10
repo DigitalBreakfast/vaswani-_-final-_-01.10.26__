@@ -192,14 +192,14 @@ export const CinematicVideo: React.FC<CinematicVideoProps> = ({
           <div className="flex items-center gap-2">
             <button
               onClick={togglePlay}
-              className="p-3 rounded-full bg-[#1A1C1E]/80 hover:bg-[#1C443B] backdrop-blur-md border border-white/15 text-white transition-colors cursor-pointer"
+              className="p-3 rounded-full bg-[#2B1D16]/80 hover:bg-[#1C443B] backdrop-blur-md border border-white/15 text-white transition-colors cursor-pointer"
               aria-label={isPlaying ? 'Pause' : 'Play'}
             >
               {isPlaying ? <Pause className="w-4 h-4" /> : <Play className="w-4 h-4 fill-current" />}
             </button>
             <button
               onClick={toggleMute}
-              className="p-3 rounded-full bg-[#1A1C1E]/80 hover:bg-[#1C443B] backdrop-blur-md border border-white/15 text-white transition-colors cursor-pointer"
+              className="p-3 rounded-full bg-[#2B1D16]/80 hover:bg-[#1C443B] backdrop-blur-md border border-white/15 text-white transition-colors cursor-pointer"
               aria-label={isMuted ? 'Unmute' : 'Mute'}
             >
               {isMuted ? <VolumeX className="w-4 h-4" /> : <Volume2 className="w-4 h-4" />}
@@ -207,7 +207,7 @@ export const CinematicVideo: React.FC<CinematicVideoProps> = ({
           </div>
 
           {caption && (
-            <span className="font-sans text-[16px] md:text-[17px] lg:text-[18px] uppercase tracking-wide text-[#FAF8F5] bg-[#1A1C1E]/80 px-4 py-2 rounded-full backdrop-blur-md border border-white/10 font-semibold">
+            <span className="font-sans text-[16px] md:text-[17px] lg:text-[18px] uppercase tracking-wide text-[#FAF8F5] bg-[#2B1D16]/80 px-4 py-2 rounded-full backdrop-blur-md border border-white/10 font-semibold">
               {caption}
             </span>
           )}

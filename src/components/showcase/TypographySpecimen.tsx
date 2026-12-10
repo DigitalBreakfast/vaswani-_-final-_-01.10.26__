@@ -98,7 +98,7 @@ export const TypographySpecimen: React.FC = () => {
             <div className="p-8 sm:p-10 rounded-2xl bg-white border border-[#EAE4D6] shadow-sm space-y-6 flex flex-col justify-between relative overflow-hidden">
               <div className="space-y-4">
                 <div className="flex items-center justify-between">
-                  <span className="px-3.5 py-1 rounded-full bg-[#1A1C1E]/10 text-[#1A1C1E] font-sans text-[16px] md:text-[17px] lg:text-[18px] uppercase tracking-wide font-semibold">
+                  <span className="px-3.5 py-1 rounded-full bg-[#2B1D16]/10 text-[#1A1C1E] font-sans text-[16px] md:text-[17px] lg:text-[18px] uppercase tracking-wide font-semibold">
                     UI & Body Text
                   </span>
                   <span className="font-sans text-[16px] text-[#6C7382]">Level 03 & Level 04</span>

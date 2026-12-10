@@ -33,7 +33,7 @@ export const ProjectCard: React.FC<{
             className="w-full h-full object-cover transform transition-transform duration-1000 ease-out group-hover:scale-105"
           />
           <div className="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent pointer-events-none" />
-          <span className="absolute top-4 left-4 px-3 py-1 rounded-full bg-[#1A1C1E]/80 backdrop-blur-md border border-white/10 font-sans text-[16px] md:text-[17px] lg:text-[18px] uppercase tracking-wide font-semibold text-[#FAF8F5]">
+          <span className="absolute top-4 left-4 px-3 py-1 rounded-full bg-[#2B1D16]/80 backdrop-blur-md border border-white/10 font-sans text-[16px] md:text-[17px] lg:text-[18px] uppercase tracking-wide font-semibold text-[#FAF8F5]">
             {project.category}
           </span>
         </div>
@@ -103,10 +103,10 @@ export const ProjectCard: React.FC<{
         <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent pointer-events-none" />
         
         <div className="absolute top-4 left-4 right-4 flex items-center justify-between pointer-events-none">
-          <span className="px-3 py-1 rounded-full bg-[#1A1C1E]/80 backdrop-blur-md border border-white/10 font-sans text-[16px] md:text-[17px] lg:text-[18px] uppercase tracking-wide font-semibold text-[#FAF8F5]">
+          <span className="px-3 py-1 rounded-full bg-[#2B1D16]/80 backdrop-blur-md border border-white/10 font-sans text-[16px] md:text-[17px] lg:text-[18px] uppercase tracking-wide font-semibold text-[#FAF8F5]">
             {project.category}
           </span>
-          <span className="px-3 py-1 rounded-full bg-[#1A1C1E]/80 backdrop-blur-md border border-white/10 font-sans text-[16px] md:text-[17px] lg:text-[18px] uppercase tracking-wide font-semibold text-[#FAF8F5]/90">
+          <span className="px-3 py-1 rounded-full bg-[#2B1D16]/80 backdrop-blur-md border border-white/10 font-sans text-[16px] md:text-[17px] lg:text-[18px] uppercase tracking-wide font-semibold text-[#FAF8F5]/90">
             {project.year}
           </span>
         </div>
@@ -180,7 +180,7 @@ export const ArticleCard: React.FC<{
           className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
         />
         <div className="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent pointer-events-none" />
-        <span className="absolute top-4 left-4 px-3 py-1 rounded-full bg-[#1A1C1E]/80 backdrop-blur-sm border border-white/10 font-sans text-[16px] md:text-[17px] lg:text-[18px] uppercase tracking-wide font-semibold text-[#FAF8F5]">
+        <span className="absolute top-4 left-4 px-3 py-1 rounded-full bg-[#2B1D16]/80 backdrop-blur-sm border border-white/10 font-sans text-[16px] md:text-[17px] lg:text-[18px] uppercase tracking-wide font-semibold text-[#FAF8F5]">
           {article.category}
         </span>
       </div>
@@ -342,7 +342,7 @@ export const CSRCard: React.FC<{
           className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
         />
         <div className="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent pointer-events-none" />
-        <span className="absolute top-4 left-4 px-3 py-1 rounded-full bg-[#1A1C1E]/80 backdrop-blur-sm border border-white/10 font-sans text-[16px] md:text-[17px] lg:text-[18px] uppercase tracking-wide font-semibold text-[#FAF8F5]">
+        <span className="absolute top-4 left-4 px-3 py-1 rounded-full bg-[#2B1D16]/80 backdrop-blur-sm border border-white/10 font-sans text-[16px] md:text-[17px] lg:text-[18px] uppercase tracking-wide font-semibold text-[#FAF8F5]">
           {initiative.category}
         </span>
       </div>

@@ -82,10 +82,10 @@ export const MegaMenu: React.FC = () => {
           data-lenis-prevent
           role="dialog"
           aria-modal="true"
-          className="fixed inset-0 z-50 bg-[#1A1C1E] text-[#FAF8F5] flex flex-col justify-between overflow-y-auto overscroll-contain"
+          className="fixed inset-0 z-50 bg-[#2B1D16] text-[#FAF8F5] flex flex-col justify-between overflow-y-auto overscroll-contain"
         >
           {/* Subtle Deep Charcoal Ambient Architectural Mist & Grid */}
-          <div className="absolute inset-0 bg-gradient-to-b from-[#1A1C1E] via-[#1A1C1E] to-[#1A1C1E] pointer-events-none" />
+          <div className="absolute inset-0 bg-gradient-to-b from-[#2B1D16] via-[#2B1D16] to-[#2B1D16] pointer-events-none" />
           <div className="absolute inset-0 bg-architectural-grid-ivory opacity-[0.03] pointer-events-none" />
 
           {/* ========================================================================= */}
@@ -228,7 +228,7 @@ export const MegaMenu: React.FC = () => {
             {/* ----------------------------------------------------------------------- */}
             <div className="lg:col-span-5 space-y-6">
               {/* Dynamic Image Container with Architectural Cross-Dissolve */}
-              <div className="relative h-72 sm:h-96 rounded-2xl overflow-hidden bg-[#1A1C1E] border border-white/10 shadow-2xl">
+              <div className="relative h-72 sm:h-96 rounded-2xl overflow-hidden bg-[#2B1D16] border border-white/10 shadow-2xl">
                 <AnimatePresence mode="wait">
                   <motion.div
                     key={activeItem.id}
@@ -243,19 +243,19 @@ export const MegaMenu: React.FC = () => {
                       alt={activeItem.label}
                       className="w-full h-full object-cover"
                     />
-                    <div className="absolute inset-0 bg-gradient-to-t from-[#1A1C1E] via-transparent to-transparent pointer-events-none" />
+                    <div className="absolute inset-0 bg-gradient-to-t from-[#2B1D16] via-transparent to-transparent pointer-events-none" />
                   </motion.div>
                 </AnimatePresence>
 
                 {/* Top Corner Category Badge */}
                 <div className="absolute top-4 left-4 z-10">
-                  <span className="px-3.5 py-1.5 rounded-full bg-[#1A1C1E]/80 backdrop-blur-md border border-white/15 text-[16px] md:text-[17px] lg:text-[18px] uppercase font-sans tracking-wider text-[#FAF8F5]">
+                  <span className="px-3.5 py-1.5 rounded-full bg-[#2B1D16]/80 backdrop-blur-md border border-white/15 text-[16px] md:text-[17px] lg:text-[18px] uppercase font-sans tracking-wider text-[#FAF8F5]">
                     {activeItem.tag}
                   </span>
                 </div>
 
                 {/* Bottom Contextual Metadata Card */}
-                <div className="absolute bottom-4 left-4 right-4 z-10 p-5 rounded-xl bg-[#1A1C1E]/85 backdrop-blur-md border border-white/10 space-y-2">
+                <div className="absolute bottom-4 left-4 right-4 z-10 p-5 rounded-xl bg-[#2B1D16]/85 backdrop-blur-md border border-white/10 space-y-2">
                   <h4 className="font-sans text-[16px] md:text-[17px] lg:text-[18px] font-medium text-[#FAF8F5]">
                     {activeItem.visualTitle || activeItem.label}
                   </h4>

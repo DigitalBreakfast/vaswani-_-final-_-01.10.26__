@@ -133,7 +133,7 @@ export const ImageBannerCTA: React.FC<{
         alt={title}
         className="absolute inset-0 w-full h-full object-cover"
       />
-      <div className="absolute inset-0 bg-gradient-to-r from-[#1A1C1E]/90 via-[#1A1C1E]/70 to-transparent" />
+      <div className="absolute inset-0 bg-gradient-to-r from-[#2B1D16]/90 via-[#2B1D16]/70 to-transparent" />
 
       <div className="relative z-10 space-y-6 max-w-xl text-[#FAF8F5]">
         <span className="px-4 py-1.5 rounded-full bg-[#1C443B]/80 text-[#FAF8F5] font-sans text-[16px] md:text-[17px] lg:text-[18px] uppercase tracking-wide font-semibold backdrop-blur-md inline-block">

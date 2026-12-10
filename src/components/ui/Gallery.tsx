@@ -111,7 +111,7 @@ export const BeforeAfterSlider: React.FC<{
         alt={afterLabel}
         className="absolute inset-0 w-full h-full object-cover pointer-events-none"
       />
-      <span className="absolute bottom-4 right-4 px-4 py-2 rounded-full bg-[#1A1C1E]/80 backdrop-blur-md text-[#FAF8F5] font-sans text-[16px] md:text-[17px] lg:text-[18px] uppercase tracking-wide font-semibold">
+      <span className="absolute bottom-4 right-4 px-4 py-2 rounded-full bg-[#2B1D16]/80 backdrop-blur-md text-[#FAF8F5] font-sans text-[16px] md:text-[17px] lg:text-[18px] uppercase tracking-wide font-semibold">
         {afterLabel}
       </span>
 
@@ -125,7 +125,7 @@ export const BeforeAfterSlider: React.FC<{
           alt={beforeLabel}
           className="absolute inset-0 w-full h-full object-cover"
         />
-        <span className="absolute bottom-4 left-4 px-4 py-2 rounded-full bg-[#1A1C1E]/80 backdrop-blur-md text-[#FAF8F5] font-sans text-[16px] md:text-[17px] lg:text-[18px] uppercase tracking-wide font-semibold">
+        <span className="absolute bottom-4 left-4 px-4 py-2 rounded-full bg-[#2B1D16]/80 backdrop-blur-md text-[#FAF8F5] font-sans text-[16px] md:text-[17px] lg:text-[18px] uppercase tracking-wide font-semibold">
           {beforeLabel}
         </span>
       </div>
@@ -182,7 +182,7 @@ export const FullscreenLightbox: React.FC<{
             handlePrev();
           }
         }}
-        className="fixed inset-0 z-50 bg-[#1A1C1E]/95 backdrop-blur-2xl flex flex-col justify-between p-4 sm:p-8 select-none"
+        className="fixed inset-0 z-50 bg-[#2B1D16]/95 backdrop-blur-2xl flex flex-col justify-between p-4 sm:p-8 select-none"
       >
         {/* Top Controls */}
         <div className="flex items-center justify-between text-[#FAF8F5]">
