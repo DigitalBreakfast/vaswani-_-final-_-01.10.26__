@@ -14,33 +14,33 @@ const PRINCIPLES: PrincipleItem[] = [
     id: 'integrity',
     number: '01',
     title: 'Integrity',
-    statement: 'We keep our promises and stay open at every step.',
+    statement: 'We uphold every promise with honesty and transparency.',
   },
   {
     id: 'reliability',
     number: '02',
     title: 'Reliability',
     statement:
-      'We plan to honour timelines, and on some projects have handed over ahead of schedule.',
+      'We deliver with consistency, respecting commitments and timelines.',
   },
   {
     id: 'customer-centricity',
     number: '03',
-    title: 'Customer-centricity',
+    title: 'Customer Centricity',
     statement:
-      'We build spaces that enrich everyday life, and we keep the journey clear and supported.',
+      'We put our customers\' aspirations at the heart of every decision.',
   },
   {
     id: 'accountability',
     number: '04',
     title: 'Accountability',
-    statement: 'We stand behind what we build.',
+    statement: 'We take ownership of every detail and every delivery.',
   },
   {
     id: 'value-creation',
     number: '05',
-    title: 'Value creation',
-    statement: 'We build lasting value for homeowners and partners alike.',
+    title: 'Value Creation',
+    statement: 'We create lasting value through strategic investments, right decisions, superior quality and enduring relationships.',
   },
 ];
 

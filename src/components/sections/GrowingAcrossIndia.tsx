@@ -14,7 +14,7 @@ const CITIES: CityFootprint[] = [
     name: 'Mumbai',
     state: 'Maharashtra',
     description:
-      'Boutique luxury residences and landmark commercial suites situated in premier strategic hubs, engineered with timeless stone craftsmanship and panoramic ocean and skyline views.',
+      'Premium residences and landmark commercial suites situated in prime locations and strategic hubs, engineered with timeless stone craftsmanship and panoramic ocean and skyline views.',
   },
   {
     id: 'bengaluru',
