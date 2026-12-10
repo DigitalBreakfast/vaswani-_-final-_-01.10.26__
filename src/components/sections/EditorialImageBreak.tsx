@@ -59,7 +59,7 @@ export const EditorialImageBreak: React.FC<EditorialImageBreakProps> = ({
           {/* Bottom Editorial Narrative & Location Monograph */}
           <div className="absolute bottom-6 sm:bottom-10 left-6 sm:left-10 right-6 sm:right-10 flex flex-col md:flex-row md:items-end justify-between gap-6 z-10 text-white">
             <div className="space-y-3 max-w-2xl">
-              <span className="font-sans text-[12px] sm:text-[13px] tracking-[0.25em] uppercase text-[#E8D6C5] font-semibold block">
+              <span className="font-sans text-[12px] sm:text-[13px] tracking-[0.25em] uppercase text-[#D7C2A3] font-semibold block">
                 {eyebrow}
               </span>
               <h3 className="font-editorial text-[24px] sm:text-[32px] lg:text-[40px] font-light leading-[1.18] text-white tracking-tight">
@@ -68,7 +68,7 @@ export const EditorialImageBreak: React.FC<EditorialImageBreakProps> = ({
             </div>
 
             <div className="text-left md:text-right shrink-0 pt-2 md:pt-0 border-t md:border-t-0 border-white/20">
-              <span className="font-sans text-[12px] sm:text-[12px] tracking-[0.2em] uppercase text-[#E8D6C5]/80 block font-medium">
+              <span className="font-sans text-[12px] sm:text-[12px] tracking-[0.2em] uppercase text-[#D7C2A3]/80 block font-medium">
                 {projectName}
               </span>
               <span className="font-sans text-[14px] sm:text-[15px] text-white/90 font-light mt-0.5 block">

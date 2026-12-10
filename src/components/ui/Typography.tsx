@@ -122,7 +122,7 @@ export const LeadParagraph: React.FC<BaseTypographyProps & { tone?: 'primary' | 
 }) => {
   const toneClass = {
     primary: 'text-[#1A1C1E]',
-    muted: 'text-[#525866]',
+    muted: 'text-[#6C7382]',
     subtle: 'text-[#6C7382]',
   }[tone];
 
@@ -162,7 +162,7 @@ export const BodyText: React.FC<BaseTypographyProps & {
 }) => {
   const toneClass = {
     primary: 'text-[#1A1C1E]',
-    muted: 'text-[#525866]',
+    muted: 'text-[#6C7382]',
     subtle: 'text-[#6C7382]',
     contrast: 'text-[#FAF8F5]',
   }[tone];
@@ -206,7 +206,7 @@ export const Eyebrow: React.FC<BaseTypographyProps & {
   ...props
 }) => {
   const colorClass = {
-    green: 'text-[#1E5E45]',
+    green: 'text-[#1C443B]',
     muted: 'text-[#6C7382]',
     charcoal: 'text-[#1A1C1E]',
   }[color];
@@ -216,7 +216,7 @@ export const Eyebrow: React.FC<BaseTypographyProps & {
       className={`inline-flex items-center gap-2 font-sans text-[16px] md:text-[17px] lg:text-[18px] uppercase tracking-wider font-medium select-none ${colorClass} ${className}`}
       {...props}
     >
-      {dot && <span className="w-2 h-2 rounded-full bg-[#1E5E45] inline-block animate-pulse shrink-0" />}
+      {dot && <span className="w-2 h-2 rounded-full bg-[#1C443B] inline-block animate-pulse shrink-0" />}
       {children}
     </Component>
   );
@@ -238,14 +238,14 @@ export const EditorialQuote: React.FC<BaseTypographyProps & {
   ...props
 }) => {
   return (
-    <blockquote className={`relative pl-6 sm:pl-8 border-l-2 border-[#1E5E45] space-y-4 my-8 ${className}`} {...props}>
+    <blockquote className={`relative pl-6 sm:pl-8 border-l-2 border-[#1C443B] space-y-4 my-8 ${className}`} {...props}>
       <p className="font-editorial italic font-light text-[36px] md:text-[44px] lg:text-[56px] leading-[1.1] text-[#1A1C1E]">
         "{children}"
       </p>
       {(author || role) && (
         <footer className="flex items-center gap-3 pt-2 font-sans text-[16px] md:text-[17px] lg:text-[18px]">
           {author && <span className="font-medium text-[#1A1C1E]">{author}</span>}
-          {author && role && <span className="text-[#8990A0]">•</span>}
+          {author && role && <span className="text-[#6C7382]">•</span>}
           {role && <span className="text-[#6C7382]">{role}</span>}
         </footer>
       )}
@@ -284,7 +284,7 @@ export const AgencyStat: React.FC<{
           {value}
         </span>
         {unit && (
-          <span className="font-sans text-[16px] md:text-[17px] lg:text-[18px] uppercase tracking-wider font-semibold text-[#1E5E45]">
+          <span className="font-sans text-[16px] md:text-[17px] lg:text-[18px] uppercase tracking-wider font-semibold text-[#1C443B]">
             {unit}
           </span>
         )}
@@ -294,7 +294,7 @@ export const AgencyStat: React.FC<{
           {label}
         </span>
         {description && (
-          <span className="block font-sans text-[16px] md:text-[17px] lg:text-[18px] text-[#525866] leading-relaxed">
+          <span className="block font-sans text-[16px] md:text-[17px] lg:text-[18px] text-[#6C7382] leading-relaxed">
             {description}
           </span>
         )}
@@ -337,7 +337,7 @@ export const EditorialDivider: React.FC<{ className?: string; subtle?: boolean; 
     return (
       <div className={`flex items-center gap-4 my-8 ${className}`}>
         <div className="flex-1 h-px bg-[#EAE4D6]" />
-        <span className="font-sans text-[16px] md:text-[17px] lg:text-[18px] text-[#8990A0] uppercase tracking-wider">{marker}</span>
+        <span className="font-sans text-[16px] md:text-[17px] lg:text-[18px] text-[#6C7382] uppercase tracking-wider">{marker}</span>
         <div className="flex-1 h-px bg-[#EAE4D6]" />
       </div>
     );

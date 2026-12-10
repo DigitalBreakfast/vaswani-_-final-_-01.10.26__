@@ -276,8 +276,8 @@ export const ComponentLibrary: React.FC = () => {
             onClick={() => setActiveTab(tab.id as CategoryTab)}
             className={`px-4 py-2 rounded-full font-futura text-xs uppercase tracking-wider whitespace-nowrap transition-all duration-300 cursor-pointer ${
               activeTab === tab.id
-                ? 'bg-[#1E5E45] text-[#FAF8F5] shadow-sm font-semibold'
-                : 'bg-white text-[#525866] hover:text-[#1A1C1E] border border-[#EAE4D6]'
+                ? 'bg-[#1C443B] text-[#FAF8F5] shadow-sm font-semibold'
+                : 'bg-white text-[#6C7382] hover:text-[#1A1C1E] border border-[#EAE4D6]'
             }`}
           >
             {tab.label}
@@ -325,7 +325,7 @@ export const ComponentLibrary: React.FC = () => {
             <div className="p-6 rounded-xl bg-white border border-[#EAE4D6] shadow-architectural-sm space-y-4 flex flex-col justify-between">
               <div>
                 <Eyebrow color="seaGreen">Primary Button</Eyebrow>
-                <p className="text-xs text-[#525866] mt-1 font-futura">Solid Sea Green with magnetic pull and arrow motion.</p>
+                <p className="text-xs text-[#6C7382] mt-1 font-futura">Solid Sea Green with magnetic pull and arrow motion.</p>
               </div>
               <div className="space-y-3 pt-4">
                 <Button variant="primary" size="lg" loading={btnLoading} disabled={btnDisabled} glow={btnGlow} showArrow>
@@ -344,7 +344,7 @@ export const ComponentLibrary: React.FC = () => {
             <div className="p-6 rounded-xl bg-white border border-[#EAE4D6] shadow-architectural-sm space-y-4 flex flex-col justify-between">
               <div>
                 <Eyebrow color="charcoal">Secondary Button</Eyebrow>
-                <p className="text-xs text-[#525866] mt-1 font-futura">Minimal outline with subtle fill sweep.</p>
+                <p className="text-xs text-[#6C7382] mt-1 font-futura">Minimal outline with subtle fill sweep.</p>
               </div>
               <div className="space-y-3 pt-4">
                 <Button variant="secondary" size="lg" loading={btnLoading} disabled={btnDisabled}>
@@ -363,7 +363,7 @@ export const ComponentLibrary: React.FC = () => {
             <div className="p-6 rounded-xl bg-white border border-[#EAE4D6] shadow-architectural-sm space-y-4 flex flex-col justify-between">
               <div>
                 <Eyebrow>Text Button</Eyebrow>
-                <p className="text-xs text-[#525866] mt-1 font-futura">No border, animated underline, editorial kinetic style.</p>
+                <p className="text-xs text-[#6C7382] mt-1 font-futura">No border, animated underline, editorial kinetic style.</p>
               </div>
               <div className="space-y-4 pt-4">
                 <Button variant="text" size="lg" disabled={btnDisabled} showArrow>
@@ -382,7 +382,7 @@ export const ComponentLibrary: React.FC = () => {
             <div className="p-6 rounded-xl bg-white border border-[#EAE4D6] shadow-architectural-sm space-y-4 flex flex-col justify-between">
               <div>
                 <Eyebrow>Icon Button</Eyebrow>
-                <p className="text-xs text-[#525866] mt-1 font-futura">Circular controls in Solid, Glass, and Outline looks.</p>
+                <p className="text-xs text-[#6C7382] mt-1 font-futura">Circular controls in Solid, Glass, and Outline looks.</p>
               </div>
               <div className="flex items-center gap-3 pt-4">
                 <Button variant="icon" size="md" iconLook="solid" disabled={btnDisabled}>
@@ -460,7 +460,7 @@ export const ComponentLibrary: React.FC = () => {
             <h3 className="font-futura text-2xl font-light text-[#1A1C1E]">
               Animated Counting & Statistical Rhythms
             </h3>
-            <p className="text-sm font-futura text-[#525866] max-w-2xl">
+            <p className="text-sm font-futura text-[#6C7382] max-w-2xl">
               Numbers are rendered exclusively in Agency FB / Barlow Condensed, pairing numerical impact with minimal Futura labels.
             </p>
           </div>

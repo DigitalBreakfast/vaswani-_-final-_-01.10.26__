@@ -10,13 +10,13 @@ export const LayoutGridTester: React.FC = () => {
   return (
     <div className="space-y-12 select-none">
       <div className="space-y-4">
-        <span className="font-sans text-[16px] md:text-[17px] lg:text-[18px] uppercase tracking-wide text-[#1E5E45] font-semibold block">
+        <span className="font-sans text-[16px] md:text-[17px] lg:text-[18px] uppercase tracking-wide text-[#1C443B] font-semibold block">
           Grid System & Spatial Geometry
         </span>
         <h2 className="font-editorial text-[36px] md:text-[44px] lg:text-[56px] font-light text-[#1A1C1E] leading-[1.1]">
           Mathematical Rhythm & Responsive Ratios
         </h2>
-        <p className="font-sans text-[20px] md:text-[22px] lg:text-[24px] text-[#525866] max-w-[700px] font-light leading-[1.5]">
+        <p className="font-sans text-[20px] md:text-[22px] lg:text-[24px] text-[#6C7382] max-w-[700px] font-light leading-[1.5]">
           All layouts align strictly to a 12-column desktop, 8-column tablet, and 4-column mobile grid with generous gutters and max-width bounds of 1440px on a Warm Ivory White canvas.
         </p>
       </div>
@@ -25,7 +25,7 @@ export const LayoutGridTester: React.FC = () => {
       <div className="p-8 rounded-2xl bg-white border border-[#EAE4D6] shadow-sm flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6 font-sans text-[16px] md:text-[17px] lg:text-[18px]">
         <div className="space-y-1">
           <h4 className="font-editorial text-[24px] sm:text-[28px] font-light text-[#1A1C1E]">Global Viewport Grid Overlay</h4>
-          <p className="text-[#525866] leading-relaxed">
+          <p className="text-[#6C7382] leading-relaxed">
             Toggle persistent 12-column architectural alignment lines over the entire application viewport.
           </p>
         </div>
@@ -53,7 +53,7 @@ export const LayoutGridTester: React.FC = () => {
                 key={col.count}
                 onClick={() => setActiveCols(col.count as any)}
                 className={`px-4 py-2 rounded-full uppercase tracking-wide cursor-pointer transition-all font-semibold ${
-                  activeCols === col.count ? 'bg-[#1E5E45] text-[#FAF8F5] shadow-xs' : 'bg-white text-[#6C7382] border border-[#EAE4D6]'
+                  activeCols === col.count ? 'bg-[#1C443B] text-[#FAF8F5] shadow-xs' : 'bg-white text-[#6C7382] border border-[#EAE4D6]'
                 }`}
               >
                 {col.label}
@@ -72,9 +72,9 @@ export const LayoutGridTester: React.FC = () => {
             {Array.from({ length: activeCols }).map((_, i) => (
               <div
                 key={i}
-                className="h-36 rounded-xl bg-[#FAF8F5] border border-[#EAE4D6] hover:border-[#1E5E45]/40 flex flex-col items-center justify-between p-3.5 transition-colors font-sans text-[16px]"
+                className="h-36 rounded-xl bg-[#FAF8F5] border border-[#EAE4D6] hover:border-[#1C443B]/40 flex flex-col items-center justify-between p-3.5 transition-colors font-sans text-[16px]"
               >
-                <span className="text-[#1E5E45] font-semibold uppercase tracking-wider">Col {i + 1}</span>
+                <span className="text-[#1C443B] font-semibold uppercase tracking-wider">Col {i + 1}</span>
                 <span className="font-semibold text-[#6C7382]">
                   {Math.round(100 / activeCols)}%
                 </span>
@@ -87,25 +87,25 @@ export const LayoutGridTester: React.FC = () => {
       {/* Mathematical Spatial Hierarchy Rules */}
       <div className="grid grid-cols-1 md:grid-cols-3 gap-6 font-sans text-[16px] md:text-[17px] lg:text-[18px]">
         <div className="p-8 rounded-2xl bg-white border border-[#EAE4D6] shadow-sm space-y-3">
-          <span className="uppercase tracking-wide text-[#1E5E45] font-semibold block">Rule 01: Padding Mathematics</span>
+          <span className="uppercase tracking-wide text-[#1C443B] font-semibold block">Rule 01: Padding Mathematics</span>
           <h4 className="font-editorial text-[24px] sm:text-[28px] font-light text-[#1A1C1E]">Outer Padding ≥ Inner Gap</h4>
-          <p className="text-[#525866] leading-relaxed font-light">
+          <p className="text-[#6C7382] leading-relaxed font-light">
             Every container maintains generous breathing space around nested content elements.
           </p>
         </div>
 
         <div className="p-8 rounded-2xl bg-white border border-[#EAE4D6] shadow-sm space-y-3">
-          <span className="uppercase tracking-wide text-[#1E5E45] font-semibold block">Rule 02: Maximum Width Bounds</span>
+          <span className="uppercase tracking-wide text-[#1C443B] font-semibold block">Rule 02: Maximum Width Bounds</span>
           <h4 className="font-editorial text-[24px] sm:text-[28px] font-light text-[#1A1C1E]">1440px Architectural Horizon</h4>
-          <p className="text-[#525866] leading-relaxed font-light">
+          <p className="text-[#6C7382] leading-relaxed font-light">
             Text line lengths are capped at 700px for optimal editorial reading comfort and cadence.
           </p>
         </div>
 
         <div className="p-8 rounded-2xl bg-white border border-[#EAE4D6] shadow-sm space-y-3">
-          <span className="uppercase tracking-wide text-[#1E5E45] font-semibold block">Rule 03: Vertical Rhythm</span>
+          <span className="uppercase tracking-wide text-[#1C443B] font-semibold block">Rule 03: Vertical Rhythm</span>
           <h4 className="font-editorial text-[24px] sm:text-[28px] font-light text-[#1A1C1E]">Generous Section Stride</h4>
-          <p className="text-[#525866] leading-relaxed font-light">
+          <p className="text-[#6C7382] leading-relaxed font-light">
             Sections breathe with ample whitespace (96px to 160px), creating calm visual pacing.
           </p>
         </div>

@@ -23,9 +23,9 @@ export const ProjectCard: React.FC<{
         onMouseLeave={resetCursor}
         whileHover={{ y: -4 }}
         transition={{ duration: 0.35, ease: [0.16, 1, 0.3, 1] }}
-        className={`group grid grid-cols-1 md:grid-cols-12 rounded-xl bg-white border border-[#EAE4D6] hover:border-[#1E5E45]/40 shadow-sm hover:shadow-md overflow-hidden cursor-pointer transition-all duration-300 ${className}`}
+        className={`group grid grid-cols-1 md:grid-cols-12 rounded-xl bg-white border border-[#EAE4D6] hover:border-[#1C443B]/40 shadow-sm hover:shadow-md overflow-hidden cursor-pointer transition-all duration-300 ${className}`}
       >
-        <div className="md:col-span-6 relative h-64 md:h-full min-h-[260px] overflow-hidden bg-[#F5F2EA]">
+        <div className="md:col-span-6 relative h-64 md:h-full min-h-[260px] overflow-hidden bg-[#FAF8F5]">
           <img
             src={project.image}
             alt={project.title}
@@ -41,24 +41,24 @@ export const ProjectCard: React.FC<{
         <div className="md:col-span-6 p-6 sm:p-8 flex flex-col justify-between space-y-4">
           <div className="space-y-3">
             <div className="flex items-center justify-between">
-              <span className="font-sans font-semibold text-[16px] md:text-[17px] lg:text-[18px] text-[#1E5E45] tracking-wide uppercase">
+              <span className="font-sans font-semibold text-[16px] md:text-[17px] lg:text-[18px] text-[#1C443B] tracking-wide uppercase">
                 COMPLETION {project.year}
               </span>
-              <div className="w-10 h-10 rounded-full bg-[#FAF8F5] border border-[#EAE4D6] flex items-center justify-center text-[#1A1C1E] group-hover:bg-[#1E5E45] group-hover:text-[#FAF8F5] group-hover:border-[#1E5E45] transition-all duration-300">
+              <div className="w-10 h-10 rounded-full bg-[#FAF8F5] border border-[#EAE4D6] flex items-center justify-center text-[#1A1C1E] group-hover:bg-[#1C443B] group-hover:text-[#FAF8F5] group-hover:border-[#1C443B] transition-all duration-300">
                 <ArrowUpRight className="w-5 h-5 transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
               </div>
             </div>
 
-            <h3 className="font-editorial text-[36px] md:text-[44px] lg:text-[56px] font-light text-[#1A1C1E] group-hover:text-[#1E5E45] transition-colors duration-300 leading-[1.1]">
+            <h3 className="font-editorial text-[36px] md:text-[44px] lg:text-[56px] font-light text-[#1A1C1E] group-hover:text-[#1C443B] transition-colors duration-300 leading-[1.1]">
               {project.title}
             </h3>
 
             <p className="font-sans text-[16px] md:text-[17px] lg:text-[18px] text-[#6C7382] flex items-center gap-2">
-              <MapPin className="w-4 h-4 text-[#1E5E45] shrink-0" />
+              <MapPin className="w-4 h-4 text-[#1C443B] shrink-0" />
               {project.location}
             </p>
 
-            <p className="font-sans text-[16px] md:text-[17px] lg:text-[18px] text-[#525866] line-clamp-3 leading-relaxed">
+            <p className="font-sans text-[16px] md:text-[17px] lg:text-[18px] text-[#6C7382] line-clamp-3 leading-relaxed">
               {project.subtitle}
             </p>
           </div>
@@ -67,13 +67,13 @@ export const ProjectCard: React.FC<{
             <div className="pt-4 border-t border-[#EAE4D6] grid grid-cols-2 gap-4 font-sans text-[16px] md:text-[17px] lg:text-[18px]">
               {project.stats.area && (
                 <div>
-                  <span className="text-[#8990A0] block uppercase tracking-wide font-medium">Total Scale</span>
+                  <span className="text-[#6C7382] block uppercase tracking-wide font-medium">Total Scale</span>
                   <span className="text-[#1A1C1E] font-semibold">{project.stats.area}</span>
                 </div>
               )}
               {project.stats.architect && (
                 <div>
-                  <span className="text-[#8990A0] block uppercase tracking-wide font-medium">Design Architect</span>
+                  <span className="text-[#6C7382] block uppercase tracking-wide font-medium">Design Architect</span>
                   <span className="text-[#1A1C1E] truncate block">{project.stats.architect}</span>
                 </div>
               )}
@@ -91,9 +91,9 @@ export const ProjectCard: React.FC<{
       onMouseLeave={resetCursor}
       whileHover={{ y: -6 }}
       transition={{ duration: 0.4, ease: [0.16, 1, 0.3, 1] }}
-      className={`group relative overflow-hidden rounded-xl bg-white border border-[#EAE4D6] hover:border-[#1E5E45]/40 shadow-sm hover:shadow-md transition-all duration-500 cursor-pointer ${className}`}
+      className={`group relative overflow-hidden rounded-xl bg-white border border-[#EAE4D6] hover:border-[#1C443B]/40 shadow-sm hover:shadow-md transition-all duration-500 cursor-pointer ${className}`}
     >
-      <div className={`relative w-full overflow-hidden bg-[#F5F2EA] ${layout === 'featured' ? 'h-96 md:h-[460px]' : 'h-72 sm:h-80'}`}>
+      <div className={`relative w-full overflow-hidden bg-[#FAF8F5] ${layout === 'featured' ? 'h-96 md:h-[460px]' : 'h-72 sm:h-80'}`}>
         <img
           src={project.image}
           alt={project.title}
@@ -115,20 +115,20 @@ export const ProjectCard: React.FC<{
       <div className="p-6 space-y-4">
         <div className="flex items-start justify-between gap-4">
           <div className="space-y-1">
-            <h3 className="font-editorial text-[36px] md:text-[44px] lg:text-[56px] font-light text-[#1A1C1E] group-hover:text-[#1E5E45] transition-colors duration-300 leading-[1.1]">
+            <h3 className="font-editorial text-[36px] md:text-[44px] lg:text-[56px] font-light text-[#1A1C1E] group-hover:text-[#1C443B] transition-colors duration-300 leading-[1.1]">
               {project.title}
             </h3>
             <p className="font-sans text-[16px] md:text-[17px] lg:text-[18px] text-[#6C7382] flex items-center gap-2">
-              <MapPin className="w-4 h-4 text-[#1E5E45] shrink-0" />
+              <MapPin className="w-4 h-4 text-[#1C443B] shrink-0" />
               {project.location}
             </p>
           </div>
-          <div className="w-10 h-10 rounded-full bg-[#FAF8F5] border border-[#EAE4D6] flex items-center justify-center text-[#1A1C1E] group-hover:bg-[#1E5E45] group-hover:text-[#FAF8F5] group-hover:border-[#1E5E45] transition-all duration-300 shrink-0">
+          <div className="w-10 h-10 rounded-full bg-[#FAF8F5] border border-[#EAE4D6] flex items-center justify-center text-[#1A1C1E] group-hover:bg-[#1C443B] group-hover:text-[#FAF8F5] group-hover:border-[#1C443B] transition-all duration-300 shrink-0">
             <ArrowUpRight className="w-5 h-5 transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
           </div>
         </div>
 
-        <p className="font-sans text-[16px] md:text-[17px] lg:text-[18px] text-[#525866] line-clamp-2 leading-relaxed">
+        <p className="font-sans text-[16px] md:text-[17px] lg:text-[18px] text-[#6C7382] line-clamp-2 leading-relaxed">
           {project.subtitle}
         </p>
 
@@ -136,13 +136,13 @@ export const ProjectCard: React.FC<{
           <div className="pt-3 border-t border-[#EAE4D6] grid grid-cols-2 gap-2 font-sans text-[16px] md:text-[17px] lg:text-[18px]">
             {project.stats.area && (
               <div>
-                <span className="text-[#8990A0] block uppercase tracking-wide font-medium">Scale</span>
+                <span className="text-[#6C7382] block uppercase tracking-wide font-medium">Scale</span>
                 <span className="text-[#1A1C1E] font-semibold">{project.stats.area}</span>
               </div>
             )}
             {project.stats.architect && (
               <div>
-                <span className="text-[#8990A0] block uppercase tracking-wide font-medium">Architect</span>
+                <span className="text-[#6C7382] block uppercase tracking-wide font-medium">Architect</span>
                 <span className="text-[#1A1C1E] truncate block">{project.stats.architect}</span>
               </div>
             )}
@@ -170,9 +170,9 @@ export const ArticleCard: React.FC<{
       onMouseLeave={resetCursor}
       whileHover={{ y: -4 }}
       transition={{ duration: 0.35 }}
-      className={`group relative flex flex-col justify-between rounded-xl bg-white border border-[#EAE4D6] hover:border-[#1E5E45]/40 shadow-sm hover:shadow-md transition-all duration-300 overflow-hidden cursor-pointer ${className}`}
+      className={`group relative flex flex-col justify-between rounded-xl bg-white border border-[#EAE4D6] hover:border-[#1C443B]/40 shadow-sm hover:shadow-md transition-all duration-300 overflow-hidden cursor-pointer ${className}`}
     >
-      <div className="relative h-56 w-full overflow-hidden bg-[#F5F2EA]">
+      <div className="relative h-56 w-full overflow-hidden bg-[#FAF8F5]">
         <img
           src={article.image}
           alt={article.title}
@@ -188,21 +188,21 @@ export const ArticleCard: React.FC<{
       <div className="p-6 flex-1 flex flex-col justify-between space-y-4">
         <div className="space-y-3">
           <div className="flex items-center gap-3 font-sans text-[16px] md:text-[17px] lg:text-[18px] text-[#6C7382]">
-            <span className="flex items-center gap-1.5"><Calendar className="w-4 h-4 text-[#1E5E45]" /> {article.date}</span>
+            <span className="flex items-center gap-1.5"><Calendar className="w-4 h-4 text-[#1C443B]" /> {article.date}</span>
             <span>•</span>
             <span className="flex items-center gap-1.5"><Clock className="w-4 h-4" /> {article.readTime}</span>
           </div>
-          <h3 className="font-editorial text-[36px] md:text-[44px] lg:text-[56px] font-light text-[#1A1C1E] group-hover:text-[#1E5E45] transition-colors leading-[1.1]">
+          <h3 className="font-editorial text-[36px] md:text-[44px] lg:text-[56px] font-light text-[#1A1C1E] group-hover:text-[#1C443B] transition-colors leading-[1.1]">
             {article.title}
           </h3>
-          <p className="font-sans text-[16px] md:text-[17px] lg:text-[18px] text-[#525866] line-clamp-2 leading-relaxed">
+          <p className="font-sans text-[16px] md:text-[17px] lg:text-[18px] text-[#6C7382] line-clamp-2 leading-relaxed">
             {article.excerpt}
           </p>
         </div>
 
         <div className="pt-4 border-t border-[#EAE4D6] flex items-center justify-between font-sans text-[16px] md:text-[17px] lg:text-[18px] text-[#6C7382]">
           <span className="font-semibold text-[#1A1C1E]">{article.author.name}</span>
-          <span className="inline-flex items-center gap-1 text-[#1E5E45] uppercase tracking-wide font-semibold">
+          <span className="inline-flex items-center gap-1 text-[#1C443B] uppercase tracking-wide font-semibold">
             Read Journal <ChevronRight className="w-4 h-4 transform group-hover:translate-x-1 transition-transform" />
           </span>
         </div>
@@ -220,10 +220,10 @@ export const TestimonialCard: React.FC<{
 }> = ({ testimonial, className = '' }) => {
   return (
     <div
-      className={`relative p-8 rounded-xl bg-white border border-[#EAE4D6] hover:border-[#1E5E45]/40 shadow-sm hover:shadow-md transition-all duration-300 flex flex-col justify-between space-y-6 ${className}`}
+      className={`relative p-8 rounded-xl bg-white border border-[#EAE4D6] hover:border-[#1C443B]/40 shadow-sm hover:shadow-md transition-all duration-300 flex flex-col justify-between space-y-6 ${className}`}
     >
       <div className="flex items-center justify-between">
-        <div className="w-10 h-10 rounded-full bg-[#1E5E45]/10 border border-[#1E5E45]/20 flex items-center justify-center text-[#1E5E45]">
+        <div className="w-10 h-10 rounded-full bg-[#1C443B]/10 border border-[#1C443B]/20 flex items-center justify-center text-[#1C443B]">
           <Quote className="w-5 h-5" />
         </div>
         <span className="font-sans font-semibold text-[16px] md:text-[17px] lg:text-[18px] uppercase tracking-wide text-[#6C7382]">
@@ -237,7 +237,7 @@ export const TestimonialCard: React.FC<{
 
       <div className="pt-4 border-t border-[#EAE4D6] flex flex-col font-sans text-[16px] md:text-[17px] lg:text-[18px]">
         <span className="font-semibold text-[#1A1C1E]">{testimonial.clientName}</span>
-        <span className="text-[#1E5E45] tracking-wide uppercase font-semibold">{testimonial.residence}</span>
+        <span className="text-[#1C443B] tracking-wide uppercase font-semibold">{testimonial.residence}</span>
         <span className="text-[#6C7382]">{testimonial.role}</span>
       </div>
     </div>
@@ -253,14 +253,14 @@ export const AwardCard: React.FC<{
 }> = ({ award, className = '' }) => {
   return (
     <div
-      className={`p-6 rounded-xl bg-white border border-[#EAE4D6] hover:border-[#1E5E45]/40 shadow-sm hover:shadow-md transition-all duration-300 flex items-start gap-5 ${className}`}
+      className={`p-6 rounded-xl bg-white border border-[#EAE4D6] hover:border-[#1C443B]/40 shadow-sm hover:shadow-md transition-all duration-300 flex items-start gap-5 ${className}`}
     >
-      <div className="w-12 h-12 rounded-lg bg-gradient-to-br from-[#1E5E45]/15 to-[#FAF8F5] border border-[#1E5E45]/30 flex items-center justify-center text-[#1E5E45] shrink-0">
+      <div className="w-12 h-12 rounded-lg bg-gradient-to-br from-[#1C443B]/15 to-[#FAF8F5] border border-[#1C443B]/30 flex items-center justify-center text-[#1C443B] shrink-0">
         <Award className="w-6 h-6" />
       </div>
       <div className="space-y-2 flex-1">
         <div className="flex items-center justify-between font-sans text-[16px] md:text-[17px] lg:text-[18px]">
-          <span className="uppercase tracking-wide font-semibold text-[#1E5E45]">{award.organization}</span>
+          <span className="uppercase tracking-wide font-semibold text-[#1C443B]">{award.organization}</span>
           <span className="font-semibold text-[#1A1C1E] bg-[#FAF8F5] px-2.5 py-0.5 rounded border border-[#EAE4D6]">
             {award.year}
           </span>
@@ -289,9 +289,9 @@ export const LeadershipCard: React.FC<{
     <div
       onMouseEnter={() => setCursorVariant('pointer')}
       onMouseLeave={resetCursor}
-      className={`group rounded-xl bg-white border border-[#EAE4D6] overflow-hidden transition-all duration-500 shadow-sm hover:shadow-md hover:border-[#1E5E45]/30 ${className}`}
+      className={`group rounded-xl bg-white border border-[#EAE4D6] overflow-hidden transition-all duration-500 shadow-sm hover:shadow-md hover:border-[#1C443B]/30 ${className}`}
     >
-      <div className="relative h-80 w-full overflow-hidden bg-[#F5F2EA]">
+      <div className="relative h-80 w-full overflow-hidden bg-[#FAF8F5]">
         <img
           src={leader.image}
           alt={leader.name}
@@ -301,13 +301,13 @@ export const LeadershipCard: React.FC<{
         <div className="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent pointer-events-none" />
       </div>
       <div className="p-6 space-y-2">
-        <span className="font-sans text-[16px] md:text-[17px] lg:text-[18px] uppercase tracking-wide font-semibold text-[#1E5E45] block">
+        <span className="font-sans text-[16px] md:text-[17px] lg:text-[18px] uppercase tracking-wide font-semibold text-[#1C443B] block">
           {leader.title}
         </span>
         <h4 className="font-editorial text-[36px] md:text-[44px] lg:text-[56px] font-light text-[#1A1C1E] leading-[1.1]">
           {leader.name}
         </h4>
-        <p className="font-sans text-[16px] md:text-[17px] lg:text-[18px] text-[#525866] leading-relaxed line-clamp-3">
+        <p className="font-sans text-[16px] md:text-[17px] lg:text-[18px] text-[#6C7382] leading-relaxed line-clamp-3">
           {leader.bio}
         </p>
       </div>
@@ -333,8 +333,8 @@ export const CSRCard: React.FC<{
   className?: string;
 }> = ({ initiative, className = '' }) => {
   return (
-    <div className={`group rounded-xl bg-white border border-[#EAE4D6] hover:border-[#1E5E45]/40 shadow-sm hover:shadow-md overflow-hidden transition-all duration-300 flex flex-col justify-between ${className}`}>
-      <div className="relative h-48 w-full overflow-hidden bg-[#F5F2EA]">
+    <div className={`group rounded-xl bg-white border border-[#EAE4D6] hover:border-[#1C443B]/40 shadow-sm hover:shadow-md overflow-hidden transition-all duration-300 flex flex-col justify-between ${className}`}>
+      <div className="relative h-48 w-full overflow-hidden bg-[#FAF8F5]">
         <img
           src={initiative.image}
           alt={initiative.title}
@@ -349,10 +349,10 @@ export const CSRCard: React.FC<{
 
       <div className="p-6 space-y-4">
         <div className="space-y-2">
-          <h4 className="font-editorial text-[36px] md:text-[44px] lg:text-[56px] font-light text-[#1A1C1E] group-hover:text-[#1E5E45] transition-colors leading-[1.1]">
+          <h4 className="font-editorial text-[36px] md:text-[44px] lg:text-[56px] font-light text-[#1A1C1E] group-hover:text-[#1C443B] transition-colors leading-[1.1]">
             {initiative.title}
           </h4>
-          <p className="font-sans text-[16px] md:text-[17px] lg:text-[18px] text-[#525866] leading-relaxed line-clamp-3">
+          <p className="font-sans text-[16px] md:text-[17px] lg:text-[18px] text-[#6C7382] leading-relaxed line-clamp-3">
             {initiative.description}
           </p>
         </div>
@@ -361,7 +361,7 @@ export const CSRCard: React.FC<{
           <span className="uppercase tracking-wide font-medium text-[#6C7382]">
             {initiative.metricLabel}
           </span>
-          <span className="font-editorial text-[36px] md:text-[44px] font-light text-[#1E5E45]">
+          <span className="font-editorial text-[36px] md:text-[44px] font-light text-[#1C443B]">
             {initiative.metric}
           </span>
         </div>

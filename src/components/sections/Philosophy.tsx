@@ -11,7 +11,7 @@ export const Philosophy: React.FC = () => {
   return (
     <section
       id="philosophy"
-      className="relative w-full bg-[#F5F2EC] text-[#135A5C] pt-28 pb-16 sm:pt-36 sm:pb-24 lg:pt-44 lg:pb-28 px-6 sm:px-10 lg:px-16 overflow-hidden"
+      className="relative w-full bg-[#FAF8F5] text-[#1C443B] pt-28 pb-16 sm:pt-36 sm:pb-24 lg:pt-44 lg:pb-28 px-6 sm:px-10 lg:px-16 overflow-hidden"
       aria-label="Our Philosophy — Vaswani Group"
     >
       <div className="w-full max-w-[1440px] mx-auto relative z-10">
@@ -30,10 +30,10 @@ export const Philosophy: React.FC = () => {
               transition={{ duration: 0.8, ease: easeTransition }}
               className="inline-flex flex-col items-start"
             >
-              <span className="font-sans text-[14px] tracking-[0.25em] uppercase text-[#135A5C] font-medium">
+              <span className="font-sans text-[14px] tracking-[0.25em] uppercase text-[#1C443B] font-medium">
                 OUR PHILOSOPHY
               </span>
-              <span className="w-full h-px bg-[#135A5C]/40 mt-1.5" />
+              <span className="w-full h-px bg-[#1C443B]/40 mt-1.5" />
             </motion.div>
 
             {/* MAIN HEADING: Cormorant Garamond, Large Editorial Scale */}
@@ -44,14 +44,14 @@ export const Philosophy: React.FC = () => {
                 viewport={{ once: true, margin: '-40px' }}
                 transition={{ duration: 1.0, delay: 0.08, ease: easeTransition }}
               >
-                <h2 className="font-editorial text-[48px] sm:text-[60px] lg:text-[68px] xl:text-[76px] font-light leading-[1.04] tracking-tight text-[#135A5C]">
+                <h2 className="font-editorial text-[48px] sm:text-[60px] lg:text-[68px] xl:text-[76px] font-light leading-[1.04] tracking-tight text-[#1C443B]">
                   Simply Feels <span className="italic font-normal">Right.</span>
                 </h2>
               </motion.div>
             </div>
 
             {/* BODY COPY: Plus Jakarta Sans, generous line height, max-w ~560px */}
-            <div className="space-y-5 font-sans text-[17px] sm:text-[18px] text-[#135A5C]/85 font-light leading-[1.75] max-w-[560px]">
+            <div className="space-y-5 font-sans text-[17px] sm:text-[18px] text-[#1C443B]/85 font-light leading-[1.75] max-w-[560px]">
               <motion.p
                 initial={{ opacity: 0, y: 16 }}
                 whileInView={{ opacity: 1, y: 0 }}
@@ -97,7 +97,7 @@ export const Philosophy: React.FC = () => {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: '-60px' }}
               transition={{ duration: 1.2, delay: 0.15, ease: easeTransition }}
-              className="group relative w-full h-[520px] sm:h-[620px] lg:h-[700px] xl:h-[760px] rounded-[32px] overflow-hidden shadow-[0_24px_70px_rgba(19,90,92,0.08)] bg-[#EAE4D6]"
+              className="group relative w-full h-[520px] sm:h-[620px] lg:h-[700px] xl:h-[760px] rounded-[32px] overflow-hidden shadow-[0_24px_70px_rgba(28,68,59,0.08)] bg-[#EAE4D6]"
               onMouseEnter={() => setCursorVariant('explore', 'Vaswani')}
               onMouseLeave={resetCursor}
             >
@@ -110,11 +110,11 @@ export const Philosophy: React.FC = () => {
               />
 
               {/* Gentle Atmospheric Gradient for soft depth */}
-              <div className="absolute inset-0 bg-gradient-to-t from-[#135A5C]/20 via-transparent to-transparent pointer-events-none" />
+              <div className="absolute inset-0 bg-gradient-to-t from-[#1C443B]/20 via-transparent to-transparent pointer-events-none" />
 
               {/* MICRO DETAIL: Circular Vaswani Monogram (56px, dark green, very subtle) */}
               <div
-                className="absolute bottom-6 right-6 sm:bottom-8 sm:right-8 w-14 h-14 rounded-full bg-[#135A5C] text-[#F5F2EC] flex items-center justify-center shadow-[0_8px_24px_rgba(0,0,0,0.22)] border border-white/20 select-none z-10 transition-transform duration-500 ease-out group-hover:scale-105"
+                className="absolute bottom-6 right-6 sm:bottom-8 sm:right-8 w-14 h-14 rounded-full bg-[#1C443B] text-[#FAF8F5] flex items-center justify-center shadow-[0_8px_24px_rgba(0,0,0,0.22)] border border-white/20 select-none z-10 transition-transform duration-500 ease-out group-hover:scale-105"
                 aria-label="Vaswani Monogram"
               >
                 {/* Thin internal hairline circle for refined seal aesthetic */}

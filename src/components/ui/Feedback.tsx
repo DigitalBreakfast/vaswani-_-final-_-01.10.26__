@@ -17,7 +17,7 @@ export const EmptyState: React.FC<{
   description = 'There are no active entries matching your specified architectural filters or search query.',
   actionText = 'Reset Search Filters',
   onAction,
-  icon = <Compass className="w-8 h-8 text-[#1E5E45]" />,
+  icon = <Compass className="w-8 h-8 text-[#1C443B]" />,
   className = '',
 }) => {
   return (
@@ -97,7 +97,7 @@ export const ArchitecturalProgressRing: React.FC<{
             cx={size / 2}
             cy={size / 2}
             r={radius}
-            stroke="#1E5E45"
+            stroke="#1C443B"
             strokeWidth={strokeWidth}
             strokeDasharray={circumference}
             strokeDashoffset={strokeDashoffset}

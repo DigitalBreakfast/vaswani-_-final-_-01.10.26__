@@ -132,7 +132,7 @@ export const Timeline: React.FC = () => {
   return (
     <section
       id="four-decades-timeline"
-      className="relative w-full text-[#135A5C] py-24 sm:py-32 lg:py-36 px-6 sm:px-10 lg:px-16 select-none overflow-hidden"
+      className="relative w-full text-[#1C443B] py-24 sm:py-32 lg:py-36 px-6 sm:px-10 lg:px-16 select-none overflow-hidden"
       aria-label="Four Decades of Progress Carousel"
     >
       <div className="w-full max-w-[1440px] mx-auto space-y-10 sm:space-y-12">
@@ -140,21 +140,21 @@ export const Timeline: React.FC = () => {
         {/* ========================================================================= */}
         {/* 1. SECTION TITLE & HEADER                                                 */}
         {/* ========================================================================= */}
-        <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 pb-6 border-b border-[#135A5C]/15">
+        <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 pb-6 border-b border-[#1C443B]/15">
           <div className="space-y-3">
-            <span className="font-sans text-[15px] sm:text-[16px] md:text-[17px] tracking-[0.25em] uppercase text-[#1A4E40] font-semibold block">
+            <span className="font-sans text-[15px] sm:text-[16px] md:text-[17px] tracking-[0.25em] uppercase text-[#1C443B] font-semibold block">
               OUR JOURNEY
             </span>
-            <h2 className="font-editorial text-[36px] md:text-[44px] lg:text-[56px] font-light leading-[1.1] text-[#135A5C] tracking-tight">
+            <h2 className="font-editorial text-[36px] md:text-[44px] lg:text-[56px] font-light leading-[1.1] text-[#1C443B] tracking-tight">
               Four decades of building what matters.
             </h2>
           </div>
 
           {/* Controls: Prev / Next buttons + Chapter Indicator */}
           <div className="flex items-center gap-6 self-start md:self-end">
-            <div className="font-sans text-[16px] md:text-[17px] lg:text-[18px] tracking-wide text-[#5A756C] uppercase">
-              <span className="text-[#135A5C] font-semibold">{activeMilestone.chapter}</span>
-              <span className="mx-2 text-[#135A5C]/30">/</span>
+            <div className="font-sans text-[16px] md:text-[17px] lg:text-[18px] tracking-wide text-[#1C443B] uppercase">
+              <span className="text-[#1C443B] font-semibold">{activeMilestone.chapter}</span>
+              <span className="mx-2 text-[#1C443B]/30">/</span>
               <span>0{MILESTONES.length}</span>
             </div>
 
@@ -164,7 +164,7 @@ export const Timeline: React.FC = () => {
                 aria-label="Previous Chapter"
                 onMouseEnter={() => setCursorVariant('pointer')}
                 onMouseLeave={resetCursor}
-                className="w-11 h-11 rounded-full border border-[#135A5C]/25 hover:border-[#135A5C] hover:bg-[#135A5C] hover:text-white text-[#135A5C] flex items-center justify-center transition-all duration-300 cursor-pointer shadow-xs"
+                className="w-11 h-11 rounded-full border border-[#1C443B]/25 hover:border-[#1C443B] hover:bg-[#1C443B] hover:text-white text-[#1C443B] flex items-center justify-center transition-all duration-300 cursor-pointer shadow-xs"
               >
                 <ArrowLeft className="w-4 h-4" />
               </button>
@@ -173,7 +173,7 @@ export const Timeline: React.FC = () => {
                 aria-label="Next Chapter"
                 onMouseEnter={() => setCursorVariant('pointer')}
                 onMouseLeave={resetCursor}
-                className="w-11 h-11 rounded-full border border-[#135A5C]/25 hover:border-[#135A5C] hover:bg-[#135A5C] hover:text-white text-[#135A5C] flex items-center justify-center transition-all duration-300 cursor-pointer shadow-xs"
+                className="w-11 h-11 rounded-full border border-[#1C443B]/25 hover:border-[#1C443B] hover:bg-[#1C443B] hover:text-white text-[#1C443B] flex items-center justify-center transition-all duration-300 cursor-pointer shadow-xs"
               >
                 <ArrowRight className="w-4 h-4" />
               </button>
@@ -199,20 +199,20 @@ export const Timeline: React.FC = () => {
                 className={`relative px-5 py-2.5 rounded-full font-sans text-[15px] md:text-[16px] tracking-wide uppercase font-medium whitespace-nowrap transition-all duration-300 cursor-pointer flex-shrink-0 ${
                   isActive
                     ? 'text-white'
-                    : 'text-[#5A756C] hover:text-[#135A5C] hover:bg-[#135A5C]/5'
+                    : 'text-[#1C443B] hover:text-[#1C443B] hover:bg-[#1C443B]/5'
                 }`}
               >
                 {isActive && (
                   <motion.div
                     layoutId="activeTimelineTab"
                     transition={{ duration: 0.45, ease: [0.16, 1, 0.3, 1] }}
-                    className="absolute inset-0 bg-[#135A5C] border-2 border-[#135A5C] rounded-full shadow-md"
+                    className="absolute inset-0 bg-[#1C443B] border-2 border-[#1C443B] rounded-full shadow-md"
                   />
                 )}
                 <span className="relative z-10 flex items-center gap-2">
                   <span
                     className={`w-2 h-2 rounded-full ${
-                      isActive ? 'bg-[#E8D6C5]' : 'bg-[#135A5C]/30'
+                      isActive ? 'bg-[#9E6D38]' : 'bg-[#1C443B]/30'
                     }`}
                   />
                   <span>{m.year}</span>
@@ -244,29 +244,29 @@ export const Timeline: React.FC = () => {
                   handlePrev();
                 }
               }}
-              className="w-full bg-white border border-[#135A5C]/20 rounded-3xl p-6 sm:p-10 lg:p-12 shadow-[0_20px_50px_rgba(19,90,92,0.08)] text-left"
+              className="w-full bg-white border border-[#1C443B]/20 rounded-3xl p-6 sm:p-10 lg:p-12 shadow-[0_20px_50px_rgba(28,68,59,0.08)] text-left"
             >
               <div className="max-w-3xl space-y-5 py-2 sm:py-4">
                 {/* Chapter & Inscribed Era */}
                 <div className="flex flex-wrap items-center justify-between gap-3">
                   <div className="flex items-center gap-3">
-                    <span className="font-sans text-[14px] sm:text-[15px] tracking-[0.25em] uppercase text-[#1A4E40] font-semibold">
+                    <span className="font-sans text-[14px] sm:text-[15px] tracking-[0.25em] uppercase text-[#1C443B] font-semibold">
                       CHAPTER {activeMilestone.chapter}
                     </span>
-                    <span className="w-8 h-[1px] bg-[#1A4E40]/30" />
-                    <span className="font-editorial text-[26px] sm:text-[32px] text-[#135A5C] font-light">
+                    <span className="w-8 h-[1px] bg-[#1C443B]/30" />
+                    <span className="font-editorial text-[26px] sm:text-[32px] text-[#1C443B] font-light">
                       {activeMilestone.year}
                     </span>
                   </div>
                 </div>
 
                 {/* Chapter Title */}
-                <h3 className="font-editorial text-[32px] sm:text-[40px] lg:text-[48px] font-normal leading-[1.15] text-[#135A5C] tracking-tight">
+                <h3 className="font-editorial text-[32px] sm:text-[40px] lg:text-[48px] font-normal leading-[1.15] text-[#1C443B] tracking-tight">
                   {activeMilestone.headline}
                 </h3>
 
                 {/* Lead Narrative */}
-                <p className="font-sans text-[17px] sm:text-[19px] lg:text-[20px] text-[#2C4A40] font-normal leading-relaxed max-w-2xl">
+                <p className="font-sans text-[17px] sm:text-[19px] lg:text-[20px] text-[#1C443B] font-normal leading-relaxed max-w-2xl">
                   {activeMilestone.description}
                 </p>
               </div>

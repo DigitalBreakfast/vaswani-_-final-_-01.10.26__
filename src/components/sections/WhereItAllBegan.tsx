@@ -38,11 +38,11 @@ export const WhereItAllBegan: React.FC = () => {
   return (
     <section
       id="where-it-all-began"
-      className="relative w-full text-[#135A5C] py-28 sm:py-36 md:py-44 lg:py-48 px-6 sm:px-10 lg:px-16 select-none overflow-hidden"
+      className="relative w-full text-[#1C443B] py-28 sm:py-36 md:py-44 lg:py-48 px-6 sm:px-10 lg:px-16 select-none overflow-hidden"
       aria-label="The Beginning of a Belief — Vaswani Founding Story"
     >
       {/* Subtle warm architectural ambient glow */}
-      <div className="absolute top-1/2 left-0 -translate-y-1/2 w-96 h-96 bg-[#1A4E40]/5 rounded-full blur-3xl pointer-events-none" />
+      <div className="absolute top-1/2 left-0 -translate-y-1/2 w-96 h-96 bg-[#1C443B]/5 rounded-full blur-3xl pointer-events-none" />
 
       <div className="w-full max-w-[1440px] mx-auto">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 xl:gap-24 items-center">
@@ -59,7 +59,7 @@ export const WhereItAllBegan: React.FC = () => {
           >
             {/* Visual Container with generous presence */}
             <div
-              className="relative w-full aspect-[4/5] sm:aspect-[5/6] lg:aspect-[4/5] overflow-hidden rounded-sm bg-[#EAE4D6] shadow-[0_20px_60px_-15px_rgba(19,90,92,0.12)] group"
+              className="relative w-full aspect-[4/5] sm:aspect-[5/6] lg:aspect-[4/5] overflow-hidden rounded-sm bg-[#EAE4D6] shadow-[0_20px_60px_-15px_rgba(28,68,59,0.12)] group"
               onMouseEnter={() => {
                 setIsHovered(true);
                 setCursorVariant('explore', 'HERITAGE');
@@ -91,7 +91,7 @@ export const WhereItAllBegan: React.FC = () => {
               ))}
 
               {/* Soft warm luxury lighting gradient overlay */}
-              <div className="absolute inset-0 bg-gradient-to-t from-[#135A5C]/75 via-[#135A5C]/20 to-transparent pointer-events-none z-10" />
+              <div className="absolute inset-0 bg-gradient-to-t from-[#1C443B]/75 via-[#1C443B]/20 to-transparent pointer-events-none z-10" />
 
               {/* Carousel Navigation Pill Controls */}
               <div className="absolute top-5 right-5 z-20 flex items-center gap-2">
@@ -110,7 +110,7 @@ export const WhereItAllBegan: React.FC = () => {
                     aria-label="Previous portrait"
                     onMouseEnter={() => setCursorVariant('pointer')}
                     onMouseLeave={resetCursor}
-                    className="w-8 h-8 rounded-full bg-black/45 hover:bg-[#135A5C] text-white backdrop-blur-md border border-white/20 flex items-center justify-center transition-all duration-300 hover:scale-105 active:scale-95 cursor-pointer shadow-sm"
+                    className="w-8 h-8 rounded-full bg-black/45 hover:bg-[#1C443B] text-white backdrop-blur-md border border-white/20 flex items-center justify-center transition-all duration-300 hover:scale-105 active:scale-95 cursor-pointer shadow-sm"
                   >
                     <ChevronLeft className="w-4 h-4 stroke-[2]" />
                   </button>
@@ -123,7 +123,7 @@ export const WhereItAllBegan: React.FC = () => {
                     aria-label="Next portrait"
                     onMouseEnter={() => setCursorVariant('pointer')}
                     onMouseLeave={resetCursor}
-                    className="w-8 h-8 rounded-full bg-black/45 hover:bg-[#135A5C] text-white backdrop-blur-md border border-white/20 flex items-center justify-center transition-all duration-300 hover:scale-105 active:scale-95 cursor-pointer shadow-sm"
+                    className="w-8 h-8 rounded-full bg-black/45 hover:bg-[#1C443B] text-white backdrop-blur-md border border-white/20 flex items-center justify-center transition-all duration-300 hover:scale-105 active:scale-95 cursor-pointer shadow-sm"
                   >
                     <ChevronRight className="w-4 h-4 stroke-[2]" />
                   </button>
@@ -132,20 +132,20 @@ export const WhereItAllBegan: React.FC = () => {
 
               {/* Personal Inscribed Founder Plaque Overlay (Remains Constant) */}
               <div className="absolute bottom-6 left-6 right-6 text-white space-y-1.5 pointer-events-none z-20">
-                <span className="font-sans text-[16px] md:text-[17px] lg:text-[18px] tracking-[0.2em] uppercase text-[#E8D6C5] font-semibold block">
+                <span className="font-sans text-[16px] md:text-[17px] lg:text-[18px] tracking-[0.2em] uppercase text-[#D7C2A3] font-semibold block">
                   FOUNDERS & PRINCIPALS
                 </span>
                 <p className="font-editorial text-[36px] md:text-[44px] lg:text-[56px] font-light text-[#FAF8F5] tracking-tight leading-tight">
                   Mr. Ramesh Vaswani & Mr. Maniklal Vaswani
                 </p>
-                <p className="font-sans text-[16px] md:text-[17px] lg:text-[18px] text-[#D8E6E0] font-light tracking-wide">
+                <p className="font-sans text-[16px] md:text-[17px] lg:text-[18px] text-[#EAE4D6] font-light tracking-wide">
                   Established 1985 • Bengaluru & Mumbai
                 </p>
               </div>
             </div>
 
             {/* Subtle floating architectural offset border accent */}
-            <div className="absolute -bottom-4 -left-4 w-28 h-28 border-b border-l border-[#135A5C]/20 pointer-events-none -z-10 hidden sm:block" />
+            <div className="absolute -bottom-4 -left-4 w-28 h-28 border-b border-l border-[#1C443B]/20 pointer-events-none -z-10 hidden sm:block" />
           </motion.div>
 
           {/* ========================================================================= */}
@@ -162,21 +162,21 @@ export const WhereItAllBegan: React.FC = () => {
             {/* Eyebrow & Rule */}
             <div className="space-y-3">
               <div className="flex items-center gap-3">
-                <span className="font-sans text-[16px] md:text-[17px] lg:text-[18px] tracking-[0.25em] uppercase text-[#1A4E40] font-semibold">
+                <span className="font-sans text-[16px] md:text-[17px] lg:text-[18px] tracking-[0.25em] uppercase text-[#1C443B] font-semibold">
                   OUR ORIGIN
                 </span>
-                <div className="w-12 h-[1px] bg-[#1A4E40]/40" />
+                <div className="w-12 h-[1px] bg-[#1C443B]/40" />
               </div>
 
               {/* Section Heading - Level 02: 56px desktop, 44px tablet, 36px mobile */}
-              <h2 className="font-editorial text-[36px] md:text-[44px] lg:text-[56px] font-light leading-[1.1] tracking-tight text-[#135A5C]">
+              <h2 className="font-editorial text-[36px] md:text-[44px] lg:text-[56px] font-light leading-[1.1] tracking-tight text-[#1C443B]">
                 The Beginning <br />
-                <span className="italic font-normal text-[#1A4E40]">of a Belief</span>
+                <span className="italic font-normal text-[#1C443B]">of a Belief</span>
               </h2>
             </div>
 
             {/* Supporting Copy */}
-            <div className="space-y-6 font-sans text-[17px] sm:text-[18px] text-[#2C4A40] font-light leading-[1.75] max-w-[580px]">
+            <div className="space-y-6 font-sans text-[17px] sm:text-[18px] text-[#1C443B] font-light leading-[1.75] max-w-[580px]">
               <p>
                 In 1985, two men who had spent years understanding the perspectives of homebuyers and developers recognised a gap that went beyond location, layouts or specifications. It was the gap between what people aspired for and what they were actually offered. A compromise in design, a promise left unfulfilled, or a detail that mattered more than it seemed &mdash; they believed a better way was possible.
               </p>
@@ -204,7 +204,7 @@ export const WhereItAllBegan: React.FC = () => {
                 viewport={{ once: true, margin: '-50px' }}
                 transition={{ duration: 1.2, delay: 0.4, ease: [0.16, 1, 0.3, 1] }}
                 style={{ originX: 0 }}
-                className="w-full h-[1px] bg-gradient-to-r from-[#135A5C]/40 via-[#1A4E40]/30 to-transparent"
+                className="w-full h-[1px] bg-gradient-to-r from-[#1C443B]/40 via-[#1C443B]/30 to-transparent"
               />
 
               <motion.div
@@ -216,14 +216,14 @@ export const WhereItAllBegan: React.FC = () => {
               >
                 {/* Founding Year Badge - Level 04 */}
                 <div className="flex items-center gap-3">
-                  <div className="w-2.5 h-2.5 rounded-full bg-[#1A4E40] animate-pulse" />
-                  <span className="font-sans text-[16px] md:text-[17px] lg:text-[18px] tracking-[0.2em] uppercase text-[#135A5C] font-semibold">
+                  <div className="w-2.5 h-2.5 rounded-full bg-[#1C443B] animate-pulse" />
+                  <span className="font-sans text-[16px] md:text-[17px] lg:text-[18px] tracking-[0.2em] uppercase text-[#1C443B] font-semibold">
                     FOUNDED 1985
                   </span>
                 </div>
 
                 {/* Legacy Counter - Level 04 */}
-                <div className="font-sans text-[16px] md:text-[17px] lg:text-[18px] tracking-[0.2em] uppercase text-[#1A4E40] font-medium">
+                <div className="font-sans text-[16px] md:text-[17px] lg:text-[18px] tracking-[0.2em] uppercase text-[#1C443B] font-medium">
                   40+ YEARS OF TRUST
                 </div>
               </motion.div>

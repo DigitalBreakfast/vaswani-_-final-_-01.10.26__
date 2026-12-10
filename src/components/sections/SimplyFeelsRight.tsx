@@ -31,7 +31,7 @@ export const SimplyFeelsRight: React.FC = () => {
     <section
       id="simply-feels-right"
       ref={sectionRef}
-      className="relative w-full min-h-[90vh] md:min-h-screen py-32 sm:py-40 md:py-48 lg:py-56 flex items-center justify-center select-none overflow-hidden bg-[#061A16] text-[#FAF8F5]"
+      className="relative w-full min-h-[90vh] md:min-h-screen py-32 sm:py-40 md:py-48 lg:py-56 flex items-center justify-center select-none overflow-hidden bg-[#061D19] text-[#FAF8F5]"
       aria-label="Simply Feels Right — The Emotional Philosophy of Vaswani"
       onMouseEnter={() => setCursorVariant('pointer')}
       onMouseLeave={resetCursor}
@@ -52,10 +52,10 @@ export const SimplyFeelsRight: React.FC = () => {
       </div>
 
       {/* 2. CALM LUXURY LIGHTING & ATMOSPHERIC VEILS */}
-      <div className="absolute inset-0 bg-[#061A16]/55 pointer-events-none z-[1]" />
-      <div className="absolute inset-0 bg-radial-[circle_at_center] from-black/40 via-black/60 to-[#04120F]/90 pointer-events-none z-[1]" />
-      <div className="absolute top-0 left-0 right-0 h-36 bg-gradient-to-b from-[#FAF8F5]/0 via-[#061A16]/50 to-transparent pointer-events-none z-[1]" />
-      <div className="absolute bottom-0 left-0 right-0 h-36 bg-gradient-to-t from-[#061A16]/90 via-[#061A16]/40 to-transparent pointer-events-none z-[1]" />
+      <div className="absolute inset-0 bg-[#061D19]/55 pointer-events-none z-[1]" />
+      <div className="absolute inset-0 bg-radial-[circle_at_center] from-black/40 via-black/60 to-[#061D19]/90 pointer-events-none z-[1]" />
+      <div className="absolute top-0 left-0 right-0 h-36 bg-gradient-to-b from-[#FAF8F5]/0 via-[#061D19]/50 to-transparent pointer-events-none z-[1]" />
+      <div className="absolute bottom-0 left-0 right-0 h-36 bg-gradient-to-t from-[#061D19]/90 via-[#061D19]/40 to-transparent pointer-events-none z-[1]" />
 
       {/* 3. EDITORIAL TYPOGRAPHY & EMOTIONAL PHILOSOPHY */}
       <div className="relative z-10 w-full max-w-[1240px] mx-auto px-6 sm:px-10 lg:px-16 text-center flex flex-col items-center justify-center">
@@ -76,10 +76,10 @@ export const SimplyFeelsRight: React.FC = () => {
             transition={{ duration: 1.0, ease: [0.16, 1, 0.3, 1] }}
             className="space-y-3 inline-flex flex-col items-center"
           >
-            <span className="font-sans text-[16px] md:text-[17px] lg:text-[18px] tracking-[0.3em] uppercase text-[#E8D6C5] font-semibold">
+            <span className="font-sans text-[16px] md:text-[17px] lg:text-[18px] tracking-[0.3em] uppercase text-[#D7C2A3] font-semibold">
               THE PHILOSOPHY
             </span>
-            <div className="w-8 h-[1.5px] bg-[#E8D6C5]/60" />
+            <div className="w-8 h-[1.5px] bg-[#D7C2A3]/60" />
           </motion.div>
 
           {/* Section Heading - Level 02 */}
@@ -91,7 +91,7 @@ export const SimplyFeelsRight: React.FC = () => {
             className="font-editorial text-[36px] md:text-[44px] lg:text-[56px] font-light tracking-tight leading-[1.08] text-[#FAF8F5]"
           >
             Simply Feels{' '}
-            <span className="italic font-normal text-[#E8D6C5]">
+            <span className="italic font-normal text-[#D7C2A3]">
               Right.
             </span>
           </motion.h2>
@@ -102,7 +102,7 @@ export const SimplyFeelsRight: React.FC = () => {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: '-60px' }}
             transition={{ duration: 1.3, delay: 0.25, ease: [0.16, 1, 0.3, 1] }}
-            className="font-sans text-[20px] md:text-[22px] lg:text-[24px] font-light leading-[1.5] text-[#F3EFEA] max-w-[700px] mx-auto tracking-normal"
+            className="font-sans text-[20px] md:text-[22px] lg:text-[24px] font-light leading-[1.5] text-[#FAF8F5] max-w-[700px] mx-auto tracking-normal"
           >
             “For over four decades, we've believed that the right home doesn't need to be sold. It speaks through thoughtful design, uncompromising quality, and every decision made with intention.”
           </motion.blockquote>
@@ -113,7 +113,7 @@ export const SimplyFeelsRight: React.FC = () => {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: '-60px' }}
             transition={{ duration: 1.2, delay: 0.4, ease: [0.16, 1, 0.3, 1] }}
-            className="font-sans text-[16px] md:text-[17px] lg:text-[18px] tracking-wide uppercase text-[#B5CEC4] font-medium pt-2"
+            className="font-sans text-[16px] md:text-[17px] lg:text-[18px] tracking-wide uppercase text-[#68C29F] font-medium pt-2"
           >
             When every detail is considered, the result simply feels right.
           </motion.p>

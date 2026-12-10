@@ -22,10 +22,10 @@ export const TOKENS = {
     // Inspired by luxury paper, natural stone, travertine, gallery walls, premium architecture
     ivory: {
       canvas: '#FAF8F5',       // Dominant Web Canvas (Warm Ivory White)
-      paper: '#FBF9F4',        // Luxury Uncoated Cotton Paper
-      stone: '#F5F2EA',        // Soft Stone Surface
+      paper: '#FAF8F5',        // Luxury Uncoated Cotton Paper
+      stone: '#FAF8F5',        // Soft Stone Surface
       elevated: '#FFFFFF',     // Crisp Alabaster Card Surface
-      subtle: '#EFEBE0',       // Subtle Tint / Hover Surface
+      subtle: '#EAE4D6',       // Subtle Tint / Hover Surface
       travertine: '#EAE4D6',   // Natural Travertine Border & Line
       sand: '#E3DC Flora',    // Warm Sand Tone
       border: 'rgba(26, 28, 30, 0.08)', // Gentle Architectural Divider
@@ -34,61 +34,61 @@ export const TOKENS = {
     // 2. PRIMARY TEXT: Deep Charcoal (Headings, Body Copy, Navigation, Buttons, Icons)
     // Warm undertones, avoiding harsh pure black (#000000) or cold blue-greys
     charcoal: {
-      950: '#111214',          // Deepest Architectural Shadow
+      950: '#1A1C1E',          // Deepest Architectural Shadow
       900: '#1A1C1E',          // Dominant Headings & High-Contrast Typography
-      850: '#24272C',          // Secondary Dark Surface & Elevated Panels
-      800: '#2E3138',          // Deep Border & Charcoal Interactive Hover
-      700: '#404550',          // Sub-headings & Strong Accent Text
-      600: '#525866',          // Body Copy Reading (Optimal Contrast on Ivory)
+      850: '#1A1C1E',          // Secondary Dark Surface & Elevated Panels
+      800: '#1A1C1E',          // Deep Border & Charcoal Interactive Hover
+      700: '#1A1C1E',          // Sub-headings & Strong Accent Text
+      600: '#6C7382',          // Body Copy Reading (Optimal Contrast on Ivory)
       500: '#6C7382',          // Secondary Paragraphs & Descriptive Copy
-      400: '#8990A0',          // Captions & Metadata
-      300: '#B0B6C4',          // Inactive Icons & Borders on Dark
-      200: '#D5D9E2',          // Subtle Highlights on Charcoal
-      100: '#F0F2F6',          // Off-White Highlights on Dark Surfaces
+      400: '#6C7382',          // Captions & Metadata
+      300: '#6C7382',          // Inactive Icons & Borders on Dark
+      200: '#EAE4D6',          // Subtle Highlights on Charcoal
+      100: '#FAF8F5',          // Off-White Highlights on Dark Surfaces
     },
 
     // 3. PRIMARY ACCENT: Sea Green (Used sparingly ~5% for buttons, links, progress, highlights)
     // Inspired by patinated copper, lush courtyards, and deep water features
     seaGreen: {
-      950: '#0B2219',          // Deep Pine Shadow
-      900: '#143C2E',          // Deep Sea Pine
+      950: '#061D19',          // Deep Pine Shadow
+      900: '#1C443B',          // Deep Sea Pine
       800: '#1C443B',          // Primary Brand Button Accent & Active State
-      700: '#1C3D35',          // Brand Accent Hover
-      600: '#234A41',          // Rich Sea Green
-      500: '#35936F',          // Vibrant Jade Accent
-      400: '#46A882',          // Luminous Emerald Highlight
+      700: '#1C443B',          // Brand Accent Hover
+      600: '#1C443B',          // Rich Sea Green
+      500: '#68C29F',          // Vibrant Jade Accent
+      400: '#68C29F',          // Luminous Emerald Highlight
       300: '#68C29F',          // Mint Accent & Success Indicator
-      200: '#9CE0C7',          // Pale Sage Tint
-      100: '#D3F3E7',          // Ambient Light Mist
-      50: '#F0FAF6',           // Light Sea Green Wash
+      200: '#68C29F',          // Pale Sage Tint
+      100: '#EAE4D6',          // Ambient Light Mist
+      50: '#EAE4D6',           // Light Sea Green Wash
     },
 
     // 4. SECONDARY PALETTE: Elegant supporting colors inspired by brand heritage
     // Used strictly as subtle accents throughout the experience
     secondary: {
-      forestGreen: '#143328',   // Deep Forest Green
-      warmSand: '#E5DAC8',      // Warm Sand
-      softStone: '#E8E4DA',     // Soft Stone
-      mutedBronze: '#8E7963',   // Muted Architectural Bronze
-      terracotta: '#A8644E',    // Architectural Terracotta
-      weatheredTeal: '#4A6B69', // Weathered Teal
-      slateGrey: '#5E6573',     // Warm Slate Grey
+      forestGreen: '#1C443B',   // Deep Forest Green
+      warmSand: '#EAE4D6',      // Warm Sand
+      softStone: '#EAE4D6',     // Soft Stone
+      mutedBronze: '#9E6D38',   // Muted Architectural Bronze
+      terracotta: '#9E6D38',    // Architectural Terracotta
+      weatheredTeal: '#1C443B', // Weathered Teal
+      slateGrey: '#6C7382',     // Warm Slate Grey
     },
 
     // 5. WARM NEUTRAL SCALE (Zero cold blue-greys, strictly warm undertones)
     neutrals: {
       extraLight: '#FAF8F5',   // Extra Light (Warm Ivory Canvas Base)
-      light: '#F3EFE6',        // Light (Ivory Elevated Surface)
+      light: '#FAF8F5',        // Light (Ivory Elevated Surface)
       soft: '#EAE4D6',         // Soft (Travertine Surface / Border Light)
-      medium: '#C8BEAA',       // Medium (Muted Architectural Divider)
-      dark: '#5C5A55',         // Dark (Subtle Muted Charcoal Text)
+      medium: '#EAE4D6',       // Medium (Muted Architectural Divider)
+      dark: '#6C7382',         // Dark (Subtle Muted Charcoal Text)
       extraDark: '#1A1C1E',    // Extra Dark (Deep Architectural Charcoal)
     },
 
     // 6. SURFACE COLORS (Distinct, harmonized surfaces for all contexts)
     surfaces: {
       primaryBg: '#FAF8F5',
-      secondaryBg: '#F3EFE6',
+      secondaryBg: '#FAF8F5',
       elevated: '#FFFFFF',
       card: '#FFFFFF',
       cardBorder: '#EAE4D6',
@@ -97,7 +97,7 @@ export const TOKENS = {
       megaMenu: '#1A1C1E',
       footer: '#1A1C1E',
       formInput: '#FFFFFF',
-      formBorder: '#DCD7CA',
+      formBorder: '#EAE4D6',
       formFocus: '#1C443B',
       modalLight: '#FAF8F5',
       modalDark: '#1A1C1E',
@@ -105,9 +105,9 @@ export const TOKENS = {
 
     // 7. ARCHITECTURAL GRADIENTS (Subtle, tonal transitions, light-to-dark, never saturated)
     gradients: {
-      morningLight: 'linear-gradient(180deg, #FAF8F5 0%, #F0EAE0 100%)',
-      oceanMist: 'radial-gradient(circle at 50% 0%, rgba(30, 94, 69, 0.08) 0%, rgba(250, 248, 245, 0) 70%)',
-      naturalStone: 'linear-gradient(135deg, #F8F5EE 0%, #EBE5D8 100%)',
+      morningLight: 'linear-gradient(180deg, #FAF8F5 0%, #EAE4D6 100%)',
+      oceanMist: 'radial-gradient(circle at 50% 0%, rgba(28,68,59,0.08) 0%, rgba(250, 248, 245, 0) 70%)',
+      naturalStone: 'linear-gradient(135deg, #FAF8F5 0%, #EAE4D6 100%)',
       sunsetReflections: 'radial-gradient(circle at 80% 20%, rgba(168, 100, 78, 0.06) 0%, rgba(250, 248, 245, 0) 60%)',
       concreteShadow: 'linear-gradient(180deg, rgba(26, 28, 30, 0.03) 0%, rgba(26, 28, 30, 0) 100%)',
       glassLight: 'linear-gradient(135deg, rgba(255, 255, 255, 0.7) 0%, rgba(243, 239, 230, 0.4) 100%)',

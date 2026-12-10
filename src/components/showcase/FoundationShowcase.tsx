@@ -63,10 +63,10 @@ export const FoundationShowcase: React.FC<{
           <div className="flex flex-wrap items-center justify-between gap-4 font-sans text-[16px] md:text-[17px] lg:text-[18px]">
             <div className="flex items-center gap-3">
               <span className="px-4 py-1.5 rounded-full bg-white border border-[#EAE4D6] shadow-sm uppercase tracking-wider text-[#1A1C1E] flex items-center gap-2 font-semibold">
-                <span className="w-2 h-2 rounded-full bg-[#1E5E45] animate-pulse" />
+                <span className="w-2 h-2 rounded-full bg-[#1C443B] animate-pulse" />
                 VASWANI DIGITAL FOUNDATION v1.0
               </span>
-              <span className="text-[#1E5E45] font-semibold hidden md:inline-block">Warm Ivory Architecture</span>
+              <span className="text-[#1C443B] font-semibold hidden md:inline-block">Warm Ivory Architecture</span>
             </div>
 
             {/* Quick Action Pills */}
@@ -77,7 +77,7 @@ export const FoundationShowcase: React.FC<{
                 onMouseLeave={resetCursor}
                 className={`px-4 py-2 rounded-full font-sans uppercase tracking-wide border transition-all cursor-pointer flex items-center gap-2 font-semibold ${
                   showGridOverlay
-                    ? 'bg-[#1E5E45] text-[#FAF8F5] border-[#1E5E45]'
+                    ? 'bg-[#1C443B] text-[#FAF8F5] border-[#1C443B]'
                     : 'bg-white hover:bg-[#FAF8F5] text-[#1A1C1E] border-[#EAE4D6]'
                 }`}
               >
@@ -91,7 +91,7 @@ export const FoundationShowcase: React.FC<{
                 onMouseLeave={resetCursor}
                 className="px-4 py-2 rounded-full bg-white hover:bg-[#FAF8F5] text-[#1A1C1E] font-sans uppercase tracking-wide border border-[#EAE4D6] transition-all cursor-pointer flex items-center gap-2 font-semibold"
               >
-                <RotateCcw className="w-4 h-4 text-[#1E5E45]" />
+                <RotateCcw className="w-4 h-4 text-[#1C443B]" />
                 <span>Replay Intro</span>
               </button>
             </div>
@@ -101,7 +101,7 @@ export const FoundationShowcase: React.FC<{
           <div className="space-y-6 max-w-5xl">
             <HeroDisplay>
               Architectural Thinking. <br />
-              <span className="italic font-normal text-[#1E5E45]">Timeless Living.</span>
+              <span className="italic font-normal text-[#1C443B]">Timeless Living.</span>
             </HeroDisplay>
 
             <LeadParagraph>
@@ -113,7 +113,7 @@ export const FoundationShowcase: React.FC<{
           <div className="p-6 sm:p-8 rounded-2xl bg-white border border-[#EAE4D6] shadow-sm space-y-4">
             <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 font-sans text-[16px] md:text-[17px] lg:text-[18px]">
               <div className="space-y-0.5">
-                <span className="uppercase tracking-wide text-[#1E5E45] font-semibold block">Chromatic Distribution Ratio</span>
+                <span className="uppercase tracking-wide text-[#1C443B] font-semibold block">Chromatic Distribution Ratio</span>
                 <h4 className="font-semibold text-[#1A1C1E]">
                   80% Warm Ivory Canvas • 15% Deep Charcoal • 5% Sea Green & Accents
                 </h4>
@@ -132,14 +132,14 @@ export const FoundationShowcase: React.FC<{
               </div>
               <div
                 style={{ width: '15%' }}
-                className="h-full bg-[#1A1C1E] border-r border-[#2E3138] flex items-center justify-center font-sans text-[16px] text-[#FAF8F5] uppercase"
+                className="h-full bg-[#1A1C1E] border-r border-[#1A1C1E] flex items-center justify-center font-sans text-[16px] text-[#FAF8F5] uppercase"
                 title="15% Deep Charcoal Typography"
               >
                 15% Text
               </div>
               <div
                 style={{ width: '5%' }}
-                className="h-full bg-[#1E5E45] flex items-center justify-center font-sans text-[16px] text-[#FAF8F5]"
+                className="h-full bg-[#1C443B] flex items-center justify-center font-sans text-[16px] text-[#FAF8F5]"
                 title="5% Sea Green Accents"
               >
                 5%
@@ -163,11 +163,11 @@ export const FoundationShowcase: React.FC<{
                   onMouseLeave={resetCursor}
                   className={`flex items-center gap-2.5 px-5 py-3 rounded-full font-sans text-[16px] md:text-[17px] lg:text-[18px] uppercase tracking-wide whitespace-nowrap transition-all duration-300 cursor-pointer ${
                     isActive
-                      ? 'bg-[#1E5E45] text-[#FAF8F5] shadow-md font-semibold'
+                      ? 'bg-[#1C443B] text-[#FAF8F5] shadow-md font-semibold'
                       : 'bg-white hover:bg-[#FAF8F5] text-[#6C7382] hover:text-[#1A1C1E] border border-[#EAE4D6]'
                   }`}
                 >
-                  <span className={isActive ? 'text-[#FAF8F5]' : 'text-[#1E5E45]'}>{tab.icon}</span>
+                  <span className={isActive ? 'text-[#FAF8F5]' : 'text-[#1C443B]'}>{tab.icon}</span>
                   <span>{tab.label}</span>
                 </button>
               );
@@ -193,7 +193,7 @@ export const FoundationShowcase: React.FC<{
                 {/* Brand Pillars Grid */}
                 <div className="space-y-6">
                   <div className="space-y-2">
-                    <span className="font-sans text-[16px] md:text-[17px] lg:text-[18px] uppercase tracking-wide text-[#1E5E45] font-semibold block">
+                    <span className="font-sans text-[16px] md:text-[17px] lg:text-[18px] uppercase tracking-wide text-[#1C443B] font-semibold block">
                       Design Principles
                     </span>
                     <SectionHeading>Quiet Luxury & Architectural Rigor</SectionHeading>
@@ -203,32 +203,32 @@ export const FoundationShowcase: React.FC<{
                   </div>
 
                   <div className="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8">
-                    <div className="p-8 rounded-2xl bg-white border border-[#EAE4D6] shadow-sm hover:shadow-md hover:border-[#1E5E45]/40 transition-all duration-300 space-y-4">
-                      <span className="font-sans text-[16px] md:text-[17px] lg:text-[18px] font-semibold text-[#1E5E45] tracking-wide block uppercase">01 / BASELINE</span>
+                    <div className="p-8 rounded-2xl bg-white border border-[#EAE4D6] shadow-sm hover:shadow-md hover:border-[#1C443B]/40 transition-all duration-300 space-y-4">
+                      <span className="font-sans text-[16px] md:text-[17px] lg:text-[18px] font-semibold text-[#1C443B] tracking-wide block uppercase">01 / BASELINE</span>
                       <h3 className="font-editorial text-[36px] font-light text-[#1A1C1E]">
                         Warm Ivory Atmosphere
                       </h3>
-                      <p className="font-sans text-[16px] md:text-[17px] lg:text-[18px] text-[#525866] leading-relaxed">
+                      <p className="font-sans text-[16px] md:text-[17px] lg:text-[18px] text-[#6C7382] leading-relaxed">
                         Replaces harsh cold pure white (#FFFFFF) with natural Warm Ivory (#FAF8F5) inspired by tactile cotton paper, honed travertine, and ambient daylight.
                       </p>
                     </div>
 
-                    <div className="p-8 rounded-2xl bg-white border border-[#EAE4D6] shadow-sm hover:shadow-md hover:border-[#1E5E45]/40 transition-all duration-300 space-y-4">
-                      <span className="font-sans text-[16px] md:text-[17px] lg:text-[18px] font-semibold text-[#1E5E45] tracking-wide block uppercase">02 / STRUCTURE</span>
+                    <div className="p-8 rounded-2xl bg-white border border-[#EAE4D6] shadow-sm hover:shadow-md hover:border-[#1C443B]/40 transition-all duration-300 space-y-4">
+                      <span className="font-sans text-[16px] md:text-[17px] lg:text-[18px] font-semibold text-[#1C443B] tracking-wide block uppercase">02 / STRUCTURE</span>
                       <h3 className="font-editorial text-[36px] font-light text-[#1A1C1E]">
                         Deep Charcoal Typography
                       </h3>
-                      <p className="font-sans text-[16px] md:text-[17px] lg:text-[18px] text-[#525866] leading-relaxed">
+                      <p className="font-sans text-[16px] md:text-[17px] lg:text-[18px] text-[#6C7382] leading-relaxed">
                         Deep Charcoal (#1A1C1E) text with warm undertones guarantees effortless readability, avoiding harsh sterile pitch blacks or cold blue greys.
                       </p>
                     </div>
 
-                    <div className="p-8 rounded-2xl bg-white border border-[#EAE4D6] shadow-sm hover:shadow-md hover:border-[#1E5E45]/40 transition-all duration-300 space-y-4">
-                      <span className="font-sans text-[16px] md:text-[17px] lg:text-[18px] font-semibold text-[#1E5E45] tracking-wide block uppercase">03 / PRECISION</span>
+                    <div className="p-8 rounded-2xl bg-white border border-[#EAE4D6] shadow-sm hover:shadow-md hover:border-[#1C443B]/40 transition-all duration-300 space-y-4">
+                      <span className="font-sans text-[16px] md:text-[17px] lg:text-[18px] font-semibold text-[#1C443B] tracking-wide block uppercase">03 / PRECISION</span>
                       <h3 className="font-editorial text-[36px] font-light text-[#1A1C1E]">
                         Signature Sea Green Accents
                       </h3>
-                      <p className="font-sans text-[16px] md:text-[17px] lg:text-[18px] text-[#525866] leading-relaxed">
+                      <p className="font-sans text-[16px] md:text-[17px] lg:text-[18px] text-[#6C7382] leading-relaxed">
                         Restrained 5% accent usage for primary call-to-actions, active indicators, and interactive micro-states inspired by lush landscaped courtyards.
                       </p>
                     </div>
@@ -239,7 +239,7 @@ export const FoundationShowcase: React.FC<{
                 <div className="p-8 rounded-2xl bg-white border border-[#EAE4D6] shadow-sm space-y-8">
                   <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 font-sans text-[16px] md:text-[17px] lg:text-[18px]">
                     <div className="space-y-1">
-                      <span className="uppercase tracking-wide text-[#1E5E45] font-semibold block">Brand Typography & Spatial Infrastructure</span>
+                      <span className="uppercase tracking-wide text-[#1C443B] font-semibold block">Brand Typography & Spatial Infrastructure</span>
                       <h3 className="font-editorial text-[36px] font-light text-[#1A1C1E]">
                         System Architecture Matrix
                       </h3>
@@ -256,25 +256,25 @@ export const FoundationShowcase: React.FC<{
 
                   <div className="grid grid-cols-2 sm:grid-cols-4 gap-6 pt-4 border-t border-[#EAE4D6] font-sans text-[16px] md:text-[17px] lg:text-[18px]">
                     <div>
-                      <span className="uppercase text-[#8990A0] block font-semibold">Motion Easing</span>
+                      <span className="uppercase text-[#6C7382] block font-semibold">Motion Easing</span>
                       <span className="text-[20px] text-[#1A1C1E] font-bold block mt-1">[0.16, 1, 0.3, 1]</span>
                       <span className="text-[#6C7382] block">Luxury Deceleration</span>
                     </div>
 
                     <div>
-                      <span className="uppercase text-[#8990A0] block font-semibold">Editorial Headings</span>
+                      <span className="uppercase text-[#6C7382] block font-semibold">Editorial Headings</span>
                       <span className="font-editorial text-[24px] text-[#1A1C1E] font-normal block mt-1">Cormorant Garamond</span>
                       <span className="text-[#6C7382] block">Level 01 & Level 02</span>
                     </div>
 
                     <div>
-                      <span className="uppercase text-[#8990A0] block font-semibold">UI & Body Text</span>
+                      <span className="uppercase text-[#6C7382] block font-semibold">UI & Body Text</span>
                       <span className="font-sans text-[20px] text-[#1A1C1E] font-semibold block mt-1">Plus Jakarta Sans</span>
                       <span className="text-[#6C7382] block">Level 03 & Level 04</span>
                     </div>
 
                     <div>
-                      <span className="uppercase text-[#8990A0] block font-semibold">Smooth Scroll</span>
+                      <span className="uppercase text-[#6C7382] block font-semibold">Smooth Scroll</span>
                       <span className="text-[20px] text-[#1A1C1E] font-bold block mt-1">Lenis Momentum</span>
                       <span className="text-[#6C7382] block">60 FPS Hardware Layer</span>
                     </div>

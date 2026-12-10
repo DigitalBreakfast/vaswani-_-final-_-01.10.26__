@@ -73,7 +73,7 @@ export const WhatWeStandFor: React.FC = () => {
           transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1] }}
           className="max-w-3xl space-y-4"
         >
-          <span className="font-sans text-[15px] sm:text-[16px] md:text-[17px] tracking-[0.25em] uppercase text-[#8E6B47] font-semibold block">
+          <span className="font-sans text-[15px] sm:text-[16px] md:text-[17px] tracking-[0.25em] uppercase text-[#9E6D38] font-semibold block">
             OUR PURPOSE
           </span>
 
@@ -111,18 +111,18 @@ export const WhatWeStandFor: React.FC = () => {
                 onMouseLeave={resetCursor}
                 className={`group relative bg-[#1C443B] text-white rounded-[20px] sm:rounded-[24px] p-6 sm:p-8 lg:px-10 lg:py-7 border transition-all duration-400 ease-out overflow-hidden cursor-pointer ${
                   isActive
-                    ? 'border-[#C5A880] ring-1 ring-[#C5A880]/50 shadow-[0_20px_50px_rgba(28,68,59,0.38)] -translate-y-1'
-                    : 'border-[#235348] hover:border-[#C5A880]/60 shadow-[0_10px_30px_rgba(28,68,59,0.18)] hover:shadow-[0_18px_44px_rgba(28,68,59,0.3)] hover:-translate-y-1'
+                    ? 'border-[#D7C2A3] ring-1 ring-[#D7C2A3]/50 shadow-[0_20px_50px_rgba(28,68,59,0.38)] -translate-y-1'
+                    : 'border-[#1C443B] hover:border-[#D7C2A3]/60 shadow-[0_10px_30px_rgba(28,68,59,0.18)] hover:shadow-[0_18px_44px_rgba(28,68,59,0.3)] hover:-translate-y-1'
                 }`}
               >
                 {/* Subtle warm ambient highlight in the corner */}
-                <div className="absolute -top-20 -right-20 w-44 h-44 bg-[#C5A880]/[0.06] rounded-full blur-2xl group-hover:bg-[#C5A880]/[0.14] transition-all duration-500 pointer-events-none" />
+                <div className="absolute -top-20 -right-20 w-44 h-44 bg-[#D7C2A3]/[0.06] rounded-full blur-2xl group-hover:bg-[#D7C2A3]/[0.14] transition-all duration-500 pointer-events-none" />
 
                 <div className="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-4 lg:gap-8 items-center">
                   
                   {/* Left Column (5 of 12 cols): Numeral + Title aligned on same baseline */}
                   <div className="lg:col-span-5 flex items-baseline gap-5 sm:gap-6">
-                    <span className="font-editorial text-[36px] sm:text-[40px] lg:text-[44px] font-light text-[#C5A880] leading-none shrink-0 w-12 sm:w-14">
+                    <span className="font-editorial text-[36px] sm:text-[40px] lg:text-[44px] font-light text-[#D7C2A3] leading-none shrink-0 w-12 sm:w-14">
                       {card.number}
                     </span>
                     <h3 className="font-editorial text-[26px] sm:text-[30px] lg:text-[34px] font-light text-white tracking-tight leading-[1.2] group-hover:text-[#FAF8F5] transition-colors">
@@ -131,7 +131,7 @@ export const WhatWeStandFor: React.FC = () => {
                   </div>
 
                   {/* Right Column (7 of 12 cols): Aligned statement with quiet hairline divider */}
-                  <div className="lg:col-span-7 lg:pl-8 lg:border-l lg:border-white/15 group-hover:border-[#C5A880]/35 transition-colors">
+                  <div className="lg:col-span-7 lg:pl-8 lg:border-l lg:border-white/15 group-hover:border-[#D7C2A3]/35 transition-colors">
                     <p className="font-sans text-[16px] sm:text-[17px] lg:text-[18px] text-white/85 font-light leading-[1.6] max-w-xl">
                       {card.statement}
                     </p>

@@ -49,10 +49,10 @@ export const Preloader: React.FC<{
             clipPath: 'inset(0 0 100% 0)',
             transition: { duration: 0.95, ease: CURTAIN_EASE },
           }}
-          className="fixed inset-0 z-50 bg-[#141618] text-[#FAF8F5] flex flex-col justify-between p-6 sm:p-12 select-none overflow-hidden"
+          className="fixed inset-0 z-50 bg-[#1A1C1E] text-[#FAF8F5] flex flex-col justify-between p-6 sm:p-12 select-none overflow-hidden"
         >
           {/* Subtle Ambient Daylight Glow in Dark Canvas */}
-          <div className="absolute inset-0 bg-radial from-[#1E5E45]/15 via-transparent to-transparent pointer-events-none blur-3xl opacity-60" />
+          <div className="absolute inset-0 bg-radial from-[#1C443B]/15 via-transparent to-transparent pointer-events-none blur-3xl opacity-60" />
           <div className="absolute inset-0 bg-architectural-grid-ivory opacity-[0.025] pointer-events-none" />
 
           {/* Top Bar */}
@@ -63,8 +63,8 @@ export const Preloader: React.FC<{
               transition={{ duration: 0.8, ease: LUXURY_EASE }}
               className="flex items-center gap-3"
             >
-              <span className="w-2 h-2 rounded-full bg-[#1E5E45]" />
-              <span className="font-sans text-[16px] md:text-[17px] lg:text-[18px] text-[#D5D9E2] uppercase tracking-[0.25em] font-semibold">
+              <span className="w-2 h-2 rounded-full bg-[#1C443B]" />
+              <span className="font-sans text-[16px] md:text-[17px] lg:text-[18px] text-[#EAE4D6] uppercase tracking-[0.25em] font-semibold">
                 VASWANI GROUP
               </span>
             </motion.div>
@@ -97,7 +97,7 @@ export const Preloader: React.FC<{
               <motion.div
                 animate={{ rotate: -360 }}
                 transition={{ duration: 24, repeat: Infinity, ease: 'linear' }}
-                className="absolute inset-2.5 rounded-xl border border-white/5 border-b-[#1E5E45]"
+                className="absolute inset-2.5 rounded-xl border border-white/5 border-b-[#1C443B]"
               />
               <span className="font-editorial text-[52px] sm:text-[72px] font-light tracking-wider text-[#FAF8F5]">
                 V
@@ -117,7 +117,7 @@ export const Preloader: React.FC<{
                 initial={{ y: 15, opacity: 0 }}
                 animate={{ y: 0, opacity: 1 }}
                 transition={{ duration: 0.85, delay: 0.45, ease: LUXURY_EASE }}
-                className="font-editorial italic text-[20px] md:text-[22px] lg:text-[24px] text-[#B3B9C4] font-normal"
+                className="font-editorial italic text-[20px] md:text-[22px] lg:text-[24px] text-[#6C7382] font-normal"
               >
                 An Immersive Architectural Experience
               </motion.p>
@@ -126,7 +126,7 @@ export const Preloader: React.FC<{
 
           {/* Bottom Progress & Coordinates - Level 04 */}
           <div className="relative z-10 space-y-3 max-w-xl mx-auto w-full">
-            <div className="flex items-center justify-between font-sans text-[16px] md:text-[17px] lg:text-[18px] text-[#8990A0]">
+            <div className="flex items-center justify-between font-sans text-[16px] md:text-[17px] lg:text-[18px] text-[#6C7382]">
               <span className="uppercase tracking-wider font-medium">
                 {stage === 1 && 'CHOREOGRAPHING LIGHT & SPACE'}
                 {stage === 2 && 'SYNCHRONIZING KINETIC TOKENS'}
@@ -141,7 +141,7 @@ export const Preloader: React.FC<{
             {/* Hairline Progress Track */}
             <div className="w-full h-px bg-white/10 overflow-hidden">
               <motion.div
-                className="h-full bg-gradient-to-r from-[#1E5E45] via-[#46A882] to-[#68C29F]"
+                className="h-full bg-gradient-to-r from-[#1C443B] via-[#68C29F] to-[#68C29F]"
                 style={{ width: `${progress}%` }}
                 transition={{ duration: 0.1 }}
               />
@@ -149,7 +149,7 @@ export const Preloader: React.FC<{
 
             <div className="flex items-center justify-between font-sans text-[16px] md:text-[17px] lg:text-[18px] text-[#6C7382] pt-1">
               <span>EST. 1985 • MUMBAI • BENGALURU</span>
-              <span className="tracking-wide text-[#8990A0] font-semibold">
+              <span className="tracking-wide text-[#6C7382] font-semibold">
                 12°58'N 77°35'E
               </span>
             </div>

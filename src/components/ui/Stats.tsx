@@ -95,7 +95,7 @@ export const StatBlock: React.FC<{
         />
       </div>
       <div className="space-y-1 font-sans text-[16px] md:text-[17px] lg:text-[18px]">
-        <p className="font-semibold uppercase tracking-wider text-[#1E5E45]">
+        <p className="font-semibold uppercase tracking-wider text-[#1C443B]">
           {stat.label}
         </p>
         {stat.description && (
@@ -133,20 +133,20 @@ export const StatCard: React.FC<{
   className?: string;
 }> = ({ stat, className = '' }) => {
   return (
-    <div className={`p-8 rounded-xl bg-white border border-[#EAE4D6] shadow-sm hover:border-[#1E5E45]/40 transition-all duration-300 space-y-4 ${className}`}>
+    <div className={`p-8 rounded-xl bg-white border border-[#EAE4D6] shadow-sm hover:border-[#1C443B]/40 transition-all duration-300 space-y-4 ${className}`}>
       <AnimatedCounter
         value={stat.number}
         prefix={stat.prefix}
         suffix={stat.suffix}
         decimals={stat.decimals}
-        className="text-[36px] md:text-[44px] lg:text-[56px] text-[#1E5E45]"
+        className="text-[36px] md:text-[44px] lg:text-[56px] text-[#1C443B]"
       />
       <div className="space-y-1 pt-3 border-t border-[#EAE4D6] font-sans text-[16px] md:text-[17px] lg:text-[18px]">
         <h4 className="font-semibold uppercase tracking-wider text-[#1A1C1E]">
           {stat.label}
         </h4>
         {stat.description && (
-          <p className="text-[#525866] leading-relaxed font-light">
+          <p className="text-[#6C7382] leading-relaxed font-light">
             {stat.description}
           </p>
         )}

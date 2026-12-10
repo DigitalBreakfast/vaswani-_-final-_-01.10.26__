@@ -139,7 +139,7 @@ export const MotionShowcase: React.FC = () => {
           <div className="flex items-center gap-3">
             <button
               onClick={() => setAnimationTrigger((prev) => prev + 1)}
-              className="px-4 py-2 rounded-full bg-[#1E5E45] hover:bg-[#257355] text-[#FAF8F5] font-futura text-xs uppercase tracking-wider flex items-center gap-2 cursor-pointer transition-colors shadow-sm font-semibold"
+              className="px-4 py-2 rounded-full bg-[#1C443B] hover:bg-[#68C29F] text-[#FAF8F5] font-futura text-xs uppercase tracking-wider flex items-center gap-2 cursor-pointer transition-colors shadow-sm font-semibold"
             >
               <Play className="w-3.5 h-3.5 fill-current" />
               <span>Trigger Motion Test</span>
@@ -160,7 +160,7 @@ export const MotionShowcase: React.FC = () => {
                 }}
                 className={`p-4 rounded-xl text-left border transition-all cursor-pointer space-y-1.5 ${
                   isSelected
-                    ? 'bg-[#FAF8F5] border-[#1E5E45] shadow-xs'
+                    ? 'bg-[#FAF8F5] border-[#1C443B] shadow-xs'
                     : 'bg-white hover:bg-[#FAF8F5] border-[#EAE4D6]'
                 }`}
               >
@@ -168,7 +168,7 @@ export const MotionShowcase: React.FC = () => {
                   <span className="font-futura text-xs uppercase tracking-wider font-semibold text-[#1A1C1E]">
                     {key}
                   </span>
-                  {isSelected && <span className="w-2 h-2 rounded-full bg-[#1E5E45]" />}
+                  {isSelected && <span className="w-2 h-2 rounded-full bg-[#1C443B]" />}
                 </div>
                 <p className="font-futura text-[11px] text-[#6C7382] leading-tight line-clamp-2">
                   {easingOptions[key].name}
@@ -204,13 +204,13 @@ export const MotionShowcase: React.FC = () => {
                 duration: 1.1 * speedMultiplier,
                 ease: easingOptions[activeEase].curve as any,
               }}
-              className="w-12 h-12 rounded-xl bg-[#1E5E45] border border-[#2D8966] text-[#FAF8F5] flex items-center justify-center font-agency font-bold text-lg shadow-md shadow-[#143C2E]/20"
+              className="w-12 h-12 rounded-xl bg-[#1C443B] border border-[#68C29F] text-[#FAF8F5] flex items-center justify-center font-agency font-bold text-lg shadow-md shadow-[#1C443B]/20"
             >
               V
             </motion.div>
           </div>
 
-          <p className="text-xs text-[#525866] font-futura leading-relaxed">
+          <p className="text-xs text-[#6C7382] font-futura leading-relaxed">
             {easingOptions[activeEase].desc}
           </p>
         </div>
@@ -255,10 +255,10 @@ export const MotionShowcase: React.FC = () => {
                 key={step.phase}
                 className={`p-4 rounded-xl border transition-all duration-300 ${
                   isCurrent
-                    ? 'bg-[#1E5E45] text-[#FAF8F5] border-[#1E5E45] shadow-sm'
+                    ? 'bg-[#1C443B] text-[#FAF8F5] border-[#1C443B] shadow-sm'
                     : isReached
-                    ? 'bg-[#FAF8F5] text-[#1A1C1E] border-[#1E5E45]/30'
-                    : 'bg-white text-[#8990A0] border-[#EAE4D6]'
+                    ? 'bg-[#FAF8F5] text-[#1A1C1E] border-[#1C443B]/30'
+                    : 'bg-white text-[#6C7382] border-[#EAE4D6]'
                 }`}
               >
                 <span className="font-agency font-bold text-xs block">{step.title}</span>
@@ -339,7 +339,7 @@ export const MotionShowcase: React.FC = () => {
                 >
                   <h3 className="font-futura text-3xl sm:text-4xl font-light text-[#1A1C1E]">
                     Timeless Precision. <br />
-                    <span className="font-caladea italic text-[#1E5E45]">Effortless Architecture.</span>
+                    <span className="font-caladea italic text-[#1C443B]">Effortless Architecture.</span>
                   </h3>
                 </motion.div>
               )}
@@ -377,7 +377,7 @@ export const MotionShowcase: React.FC = () => {
           <h3 className="font-futura text-2xl font-light text-[#1A1C1E]">
             Subtle 3D Perspective Tilt & Specular Reflection
           </h3>
-          <p className="text-sm text-[#525866] font-futura">
+          <p className="text-sm text-[#6C7382] font-futura">
             Move your cursor across cards to experience real-time 3D perspective rotation, dynamic ambient glare, and optical depth without unnatural distortion.
           </p>
         </div>
@@ -396,7 +396,7 @@ export const MotionShowcase: React.FC = () => {
               </div>
             </div>
             <div className="space-y-1">
-              <span className="font-agency font-bold text-xs text-[#1E5E45] tracking-wider">EST. 2025</span>
+              <span className="font-agency font-bold text-xs text-[#1C443B] tracking-wider">EST. 2025</span>
               <h4 className="font-futura text-lg text-[#1A1C1E] font-medium">The Vaswani Sanctuary</h4>
               <p className="font-futura text-xs text-[#6C7382]">Tilt cards react seamlessly to cursor proximity.</p>
             </div>
@@ -415,7 +415,7 @@ export const MotionShowcase: React.FC = () => {
               </div>
             </div>
             <div className="space-y-1">
-              <span className="font-agency font-bold text-xs text-[#1E5E45] tracking-wider">GRADE A HQ</span>
+              <span className="font-agency font-bold text-xs text-[#1C443B] tracking-wider">GRADE A HQ</span>
               <h4 className="font-futura text-lg text-[#1A1C1E] font-medium">Vaswani Matrix Towers</h4>
               <p className="font-futura text-xs text-[#6C7382]">Equipped with specular light reflection.</p>
             </div>
@@ -434,7 +434,7 @@ export const MotionShowcase: React.FC = () => {
               </div>
             </div>
             <div className="space-y-1">
-              <span className="font-agency font-bold text-xs text-[#1E5E45] tracking-wider">120 ACRES</span>
+              <span className="font-agency font-bold text-xs text-[#1C443B] tracking-wider">120 ACRES</span>
               <h4 className="font-futura text-lg text-[#1A1C1E] font-medium">Vaswani Botanical Crest</h4>
               <p className="font-futura text-xs text-[#6C7382]">Calculated with mathematical perspective.</p>
             </div>
@@ -451,7 +451,7 @@ export const MotionShowcase: React.FC = () => {
           <h3 className="font-futura text-2xl font-light text-[#1A1C1E]">
             Adaptive Cursor State Matrix
           </h3>
-          <p className="text-sm text-[#525866] font-futura">
+          <p className="text-sm text-[#6C7382] font-futura">
             Hover over each interactive zone below to observe how the custom cursor seamlessly adapts its shape, scale, badge, and spring physics.
           </p>
         </div>
@@ -461,9 +461,9 @@ export const MotionShowcase: React.FC = () => {
           <div
             onMouseEnter={() => setCursorVariant('pointer')}
             onMouseLeave={resetCursor}
-            className="p-6 rounded-xl bg-[#FAF8F5] border border-[#EAE4D6] hover:border-[#1E5E45]/40 flex flex-col items-center justify-center text-center space-y-2 cursor-pointer transition-all duration-300"
+            className="p-6 rounded-xl bg-[#FAF8F5] border border-[#EAE4D6] hover:border-[#1C443B]/40 flex flex-col items-center justify-center text-center space-y-2 cursor-pointer transition-all duration-300"
           >
-            <MousePointer className="w-5 h-5 text-[#1E5E45]" />
+            <MousePointer className="w-5 h-5 text-[#1C443B]" />
             <span className="font-futura text-xs uppercase font-semibold text-[#1A1C1E]">Pointer</span>
             <span className="text-[10px] text-[#6C7382] font-futura">Interactive Ring</span>
           </div>
@@ -472,9 +472,9 @@ export const MotionShowcase: React.FC = () => {
           <div
             onMouseEnter={() => setCursorVariant('view', 'VIEW')}
             onMouseLeave={resetCursor}
-            className="p-6 rounded-xl bg-[#FAF8F5] border border-[#EAE4D6] hover:border-[#1E5E45]/40 flex flex-col items-center justify-center text-center space-y-2 cursor-pointer transition-all duration-300"
+            className="p-6 rounded-xl bg-[#FAF8F5] border border-[#EAE4D6] hover:border-[#1C443B]/40 flex flex-col items-center justify-center text-center space-y-2 cursor-pointer transition-all duration-300"
           >
-            <Eye className="w-5 h-5 text-[#1E5E45]" />
+            <Eye className="w-5 h-5 text-[#1C443B]" />
             <span className="font-futura text-xs uppercase font-semibold text-[#1A1C1E]">View</span>
             <span className="text-[10px] text-[#6C7382] font-futura">Editorial Pill</span>
           </div>
@@ -483,9 +483,9 @@ export const MotionShowcase: React.FC = () => {
           <div
             onMouseEnter={() => setCursorVariant('explore', 'EXPLORE')}
             onMouseLeave={resetCursor}
-            className="p-6 rounded-xl bg-[#FAF8F5] border border-[#EAE4D6] hover:border-[#1E5E45]/40 flex flex-col items-center justify-center text-center space-y-2 cursor-pointer transition-all duration-300"
+            className="p-6 rounded-xl bg-[#FAF8F5] border border-[#EAE4D6] hover:border-[#1C443B]/40 flex flex-col items-center justify-center text-center space-y-2 cursor-pointer transition-all duration-300"
           >
-            <Compass className="w-5 h-5 text-[#1E5E45]" />
+            <Compass className="w-5 h-5 text-[#1C443B]" />
             <span className="font-futura text-xs uppercase font-semibold text-[#1A1C1E]">Explore</span>
             <span className="text-[10px] text-[#6C7382] font-futura">Compass Halo</span>
           </div>
@@ -494,9 +494,9 @@ export const MotionShowcase: React.FC = () => {
           <div
             onMouseEnter={() => setCursorVariant('play')}
             onMouseLeave={resetCursor}
-            className="p-6 rounded-xl bg-[#FAF8F5] border border-[#EAE4D6] hover:border-[#1E5E45]/40 flex flex-col items-center justify-center text-center space-y-2 cursor-pointer transition-all duration-300"
+            className="p-6 rounded-xl bg-[#FAF8F5] border border-[#EAE4D6] hover:border-[#1C443B]/40 flex flex-col items-center justify-center text-center space-y-2 cursor-pointer transition-all duration-300"
           >
-            <Play className="w-5 h-5 text-[#1E5E45] fill-current" />
+            <Play className="w-5 h-5 text-[#1C443B] fill-current" />
             <span className="font-futura text-xs uppercase font-semibold text-[#1A1C1E]">Play</span>
             <span className="text-[10px] text-[#6C7382] font-futura">Media Control</span>
           </div>
@@ -505,9 +505,9 @@ export const MotionShowcase: React.FC = () => {
           <div
             onMouseEnter={() => setCursorVariant('drag')}
             onMouseLeave={resetCursor}
-            className="p-6 rounded-xl bg-[#FAF8F5] border border-[#EAE4D6] hover:border-[#1E5E45]/40 flex flex-col items-center justify-center text-center space-y-2 cursor-pointer transition-all duration-300"
+            className="p-6 rounded-xl bg-[#FAF8F5] border border-[#EAE4D6] hover:border-[#1C443B]/40 flex flex-col items-center justify-center text-center space-y-2 cursor-pointer transition-all duration-300"
           >
-            <Move className="w-5 h-5 text-[#1E5E45]" />
+            <Move className="w-5 h-5 text-[#1C443B]" />
             <span className="font-futura text-xs uppercase font-semibold text-[#1A1C1E]">Drag</span>
             <span className="text-[10px] text-[#6C7382] font-futura">Carousel State</span>
           </div>
@@ -516,9 +516,9 @@ export const MotionShowcase: React.FC = () => {
           <div
             onMouseEnter={() => setCursorVariant('magnetic')}
             onMouseLeave={resetCursor}
-            className="p-6 rounded-xl bg-[#FAF8F5] border border-[#EAE4D6] hover:border-[#1E5E45]/40 flex flex-col items-center justify-center text-center space-y-2 cursor-pointer transition-all duration-300"
+            className="p-6 rounded-xl bg-[#FAF8F5] border border-[#EAE4D6] hover:border-[#1C443B]/40 flex flex-col items-center justify-center text-center space-y-2 cursor-pointer transition-all duration-300"
           >
-            <Zap className="w-5 h-5 text-[#1E5E45]" />
+            <Zap className="w-5 h-5 text-[#1C443B]" />
             <span className="font-futura text-xs uppercase font-semibold text-[#1A1C1E]">Magnetic</span>
             <span className="text-[10px] text-[#6C7382] font-futura">Proximity Pull</span>
           </div>
@@ -535,7 +535,7 @@ export const MotionShowcase: React.FC = () => {
             <h3 className="font-futura text-2xl font-light text-[#1A1C1E]">
               Lenis Smooth Momentum & Reduced Motion Engine
             </h3>
-            <p className="text-xs text-[#525866] font-futura">
+            <p className="text-xs text-[#6C7382] font-futura">
               Guarantees 60fps performance across desktop, tablet, and mobile with automatic prefers-reduced-motion fallback.
             </p>
           </div>
@@ -545,7 +545,7 @@ export const MotionShowcase: React.FC = () => {
               onClick={() => setIsSmoothEnabled(!isSmoothEnabled)}
               className={`px-4 py-2 rounded-full font-futura text-xs uppercase tracking-wider border transition-all cursor-pointer flex items-center gap-2 ${
                 isSmoothEnabled
-                  ? 'bg-[#1E5E45] text-[#FAF8F5] border-[#1E5E45]'
+                  ? 'bg-[#1C443B] text-[#FAF8F5] border-[#1C443B]'
                   : 'bg-white text-[#1A1C1E] border-[#EAE4D6]'
               }`}
             >

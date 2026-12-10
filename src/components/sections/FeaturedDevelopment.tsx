@@ -41,7 +41,7 @@ export const FeaturedDevelopment: React.FC = () => {
     <section
       id="featured-development"
       ref={containerRef}
-      className="relative w-full bg-[#F8F6F2] text-[#135A5C] py-24 sm:py-32 md:py-40 lg:py-48 px-4 sm:px-8 lg:px-14 select-none overflow-hidden"
+      className="relative w-full bg-[#FAF8F5] text-[#1C443B] py-24 sm:py-32 md:py-40 lg:py-48 px-4 sm:px-8 lg:px-14 select-none overflow-hidden"
       aria-label="Featured Development — Vaswani Seascape"
     >
       {/* Background Architectural Grid */}
@@ -51,7 +51,7 @@ export const FeaturedDevelopment: React.FC = () => {
         {/* ========================================================================= */}
         {/* FULL-WIDTH IMMERSIVE HERO CARD                                            */}
         {/* ========================================================================= */}
-        <div className="relative w-full min-h-[640px] sm:min-h-[720px] md:min-h-[780px] lg:min-h-[840px] rounded-[32px] overflow-hidden shadow-[0_25px_70px_rgba(19,90,92,0.12)] bg-[#07241E]">
+        <div className="relative w-full min-h-[640px] sm:min-h-[720px] md:min-h-[780px] lg:min-h-[840px] rounded-[32px] overflow-hidden shadow-[0_25px_70px_rgba(28,68,59,0.12)] bg-[#061D19]">
           
           {/* 1. Cinematic Architectural Background Video with Parallax */}
           <motion.div
@@ -71,7 +71,7 @@ export const FeaturedDevelopment: React.FC = () => {
           {/* 2. Layered Luxury Dark Gradient Overlays */}
           <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/45 to-black/70 pointer-events-none" />
           <div className="absolute inset-0 bg-gradient-to-r from-black/80 via-black/40 to-transparent pointer-events-none" />
-          <div className="absolute inset-0 bg-[#135A5C]/25 mix-blend-multiply pointer-events-none" />
+          <div className="absolute inset-0 bg-[#1C443B]/25 mix-blend-multiply pointer-events-none" />
 
           {/* 3. Blueprint Border Highlight */}
           <div className="absolute inset-0 rounded-[32px] border border-white/20 pointer-events-none shadow-[inset_0_1px_1px_rgba(255,255,255,0.3)]" />

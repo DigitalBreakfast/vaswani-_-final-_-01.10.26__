@@ -52,7 +52,7 @@ export const ArchitecturalLighting: React.FC<{
           repeat: Infinity,
           ease: 'easeInOut',
         }}
-        className="w-[70vw] h-[45vw] max-w-4xl rounded-full bg-radial from-[#1E5E45]/8 via-[#68C29F]/5 to-transparent blur-3xl absolute top-1/3 right-[-10%]"
+        className="w-[70vw] h-[45vw] max-w-4xl rounded-full bg-radial from-[#1C443B]/8 via-[#68C29F]/5 to-transparent blur-3xl absolute top-1/3 right-[-10%]"
       />
 
       {/* 3. Subtle Glass Reflection Sweep along Diagonal */}

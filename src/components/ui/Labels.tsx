@@ -11,8 +11,8 @@ export const CategoryChip: React.FC<{
 }> = ({ label, variant = 'ivory', className = '' }) => {
   const styles = {
     ivory: 'bg-white border-[#EAE4D6] text-[#1A1C1E]',
-    charcoal: 'bg-[#1A1C1E] border-[#2E3138] text-[#FAF8F5]',
-    green: 'bg-[#1E5E45]/10 border-[#1E5E45]/30 text-[#1E5E45]',
+    charcoal: 'bg-[#1A1C1E] border-[#1A1C1E] text-[#FAF8F5]',
+    green: 'bg-[#1C443B]/10 border-[#1C443B]/30 text-[#1C443B]',
   }[variant];
 
   return (
@@ -30,10 +30,10 @@ export const StatusPill: React.FC<{
   className?: string;
 }> = ({ status, className = '' }) => {
   const dotColor = {
-    Ready: 'bg-[#1E5E45]',
+    Ready: 'bg-[#1C443B]',
     Ongoing: 'bg-[#D97706]',
     Upcoming: 'bg-[#3B82F6]',
-    Completed: 'bg-[#6B7280]',
+    Completed: 'bg-[#6C7382]',
   }[status];
 
   const labels = {
@@ -59,7 +59,7 @@ export const LocationTag: React.FC<{
   className?: string;
 }> = ({ location, className = '' }) => (
   <span className={`inline-flex items-center gap-2 text-[16px] md:text-[17px] lg:text-[18px] font-sans text-[#6C7382] ${className}`}>
-    <MapPin className="w-4 h-4 text-[#1E5E45]" />
+    <MapPin className="w-4 h-4 text-[#1C443B]" />
     <span>{location}</span>
   </span>
 );
@@ -72,7 +72,7 @@ export const DateStamp: React.FC<{
   className?: string;
 }> = ({ date, className = '' }) => (
   <span className={`inline-flex items-center gap-2 text-[16px] md:text-[17px] lg:text-[18px] font-sans text-[#6C7382] ${className}`}>
-    <Calendar className="w-4 h-4 text-[#1E5E45]" />
+    <Calendar className="w-4 h-4 text-[#1C443B]" />
     <span>{date}</span>
   </span>
 );

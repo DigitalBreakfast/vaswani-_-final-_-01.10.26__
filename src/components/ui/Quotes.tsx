@@ -25,7 +25,7 @@ export const EditorialPullQuote: React.FC<QuoteProps & { largeMark?: boolean }> 
   return (
     <div className={`relative max-w-4xl mx-auto py-12 px-4 sm:px-8 space-y-8 ${className}`}>
       {largeMark && (
-        <span className="font-editorial text-8xl text-[#1E5E45]/20 leading-none block -mb-10 select-none pointer-events-none">
+        <span className="font-editorial text-8xl text-[#1C443B]/20 leading-none block -mb-10 select-none pointer-events-none">
           “
         </span>
       )}
@@ -45,7 +45,7 @@ export const EditorialPullQuote: React.FC<QuoteProps & { largeMark?: boolean }> 
           )}
           <div className="space-y-0.5 font-sans text-[16px] md:text-[17px] lg:text-[18px]">
             {author && <p className="font-semibold uppercase tracking-wide text-[#1A1C1E]">{author}</p>}
-            {title && <p className="text-[#1E5E45] font-medium">{title}</p>}
+            {title && <p className="text-[#1C443B] font-medium">{title}</p>}
             {affiliation && <p className="text-[#6C7382]">{affiliation}</p>}
           </div>
         </div>
@@ -65,7 +65,7 @@ export const BlockQuote: React.FC<QuoteProps> = ({
 }) => {
   return (
     <div className={`p-8 sm:p-10 rounded-xl bg-white border border-[#EAE4D6] shadow-sm space-y-6 ${className}`}>
-      <div className="w-10 h-10 rounded-full bg-[#1E5E45]/10 flex items-center justify-center text-[#1E5E45]">
+      <div className="w-10 h-10 rounded-full bg-[#1C443B]/10 flex items-center justify-center text-[#1C443B]">
         <Quote className="w-5 h-5" />
       </div>
       <blockquote className="font-sans text-[20px] md:text-[22px] lg:text-[24px] font-light text-[#1A1C1E] leading-[1.5] max-w-[700px]">
@@ -91,7 +91,7 @@ export const PhilosophyStatementQuote: React.FC<{
 }> = ({ statement, topic = 'Vaswani Design Philosophy', className = '' }) => {
   return (
     <div className={`py-12 border-y border-[#EAE4D6] space-y-4 ${className}`}>
-      <span className="font-sans text-[16px] md:text-[17px] lg:text-[18px] uppercase tracking-wider text-[#1E5E45] font-semibold block">
+      <span className="font-sans text-[16px] md:text-[17px] lg:text-[18px] uppercase tracking-wider text-[#1C443B] font-semibold block">
         {topic}
       </span>
       <p className="font-editorial text-[36px] md:text-[44px] lg:text-[56px] text-[#1A1C1E] italic leading-[1.1] max-w-4xl font-light">

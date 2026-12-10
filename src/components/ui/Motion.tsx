@@ -632,7 +632,7 @@ export const AmbientEnvironmentalLight: React.FC<{
           repeat: Infinity,
           ease: 'easeInOut',
         }}
-        className="w-[80vw] h-[50vw] max-w-5xl rounded-full bg-radial from-[#1E5E45]/8 via-[#EAE4D6]/30 to-transparent blur-3xl absolute -top-40 left-1/2 -translate-x-1/2"
+        className="w-[80vw] h-[50vw] max-w-5xl rounded-full bg-radial from-[#1C443B]/8 via-[#EAE4D6]/30 to-transparent blur-3xl absolute -top-40 left-1/2 -translate-x-1/2"
       />
     </div>
   );

@@ -29,7 +29,7 @@ export const GrowingAcrossIndia: React.FC = () => {
   return (
     <section
       id="growing-across-india"
-      className="relative w-full text-[#135A5C] py-20 sm:py-24 lg:py-28 px-6 sm:px-10 lg:px-16 select-none overflow-hidden border-t border-[#135A5C]/10"
+      className="relative w-full text-[#1C443B] py-20 sm:py-24 lg:py-28 px-6 sm:px-10 lg:px-16 select-none overflow-hidden border-t border-[#1C443B]/10"
       aria-label="Growing Across India — Geographic Footprint"
     >
       <div className="w-full max-w-[1320px] mx-auto space-y-10 sm:space-y-12 relative z-10">
@@ -37,11 +37,11 @@ export const GrowingAcrossIndia: React.FC = () => {
         {/* ========================================================================= */}
         {/* 1. EDITORIAL HEADER                                                       */}
         {/* ========================================================================= */}
-        <div className="pb-6 border-b border-[#135A5C]/15">
+        <div className="pb-6 border-b border-[#1C443B]/15">
           <div className="space-y-2 max-w-2xl">
-            <h2 className="font-editorial text-[36px] md:text-[44px] lg:text-[52px] font-light leading-[1.1] text-[#135A5C] tracking-tight">
+            <h2 className="font-editorial text-[36px] md:text-[44px] lg:text-[52px] font-light leading-[1.1] text-[#1C443B] tracking-tight">
               Growing Across{' '}
-              <span className="italic font-normal text-[#1E5E45]">India.</span>
+              <span className="italic font-normal text-[#1C443B]">India.</span>
             </h2>
           </div>
         </div>
@@ -49,7 +49,7 @@ export const GrowingAcrossIndia: React.FC = () => {
         {/* ========================================================================= */}
         {/* 2. DUAL-PANEL ARCHITECTURAL SPREAD                                        */}
         {/* ========================================================================= */}
-        <div className="bg-[#2C1E16] rounded-3xl border border-[#4A3728]/50 shadow-[0_16px_45px_rgba(44,30,22,0.18)] overflow-hidden text-white">
+        <div className="bg-[#1A1C1E] rounded-3xl border border-[#1A1C1E]/50 shadow-[0_16px_45px_rgba(26,28,30,0.18)] overflow-hidden text-white">
           <div className="grid grid-cols-1 md:grid-cols-2 divide-y md:divide-y-0 md:divide-x divide-white/15">
             {CITIES.map((city, idx) => (
               <motion.article
@@ -58,11 +58,11 @@ export const GrowingAcrossIndia: React.FC = () => {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.5, delay: idx * 0.1, ease: [0.16, 1, 0.3, 1] }}
-                className="bg-[#2C1E16] p-8 sm:p-10 lg:p-12 flex flex-col justify-between hover:bg-[#34241B] transition-colors duration-500 text-white"
+                className="bg-[#1A1C1E] p-8 sm:p-10 lg:p-12 flex flex-col justify-between hover:bg-[#1A1C1E] transition-colors duration-500 text-white"
               >
                 <div className="space-y-5">
                   <div className="flex items-center justify-between">
-                    <span className="font-sans text-[12px] sm:text-[13px] tracking-[0.22em] uppercase font-semibold text-[#D4AF37]">
+                    <span className="font-sans text-[12px] sm:text-[13px] tracking-[0.22em] uppercase font-semibold text-[#D7C2A3]">
                       0{idx + 1} — {city.state}
                     </span>
                   </div>
@@ -71,7 +71,7 @@ export const GrowingAcrossIndia: React.FC = () => {
                     {city.name}
                   </h3>
 
-                  <div className="w-12 h-px bg-[#D4AF37]/50" />
+                  <div className="w-12 h-px bg-[#D7C2A3]/50" />
 
                   <p className="font-sans text-[15px] sm:text-[16px] text-white/90 font-normal leading-relaxed">
                     {city.description}

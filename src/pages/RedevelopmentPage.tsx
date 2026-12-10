@@ -175,11 +175,11 @@ export const RedevelopmentPage: React.FC = () => {
   };
 
   const eyebrow =
-    'font-sans text-[13px] sm:text-[14px] tracking-[0.25em] uppercase text-[#8E6B47] font-semibold block';
+    'font-sans text-[13px] sm:text-[14px] tracking-[0.25em] uppercase text-[#9E6D38] font-semibold block';
   const h2 =
     'font-editorial text-[36px] md:text-[44px] lg:text-[56px] font-light leading-[1.1] tracking-tight text-[#1C443B]';
   const body =
-    'font-sans text-[17px] sm:text-[18px] text-[#2C4A40] font-light leading-[1.75]';
+    'font-sans text-[17px] sm:text-[18px] text-[#1C443B] font-light leading-[1.75]';
 
   return (
     <motion.div
@@ -230,7 +230,7 @@ export const RedevelopmentPage: React.FC = () => {
             <span className={eyebrow}>OUR APPROACH</span>
             <h2 className={h2}>
               Listening first.{' '}
-              <span className="italic font-normal text-[#1A4E40]">Building next.</span>
+              <span className="italic font-normal text-[#1C443B]">Building next.</span>
             </h2>
           </Reveal>
           <Reveal delay={0.1} className={`lg:col-span-7 space-y-6 max-w-[680px] ${body}`}>
@@ -307,7 +307,7 @@ export const RedevelopmentPage: React.FC = () => {
             <span className={eyebrow}>WHY VASWANI GROUP?</span>
             <h2 className={h2}>
               A Legacy of Trust.{' '}
-              <span className="italic font-normal text-[#1A4E40]">
+              <span className="italic font-normal text-[#1C443B]">
                 A Commitment to What Comes Next.
               </span>
             </h2>
@@ -343,7 +343,7 @@ export const RedevelopmentPage: React.FC = () => {
                   <blockquote className="font-editorial text-[24px] sm:text-[28px] font-light leading-[1.35] text-[#1C443B]">
                     &ldquo;{v.quote}&rdquo;
                   </blockquote>
-                  <figcaption className="font-sans text-[15px] text-[#2C4A40]/80 leading-relaxed">
+                  <figcaption className="font-sans text-[15px] text-[#1C443B]/80 leading-relaxed">
                     <span className="block font-semibold text-[#1C443B]">{v.role}</span>
                     <span className="block">({v.source})</span>
                   </figcaption>
@@ -358,7 +358,7 @@ export const RedevelopmentPage: React.FC = () => {
       <section
         ref={formRef}
         id="partner-form"
-        className="w-full py-16 sm:py-20 lg:py-24 px-6 sm:px-10 lg:px-16 bg-[#F5F2EA]/80 border-t border-[#1C443B]/10"
+        className="w-full py-16 sm:py-20 lg:py-24 px-6 sm:px-10 lg:px-16 bg-[#FAF8F5]/80 border-t border-[#1C443B]/10"
         aria-label="Partner with Vaswani Group"
       >
         <div className="w-full max-w-[920px] mx-auto space-y-10">
@@ -379,7 +379,7 @@ export const RedevelopmentPage: React.FC = () => {
               <h3 className="font-editorial text-[36px] font-light text-[#1C443B] leading-[1.1]">
                 Thank you, {form.name}
               </h3>
-              <p className="font-sans text-[17px] text-[#2C4A40] font-light leading-relaxed max-w-[480px] mx-auto">
+              <p className="font-sans text-[17px] text-[#1C443B] font-light leading-relaxed max-w-[480px] mx-auto">
                 A Vaswani Group representative will reach out to you at the earliest.
               </p>
               <Button
@@ -566,7 +566,7 @@ export const RedevelopmentPage: React.FC = () => {
               onClick={scrollToForm}
               onMouseEnter={() => setCursorVariant('pointer')}
               onMouseLeave={resetCursor}
-              className="inline-flex items-center gap-2 font-sans text-[16px] font-semibold text-[#1C443B] hover:text-[#8E6B47] transition-colors cursor-pointer"
+              className="inline-flex items-center gap-2 font-sans text-[16px] font-semibold text-[#1C443B] hover:text-[#9E6D38] transition-colors cursor-pointer"
             >
               Partner with Vaswani Group <ArrowRight className="w-5 h-5" />
             </button>

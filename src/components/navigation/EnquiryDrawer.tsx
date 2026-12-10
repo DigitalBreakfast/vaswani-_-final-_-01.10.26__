@@ -136,7 +136,7 @@ export const EnquiryDrawer: React.FC = () => {
                 onClick={closeEnquiryDrawer}
                 onMouseEnter={() => setCursorVariant('pointer')}
                 onMouseLeave={resetCursor}
-                className="w-10 h-10 rounded-full bg-[#1A1C1E]/[0.04] hover:bg-[#1A1C1E]/[0.08] border border-[#DCD7CA] flex items-center justify-center text-[#525866] hover:text-[#1A1C1E] transition-colors cursor-pointer"
+                className="w-10 h-10 rounded-full bg-[#1A1C1E]/[0.04] hover:bg-[#1A1C1E]/[0.08] border border-[#EAE4D6] flex items-center justify-center text-[#6C7382] hover:text-[#1A1C1E] transition-colors cursor-pointer"
               >
                 <X className="w-5 h-5" />
               </button>
@@ -156,7 +156,7 @@ export const EnquiryDrawer: React.FC = () => {
                     <h4 className="font-editorial text-[36px] md:text-[44px] lg:text-[56px] font-light text-[#1A1C1E] leading-[1.1]">
                       Thank You, {formData.name}
                     </h4>
-                    <p className="font-sans text-[16px] md:text-[17px] lg:text-[18px] text-[#525866] leading-relaxed">
+                    <p className="font-sans text-[16px] md:text-[17px] lg:text-[18px] text-[#6C7382] leading-relaxed">
                       Thank you for your interest. A Vaswani Group representative will reach out to you at the earliest.
                     </p>
                   </div>
@@ -166,7 +166,7 @@ export const EnquiryDrawer: React.FC = () => {
                 </div>
               ) : (
                 <form onSubmit={handleSubmit} className="space-y-6">
-                  <p className="font-sans text-[16px] md:text-[17px] lg:text-[18px] text-[#525866] leading-relaxed">
+                  <p className="font-sans text-[16px] md:text-[17px] lg:text-[18px] text-[#6C7382] leading-relaxed">
                     Please share a few details and our sales team will get in touch.
                   </p>
 
@@ -271,7 +271,7 @@ export const EnquiryDrawer: React.FC = () => {
             </div>
 
             {/* Direct Line Footer - Level 04 */}
-            <div className="p-6 bg-[#F5F2EA] border-t border-[#EAE4D6] flex items-center justify-between font-sans text-[16px] md:text-[17px] lg:text-[18px] text-[#6C7382]">
+            <div className="p-6 bg-[#FAF8F5] border-t border-[#EAE4D6] flex items-center justify-between font-sans text-[16px] md:text-[17px] lg:text-[18px] text-[#6C7382]">
               <span className="flex items-center gap-2">
                 <Phone className="w-4 h-4 text-[#1C443B]" /> Call us
               </span>

@@ -17,7 +17,7 @@ export const SingleFeatureTestimonial: React.FC<{
   return (
     <div className={`grid grid-cols-1 lg:grid-cols-12 rounded-2xl bg-white border border-[#EAE4D6] shadow-sm overflow-hidden ${className}`}>
       {/* Left Portrait / Residence Image */}
-      <div className="lg:col-span-5 relative h-80 lg:h-full min-h-[320px] bg-[#F5F2EA]">
+      <div className="lg:col-span-5 relative h-80 lg:h-full min-h-[320px] bg-[#FAF8F5]">
         <img
           src={image}
           alt={testimonial.clientName}
@@ -33,7 +33,7 @@ export const SingleFeatureTestimonial: React.FC<{
       {/* Right Quote Content */}
       <div className="lg:col-span-7 p-8 sm:p-12 lg:p-16 flex flex-col justify-between space-y-8">
         <div className="space-y-6">
-          <div className="w-12 h-12 rounded-full bg-[#1E5E45]/10 flex items-center justify-center text-[#1E5E45]">
+          <div className="w-12 h-12 rounded-full bg-[#1C443B]/10 flex items-center justify-center text-[#1C443B]">
             <Quote className="w-6 h-6" />
           </div>
 
@@ -44,7 +44,7 @@ export const SingleFeatureTestimonial: React.FC<{
 
         <div className="pt-6 border-t border-[#EAE4D6] flex flex-col font-sans text-[16px] md:text-[17px] lg:text-[18px]">
           <h4 className="font-semibold text-[#1A1C1E]">{testimonial.clientName}</h4>
-          <span className="text-[#1E5E45] font-semibold tracking-wide uppercase mt-0.5">
+          <span className="text-[#1C443B] font-semibold tracking-wide uppercase mt-0.5">
             {testimonial.role}
           </span>
           <span className="text-[#6C7382] mt-0.5">Resident since 2018</span>
@@ -73,7 +73,7 @@ export const TestimonialCarousel: React.FC<{
   return (
     <div className={`p-8 sm:p-12 rounded-2xl bg-white border border-[#EAE4D6] shadow-sm space-y-8 ${className}`}>
       <div className="flex items-center justify-between">
-        <span className="font-sans text-[16px] md:text-[17px] lg:text-[18px] uppercase tracking-wide text-[#1E5E45] font-semibold">
+        <span className="font-sans text-[16px] md:text-[17px] lg:text-[18px] uppercase tracking-wide text-[#1C443B] font-semibold">
           Resident Voices & Experiences
         </span>
         <div className="flex items-center gap-2">
@@ -115,13 +115,13 @@ export const TestimonialCarousel: React.FC<{
             <div className="pt-6 border-t border-[#EAE4D6] flex items-center justify-between font-sans text-[16px] md:text-[17px] lg:text-[18px]">
               <div>
                 <p className="font-semibold text-[#1A1C1E]">{current.clientName}</p>
-                <p className="text-[#1E5E45] font-semibold uppercase tracking-wide mt-0.5">
+                <p className="text-[#1C443B] font-semibold uppercase tracking-wide mt-0.5">
                   {current.residence}
                 </p>
                 <p className="text-[#6C7382]">{current.role}</p>
               </div>
 
-              <span className="font-semibold text-[#8990A0]">
+              <span className="font-semibold text-[#6C7382]">
                 0{currentIndex + 1} / 0{testimonials.length}
               </span>
             </div>

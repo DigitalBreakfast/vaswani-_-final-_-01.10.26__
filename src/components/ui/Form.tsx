@@ -18,23 +18,23 @@ export const Input = React.forwardRef<HTMLInputElement, InputProps>(
         {label && (
           <label className="block text-[16px] md:text-[17px] lg:text-[18px] font-semibold uppercase tracking-wide text-[#1A1C1E]">
             {label}
-            {props.required && <span className="text-[#1E5E45] ml-1">*</span>}
+            {props.required && <span className="text-[#1C443B] ml-1">*</span>}
           </label>
         )}
         <div className="relative">
           <input
             ref={ref}
-            className={`w-full px-5 py-3.5 bg-white text-[#1A1C1E] placeholder:text-[#8990A0] border rounded-xl text-[16px] md:text-[17px] lg:text-[18px] transition-all duration-200 outline-none ${
+            className={`w-full px-5 py-3.5 bg-white text-[#1A1C1E] placeholder:text-[#6C7382] border rounded-xl text-[16px] md:text-[17px] lg:text-[18px] transition-all duration-200 outline-none ${
               error
                 ? 'border-red-500/70 focus:border-red-500 focus:ring-2 focus:ring-red-500/10'
                 : success
-                ? 'border-[#1E5E45] focus:border-[#1E5E45] focus:ring-2 focus:ring-[#1E5E45]/10'
-                : 'border-[#EAE4D6] hover:border-[#1A1C1E]/30 focus:border-[#1E5E45] focus:ring-2 focus:ring-[#1E5E45]/15'
+                ? 'border-[#1C443B] focus:border-[#1C443B] focus:ring-2 focus:ring-[#1C443B]/10'
+                : 'border-[#EAE4D6] hover:border-[#1A1C1E]/30 focus:border-[#1C443B] focus:ring-2 focus:ring-[#1C443B]/15'
             } ${className}`}
             {...props}
           />
           {success && (
-            <CheckCircle2 className="w-5 h-5 text-[#1E5E45] absolute right-4 top-1/2 -translate-y-1/2" />
+            <CheckCircle2 className="w-5 h-5 text-[#1C443B] absolute right-4 top-1/2 -translate-y-1/2" />
           )}
         </div>
         {error && <p className="text-[16px] text-red-600 flex items-center gap-1.5 mt-1"><AlertCircle className="w-4 h-4 shrink-0" />{error}</p>}
@@ -61,16 +61,16 @@ export const Textarea = React.forwardRef<HTMLTextAreaElement, TextareaProps>(
         {label && (
           <label className="block text-[16px] md:text-[17px] lg:text-[18px] font-semibold uppercase tracking-wide text-[#1A1C1E]">
             {label}
-            {props.required && <span className="text-[#1E5E45] ml-1">*</span>}
+            {props.required && <span className="text-[#1C443B] ml-1">*</span>}
           </label>
         )}
         <textarea
           ref={ref}
           rows={rows}
-          className={`w-full px-5 py-3.5 bg-white text-[#1A1C1E] placeholder:text-[#8990A0] border rounded-xl text-[16px] md:text-[17px] lg:text-[18px] transition-all duration-200 outline-none resize-none ${
+          className={`w-full px-5 py-3.5 bg-white text-[#1A1C1E] placeholder:text-[#6C7382] border rounded-xl text-[16px] md:text-[17px] lg:text-[18px] transition-all duration-200 outline-none resize-none ${
             error
               ? 'border-red-500/70 focus:border-red-500 focus:ring-2 focus:ring-red-500/10'
-              : 'border-[#EAE4D6] hover:border-[#1A1C1E]/30 focus:border-[#1E5E45] focus:ring-2 focus:ring-[#1E5E45]/15'
+              : 'border-[#EAE4D6] hover:border-[#1A1C1E]/30 focus:border-[#1C443B] focus:ring-2 focus:ring-[#1C443B]/15'
           } ${className}`}
           {...props}
         />
@@ -121,7 +121,7 @@ export const Select: React.FC<SelectProps> = ({
           className={`w-full appearance-none px-5 py-3.5 bg-white text-[#1A1C1E] border rounded-xl text-[16px] md:text-[17px] lg:text-[18px] transition-all duration-200 outline-none cursor-pointer ${
             error
               ? 'border-red-500/70 focus:border-red-500'
-              : 'border-[#EAE4D6] hover:border-[#1A1C1E]/30 focus:border-[#1E5E45] focus:ring-2 focus:ring-[#1E5E45]/15'
+              : 'border-[#EAE4D6] hover:border-[#1A1C1E]/30 focus:border-[#1C443B] focus:ring-2 focus:ring-[#1C443B]/15'
           }`}
         >
           {placeholder && <option value="" disabled>{placeholder}</option>}
@@ -179,7 +179,7 @@ export const PhoneInput: React.FC<{
         <select
           value={countryCode}
           onChange={(e) => onCountryCodeChange(e.target.value)}
-          className="w-32 px-4 py-3.5 bg-white text-[#1A1C1E] border border-[#EAE4D6] rounded-xl text-[16px] md:text-[17px] lg:text-[18px] outline-none focus:border-[#1E5E45] cursor-pointer"
+          className="w-32 px-4 py-3.5 bg-white text-[#1A1C1E] border border-[#EAE4D6] rounded-xl text-[16px] md:text-[17px] lg:text-[18px] outline-none focus:border-[#1C443B] cursor-pointer"
         >
           {countryCodes.map((c) => (
             <option key={c.code} value={c.code}>{c.country}</option>
@@ -191,10 +191,10 @@ export const PhoneInput: React.FC<{
             value={phoneNumber}
             onChange={(e) => onPhoneNumberChange(e.target.value)}
             placeholder="98765 43210"
-            className={`w-full px-5 py-3.5 bg-white text-[#1A1C1E] placeholder:text-[#8990A0] border rounded-xl text-[16px] md:text-[17px] lg:text-[18px] outline-none transition-all ${
+            className={`w-full px-5 py-3.5 bg-white text-[#1A1C1E] placeholder:text-[#6C7382] border rounded-xl text-[16px] md:text-[17px] lg:text-[18px] outline-none transition-all ${
               error
                 ? 'border-red-500/70 focus:border-red-500'
-                : 'border-[#EAE4D6] hover:border-[#1A1C1E]/30 focus:border-[#1E5E45] focus:ring-2 focus:ring-[#1E5E45]/15'
+                : 'border-[#EAE4D6] hover:border-[#1A1C1E]/30 focus:border-[#1C443B] focus:ring-2 focus:ring-[#1C443B]/15'
             }`}
           />
         </div>
@@ -256,8 +256,8 @@ export const FileUpload: React.FC<{
           onClick={() => inputRef.current?.click()}
           className={`p-6 rounded-xl border-2 border-dashed transition-all duration-300 flex flex-col items-center justify-center text-center space-y-2 cursor-pointer ${
             dragOver
-              ? 'border-[#1E5E45] bg-[#1E5E45]/5'
-              : 'border-[#EAE4D6] hover:border-[#1E5E45]/50 bg-white'
+              ? 'border-[#1C443B] bg-[#1C443B]/5'
+              : 'border-[#EAE4D6] hover:border-[#1C443B]/50 bg-white'
           }`}
         >
           <input
@@ -267,12 +267,12 @@ export const FileUpload: React.FC<{
             onChange={handleChange}
             className="hidden"
           />
-          <div className="w-12 h-12 rounded-full bg-[#FAF8F5] border border-[#EAE4D6] flex items-center justify-center text-[#1E5E45]">
+          <div className="w-12 h-12 rounded-full bg-[#FAF8F5] border border-[#EAE4D6] flex items-center justify-center text-[#1C443B]">
             <UploadCloud className="w-6 h-6" />
           </div>
           <div className="space-y-1">
             <p className="text-[16px] md:text-[17px] lg:text-[18px] font-medium text-[#1A1C1E]">
-              <span className="text-[#1E5E45] underline font-semibold">Click to upload</span> or drag and drop
+              <span className="text-[#1C443B] underline font-semibold">Click to upload</span> or drag and drop
             </p>
             <p className="text-[16px] text-[#6C7382]">
               PDF, DOC, PNG up to {maxSizeMB}MB
@@ -282,7 +282,7 @@ export const FileUpload: React.FC<{
       ) : (
         <div className="p-4 rounded-xl bg-[#FAF8F5] border border-[#EAE4D6] flex items-center justify-between font-sans text-[16px] md:text-[17px] lg:text-[18px]">
           <div className="flex items-center gap-3">
-            <FileText className="w-6 h-6 text-[#1E5E45] shrink-0" />
+            <FileText className="w-6 h-6 text-[#1C443B] shrink-0" />
             <div>
               <p className="font-semibold text-[#1A1C1E]">{selectedFile.name}</p>
               <p className="text-[#6C7382]">{(selectedFile.size / 1024 / 1024).toFixed(2)} MB</p>
@@ -321,8 +321,8 @@ export const Checkbox: React.FC<{
       <div
         className={`w-5 h-5 mt-1 rounded border transition-colors flex items-center justify-center shrink-0 ${
           checked
-            ? 'bg-[#1E5E45] border-[#1E5E45] text-white'
-            : 'border-[#EAE4D6] bg-white group-hover:border-[#1E5E45]'
+            ? 'bg-[#1C443B] border-[#1C443B] text-white'
+            : 'border-[#EAE4D6] bg-white group-hover:border-[#1C443B]'
         }`}
       >
         {checked && (
@@ -331,7 +331,7 @@ export const Checkbox: React.FC<{
           </svg>
         )}
       </div>
-      <span className="text-[#525866] leading-relaxed">
+      <span className="text-[#6C7382] leading-relaxed">
         {label}
       </span>
     </label>
@@ -362,8 +362,8 @@ export const RadioGroup: React.FC<{
             onClick={() => onChange(opt.value)}
             className={`flex items-start gap-3 p-4 rounded-xl border cursor-pointer transition-all ${
               value === opt.value
-                ? 'bg-[#FAF8F5] border-[#1E5E45] shadow-xs'
-                : 'bg-white border-[#EAE4D6] hover:border-[#DCD7CA]'
+                ? 'bg-[#FAF8F5] border-[#1C443B] shadow-xs'
+                : 'bg-white border-[#EAE4D6] hover:border-[#EAE4D6]'
             }`}
           >
             <input
@@ -377,7 +377,7 @@ export const RadioGroup: React.FC<{
             <div
               className={`w-5 h-5 mt-0.5 rounded-full border flex items-center justify-center shrink-0 transition-colors ${
                 value === opt.value
-                  ? 'border-[#1E5E45] bg-[#1E5E45]'
+                  ? 'border-[#1C443B] bg-[#1C443B]'
                   : 'border-[#EAE4D6] bg-white'
               }`}
             >
@@ -413,16 +413,16 @@ export const FormSuccessBanner: React.FC<{
   onReset,
 }) => {
   return (
-    <div className="p-6 rounded-xl bg-[#1E5E45]/10 border border-[#1E5E45]/30 space-y-3 font-sans">
+    <div className="p-6 rounded-xl bg-[#1C443B]/10 border border-[#1C443B]/30 space-y-3 font-sans">
       <div className="flex items-center gap-3">
-        <CheckCircle2 className="w-6 h-6 text-[#1E5E45]" />
-        <h4 className="text-[16px] md:text-[17px] lg:text-[18px] font-semibold uppercase tracking-wide text-[#1E5E45]">{title}</h4>
+        <CheckCircle2 className="w-6 h-6 text-[#1C443B]" />
+        <h4 className="text-[16px] md:text-[17px] lg:text-[18px] font-semibold uppercase tracking-wide text-[#1C443B]">{title}</h4>
       </div>
-      <p className="text-[16px] md:text-[17px] lg:text-[18px] text-[#525866] leading-relaxed">{message}</p>
+      <p className="text-[16px] md:text-[17px] lg:text-[18px] text-[#6C7382] leading-relaxed">{message}</p>
       {onReset && (
         <button
           onClick={onReset}
-          className="text-[16px] text-[#1E5E45] underline font-semibold cursor-pointer"
+          className="text-[16px] text-[#1C443B] underline font-semibold cursor-pointer"
         >
           Submit another request
         </button>

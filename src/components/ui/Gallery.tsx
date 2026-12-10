@@ -36,7 +36,7 @@ export const GridGallery: React.FC<{
           onClick={() => onItemClick?.(item, index)}
           onMouseEnter={() => setCursorVariant('view', 'VIEW')}
           onMouseLeave={resetCursor}
-          className="group relative rounded-xl overflow-hidden bg-[#F5F2EA] border border-[#EAE4D6] aspect-[4/3] cursor-pointer shadow-sm hover:shadow-md transition-all duration-300"
+          className="group relative rounded-xl overflow-hidden bg-[#FAF8F5] border border-[#EAE4D6] aspect-[4/3] cursor-pointer shadow-sm hover:shadow-md transition-all duration-300"
         >
           <img
             src={item.src}
@@ -136,7 +136,7 @@ export const BeforeAfterSlider: React.FC<{
         className="absolute top-0 bottom-0 w-1 bg-white cursor-ew-resize shadow-lg flex items-center justify-center -translate-x-1/2 pointer-events-none"
       >
         <div className="w-10 h-10 rounded-full bg-white text-[#1A1C1E] shadow-xl flex items-center justify-center border border-[#EAE4D6]">
-          <Layers className="w-5 h-5 text-[#1E5E45]" />
+          <Layers className="w-5 h-5 text-[#1C443B]" />
         </div>
       </div>
     </div>

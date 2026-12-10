@@ -96,7 +96,7 @@ export const LegacyInNumbers: React.FC = () => {
       <div className="absolute inset-0 bg-architectural-grid opacity-[0.025] pointer-events-none" />
 
       {/* Atmospheric Constant Ambient Center Lighting */}
-      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[900px] h-[550px] rounded-full bg-radial from-[#1E5E45]/5 via-[#EAE4D6]/30 to-transparent blur-3xl pointer-events-none" />
+      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[900px] h-[550px] rounded-full bg-radial from-[#1C443B]/5 via-[#EAE4D6]/30 to-transparent blur-3xl pointer-events-none" />
 
       {/* ───────────────────────────────────────────────────────────── */}
       {/* TOP HEADER: GALLERY EXHIBITION HEADER                         */}
@@ -109,8 +109,8 @@ export const LegacyInNumbers: React.FC = () => {
           className="space-y-2"
         >
           <div className="flex items-center gap-3">
-            <span className="w-2 h-2 rounded-full bg-[#1E5E45]" />
-            <span className="font-sans text-[16px] md:text-[17px] lg:text-[18px] uppercase tracking-[0.3em] text-[#1E5E45] font-semibold">
+            <span className="w-2 h-2 rounded-full bg-[#1C443B]" />
+            <span className="font-sans text-[16px] md:text-[17px] lg:text-[18px] uppercase tracking-[0.3em] text-[#1C443B] font-semibold">
               OUR IMPACT
             </span>
           </div>
@@ -121,7 +121,7 @@ export const LegacyInNumbers: React.FC = () => {
           initial={{ opacity: 0 }}
           animate={isInView ? { opacity: 0.6 } : {}}
           transition={{ duration: 1, delay: 0.3 }}
-          className="font-sans text-[16px] md:text-[17px] lg:text-[18px] uppercase tracking-wider text-[#5A626A] hidden sm:inline-block font-medium"
+          className="font-sans text-[16px] md:text-[17px] lg:text-[18px] uppercase tracking-wider text-[#6C7382] hidden sm:inline-block font-medium"
         >
           FOUR DECADES OF DISCIPLINE
         </motion.span>
@@ -170,7 +170,7 @@ export const LegacyInNumbers: React.FC = () => {
                 initial={{ scaleX: 0 }}
                 animate={{ scaleX: hoveredStat === 'projects' ? 1 : 0 }}
                 transition={{ duration: 0.4, ease: [0.16, 1, 0.3, 1] }}
-                className="absolute -bottom-2 left-0 right-0 h-[1.5px] bg-[#1E5E45] origin-left shadow-[0_0_8px_rgba(30,94,69,0.3)]"
+                className="absolute -bottom-2 left-0 right-0 h-[1.5px] bg-[#1C443B] origin-left shadow-[0_0_8px_rgba(28,68,59,0.3)]"
               />
             </div>
 
@@ -181,10 +181,10 @@ export const LegacyInNumbers: React.FC = () => {
               transition={{ duration: 0.8, delay: 0.2, ease: [0.16, 1, 0.3, 1] }}
               className="space-y-1.5 mt-4 sm:mt-6"
             >
-              <h3 className="font-sans text-[16px] md:text-[17px] lg:text-[18px] uppercase tracking-wider text-[#1E5E45] font-semibold">
+              <h3 className="font-sans text-[16px] md:text-[17px] lg:text-[18px] uppercase tracking-wider text-[#1C443B] font-semibold">
                 PROJECTS
               </h3>
-              <p className="font-sans text-[16px] md:text-[17px] lg:text-[18px] text-[#5A626A] font-light">
+              <p className="font-sans text-[16px] md:text-[17px] lg:text-[18px] text-[#6C7382] font-light">
                 Delivered On Time & Budget
               </p>
             </motion.div>
@@ -212,7 +212,7 @@ export const LegacyInNumbers: React.FC = () => {
                 className="font-editorial text-[36px] md:text-[44px] lg:text-[56px] font-light leading-none text-[#1A1C1E] transition-all duration-500 block"
               >
                 {count113}
-                <span className="text-[#1E5E45] font-light ml-1">M</span>
+                <span className="text-[#1C443B] font-light ml-1">M</span>
               </span>
 
               <motion.div
@@ -222,7 +222,7 @@ export const LegacyInNumbers: React.FC = () => {
                   scaleX: hoveredStat === 'area' ? 1 : 0,
                 }}
                 transition={{ duration: 0.5, ease: [0.16, 1, 0.3, 1] }}
-                className="absolute -bottom-2 left-0 right-0 h-[1.5px] bg-gradient-to-r from-[#1E5E45] via-[#68C29F] to-[#1E5E45] origin-center shadow-[0_0_8px_rgba(30,94,69,0.3)]"
+                className="absolute -bottom-2 left-0 right-0 h-[1.5px] bg-gradient-to-r from-[#1C443B] via-[#68C29F] to-[#1C443B] origin-center shadow-[0_0_8px_rgba(28,68,59,0.3)]"
               />
             </div>
 
@@ -233,10 +233,10 @@ export const LegacyInNumbers: React.FC = () => {
               transition={{ duration: 0.8, delay: 0.3, ease: [0.16, 1, 0.3, 1] }}
               className="space-y-1.5 mt-4 sm:mt-6"
             >
-              <h3 className="font-sans text-[16px] md:text-[17px] lg:text-[18px] uppercase tracking-wider text-[#1E5E45] font-semibold">
+              <h3 className="font-sans text-[16px] md:text-[17px] lg:text-[18px] uppercase tracking-wider text-[#1C443B] font-semibold">
                 SQ. FT. DEVELOPED
               </h3>
-              <p className="font-sans text-[16px] md:text-[17px] lg:text-[18px] text-[#5A626A] font-light">
+              <p className="font-sans text-[16px] md:text-[17px] lg:text-[18px] text-[#6C7382] font-light">
                 Precision Master Planning
               </p>
             </motion.div>
@@ -264,14 +264,14 @@ export const LegacyInNumbers: React.FC = () => {
                 className="font-editorial text-[36px] md:text-[44px] lg:text-[56px] font-light leading-none text-[#1A1C1E] transition-all duration-500 block"
               >
                 {count5000}
-                <span className="text-[#1E5E45] font-light ml-1">+</span>
+                <span className="text-[#1C443B] font-light ml-1">+</span>
               </span>
 
               <motion.div
                 initial={{ scaleX: 0 }}
                 animate={{ scaleX: hoveredStat === 'families' ? 1 : 0 }}
                 transition={{ duration: 0.4, ease: [0.16, 1, 0.3, 1] }}
-                className="absolute -bottom-2 left-0 right-0 h-[1.5px] bg-[#1E5E45] origin-left shadow-[0_0_8px_rgba(30,94,69,0.3)]"
+                className="absolute -bottom-2 left-0 right-0 h-[1.5px] bg-[#1C443B] origin-left shadow-[0_0_8px_rgba(28,68,59,0.3)]"
               />
             </div>
 
@@ -282,10 +282,10 @@ export const LegacyInNumbers: React.FC = () => {
               transition={{ duration: 0.8, delay: 0.4, ease: [0.16, 1, 0.3, 1] }}
               className="space-y-1.5 mt-4 sm:mt-6"
             >
-              <h3 className="font-sans text-[16px] md:text-[17px] lg:text-[18px] uppercase tracking-wider text-[#1E5E45] font-semibold">
+              <h3 className="font-sans text-[16px] md:text-[17px] lg:text-[18px] uppercase tracking-wider text-[#1C443B] font-semibold">
                 FAMILIES
               </h3>
-              <p className="font-sans text-[16px] md:text-[17px] lg:text-[18px] text-[#5A626A] font-light">
+              <p className="font-sans text-[16px] md:text-[17px] lg:text-[18px] text-[#6C7382] font-light">
                 Multi-Generational Belonging
               </p>
             </motion.div>
@@ -306,7 +306,7 @@ export const LegacyInNumbers: React.FC = () => {
       {/* ───────────────────────────────────────────────────────────── */}
       {/* BOTTOM FOOTER: TIMELESS EXHIBITION BENCHMARK - Level 04       */}
       {/* ───────────────────────────────────────────────────────────── */}
-      <footer className="relative z-20 w-full max-w-[1440px] mx-auto flex items-center justify-between font-sans text-[16px] md:text-[17px] lg:text-[18px] text-[#5A626A] tracking-wider">
+      <footer className="relative z-20 w-full max-w-[1440px] mx-auto flex items-center justify-between font-sans text-[16px] md:text-[17px] lg:text-[18px] text-[#6C7382] tracking-wider">
         <span className="hidden sm:inline">1985 — PRESENT</span>
         <span>ACROSS FOUR DECADES</span>
       </footer>

@@ -82,17 +82,17 @@ export const Button = React.forwardRef<HTMLButtonElement, ButtonProps>(
       'relative inline-flex items-center justify-center font-sans uppercase font-semibold select-none outline-none transition-all duration-500 active:scale-[0.97] disabled:opacity-40 disabled:pointer-events-none focus-visible:ring-2 focus-visible:ring-[#1C443B] focus-visible:ring-offset-2 focus-visible:ring-offset-[#FAF8F5] cursor-pointer';
 
     // 1. Primary: Solid #1C443B background
-    const primaryStyle = `rounded-full bg-[#1C443B] hover:bg-[#1C3D35] active:bg-[#0E201C] text-[#FAF8F5] border border-[#234A41]/50 shadow-md shadow-[#0E201C]/25 group overflow-hidden ${sizeClasses}`;
+    const primaryStyle = `rounded-full bg-[#1C443B] hover:bg-[#1C443B] active:bg-[#061D19] text-[#FAF8F5] border border-[#1C443B]/50 shadow-md shadow-[#061D19]/25 group overflow-hidden ${sizeClasses}`;
 
     // 2. Secondary: Minimal outline
     const secondaryStyle = `rounded-full bg-[#1A1C1E]/[0.03] hover:bg-[#1A1C1E]/[0.08] active:bg-[#1A1C1E]/[0.12] text-[#1A1C1E] border border-[#1A1C1E]/15 hover:border-[#1C443B]/40 backdrop-blur-sm group overflow-hidden ${sizeClasses}`;
 
     // 3. Text Button: No border, animated underline, arrow movement, editorial style
-    const textStyle = `bg-transparent hover:text-[#1C443B] active:text-[#0E201C] text-[#1A1C1E] p-0 border-b-2 border-transparent hover:border-[#1C443B] rounded-none group tracking-wide gap-2 text-[16px] md:text-[17px] lg:text-[18px]`;
+    const textStyle = `bg-transparent hover:text-[#1C443B] active:text-[#061D19] text-[#1A1C1E] p-0 border-b-2 border-transparent hover:border-[#1C443B] rounded-none group tracking-wide gap-2 text-[16px] md:text-[17px] lg:text-[18px]`;
 
     // 4. Icon Button: Circular with glass, solid, and outline variants
     const iconLooks = {
-      solid: 'bg-[#1C443B] text-[#FAF8F5] hover:bg-[#1C3D35] border border-[#234A41]/50 shadow-sm',
+      solid: 'bg-[#1C443B] text-[#FAF8F5] hover:bg-[#1C443B] border border-[#1C443B]/50 shadow-sm',
       glass: 'bg-white/70 hover:bg-white text-[#1A1C1E] hover:text-[#1C443B] border border-white/40 backdrop-blur-md shadow-sm',
       outline: 'bg-transparent hover:bg-[#1C443B] text-[#1A1C1E] hover:text-[#FAF8F5] border border-[#1A1C1E]/20 hover:border-[#1C443B]',
     }[iconLook];
@@ -124,7 +124,7 @@ export const Button = React.forwardRef<HTMLButtonElement, ButtonProps>(
       >
         {/* Subtle light sweep on primary & secondary hover */}
         {variant === 'primary' && (
-          <span className="absolute inset-0 translate-y-full group-hover:translate-y-0 transition-transform duration-500 bg-[#B89B6A]/25 pointer-events-none rounded-full" />
+          <span className="absolute inset-0 translate-y-full group-hover:translate-y-0 transition-transform duration-500 bg-[#D7C2A3]/25 pointer-events-none rounded-full" />
         )}
         {variant === 'secondary' && (
           <span className="absolute inset-0 translate-y-full group-hover:translate-y-0 transition-transform duration-500 bg-[#1C443B]/[0.07] pointer-events-none rounded-full" />

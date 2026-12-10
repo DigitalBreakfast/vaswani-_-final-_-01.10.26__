@@ -72,7 +72,7 @@ export const ArchitecturalPerspectives: React.FC = () => {
   return (
     <section
       id="architectural-perspectives"
-      className="relative w-full min-h-screen bg-[#0E1A17] text-white select-none overflow-hidden"
+      className="relative w-full min-h-screen bg-[#061D19] text-white select-none overflow-hidden"
       aria-label="Architectural Perspectives"
     >
       {/* Full-bleed Three Vertical Frames Layout */}
@@ -87,7 +87,7 @@ export const ArchitecturalPerspectives: React.FC = () => {
             onMouseEnter={() => setCursorVariant('pointer')}
             onMouseLeave={resetCursor}
             onClick={() => handleFrameClick(frame)}
-            className="group relative w-full h-[70vh] md:h-screen min-h-[550px] overflow-hidden bg-[#18110E] cursor-pointer"
+            className="group relative w-full h-[70vh] md:h-screen min-h-[550px] overflow-hidden bg-[#1A1C1E] cursor-pointer"
           >
             {/* Full-bleed Background Image with Warm Brown Tone Filter Default and Full Color on Hover */}
             <img
@@ -98,7 +98,7 @@ export const ArchitecturalPerspectives: React.FC = () => {
             />
 
             {/* Warm Brown Tint & Cinematic Gradient Overlays */}
-            <div className="absolute inset-0 bg-[#2D1B16]/25 mix-blend-color transition-opacity duration-700 group-hover:opacity-0 pointer-events-none" />
+            <div className="absolute inset-0 bg-[#1A1C1E]/25 mix-blend-color transition-opacity duration-700 group-hover:opacity-0 pointer-events-none" />
             <div className="absolute inset-0 bg-gradient-to-t from-black/95 via-black/35 to-black/25 transition-opacity duration-700 group-hover:opacity-85 pointer-events-none" />
             <div className="absolute inset-0 bg-gradient-to-b from-black/60 via-transparent to-transparent pointer-events-none" />
 
@@ -120,17 +120,17 @@ export const ArchitecturalPerspectives: React.FC = () => {
                   <ArrowUpRight className="w-5 h-5 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
                 </div>
 
-                {/* Clean, Minimal Project Details Box with Light Brown (#E5DAC8) Background & Dark Green (#135A5C) Text */}
+                {/* Clean, Minimal Project Details Box with Light Brown (#EAE4D6) Background & Dark Green (#1C443B) Text */}
                 <div className="absolute top-0 right-0 opacity-0 -translate-y-1.5 scale-95 group-hover:opacity-100 group-hover:translate-y-0 group-hover:scale-100 transition-all duration-300 ease-out pointer-events-none">
-                  <div className="bg-[#E5DAC8] backdrop-blur-md border border-[#135A5C]/20 rounded-2xl p-5 shadow-2xl min-w-[170px] text-left">
+                  <div className="bg-[#EAE4D6] backdrop-blur-md border border-[#1C443B]/20 rounded-2xl p-5 shadow-2xl min-w-[170px] text-left">
                     <div className="space-y-2 font-sans tracking-wide">
                       {frame.details.map((detail, dIdx) => (
                         <div
                           key={dIdx}
                           className={
                             dIdx === 0
-                              ? 'text-[16px] md:text-[17px] lg:text-[18px] font-semibold text-[#135A5C] pb-0.5 border-b border-[#135A5C]/15'
-                              : 'text-[16px] md:text-[17px] lg:text-[18px] text-[#135A5C] font-medium'
+                              ? 'text-[16px] md:text-[17px] lg:text-[18px] font-semibold text-[#1C443B] pb-0.5 border-b border-[#1C443B]/15'
+                              : 'text-[16px] md:text-[17px] lg:text-[18px] text-[#1C443B] font-medium'
                           }
                         >
                           {detail}

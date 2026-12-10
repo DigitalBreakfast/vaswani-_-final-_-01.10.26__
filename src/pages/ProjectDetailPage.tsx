@@ -76,7 +76,7 @@ export const ProjectDetailPage: React.FC = () => {
     return (
       <div className="min-h-[70vh] flex flex-col items-center justify-center px-6 text-center pt-32 pb-20 select-none">
         <div className="max-w-md space-y-5">
-          <span className="font-sans text-[13px] tracking-[0.25em] uppercase text-[#8E6B47] font-semibold block">
+          <span className="font-sans text-[13px] tracking-[0.25em] uppercase text-[#9E6D38] font-semibold block">
             VASWANI PORTFOLIO
           </span>
           <h1 className="font-editorial text-[36px] sm:text-[44px] font-light text-[#1C443B]">
@@ -88,7 +88,7 @@ export const ProjectDetailPage: React.FC = () => {
           <div className="pt-4">
             <Link
               to="/projects?tab=recently-handed-over"
-              className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-[#1C443B] text-white font-sans text-[14px] uppercase tracking-wider font-medium hover:bg-[#1C3D35] transition-all"
+              className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-[#1C443B] text-white font-sans text-[14px] uppercase tracking-wider font-medium hover:bg-[#1C443B] transition-all"
             >
               <ArrowLeft className="w-4 h-4" />
               <span>Back to Projects</span>
@@ -122,7 +122,7 @@ export const ProjectDetailPage: React.FC = () => {
               <span className="font-medium">All Projects</span>
             </button>
             <span className="text-[#1C443B]/30">/</span>
-            <span className="text-[#8E6B47] uppercase tracking-wider text-[12px] sm:text-[12px] font-semibold">
+            <span className="text-[#9E6D38] uppercase tracking-wider text-[12px] sm:text-[12px] font-semibold">
               {project.category}
             </span>
             <span className="text-[#1C443B]/30 hidden sm:inline">/</span>
@@ -148,7 +148,7 @@ export const ProjectDetailPage: React.FC = () => {
               onClick={openEnquiryDrawer}
               onMouseEnter={() => setCursorVariant('pointer')}
               onMouseLeave={resetCursor}
-              className="inline-flex items-center gap-2 px-5 py-2 rounded-full bg-[#1C443B] hover:bg-[#1C3D35] text-[#FAF8F5] text-[12px] sm:text-[13px] font-sans font-medium tracking-wide uppercase transition-all cursor-pointer shadow-sm"
+              className="inline-flex items-center gap-2 px-5 py-2 rounded-full bg-[#1C443B] hover:bg-[#1C443B] text-[#FAF8F5] text-[12px] sm:text-[13px] font-sans font-medium tracking-wide uppercase transition-all cursor-pointer shadow-sm"
             >
               <PhoneCall className="w-3.5 h-3.5" />
               <span>Schedule Private Tour</span>
@@ -175,8 +175,8 @@ export const ProjectDetailPage: React.FC = () => {
                     {project.badge || project.category}
                   </span>
                   {project.occupancyCertificate && (
-                    <span className="inline-flex items-center gap-1.5 font-sans text-[12px] sm:text-[12px] tracking-wider uppercase text-[#1C443B] font-medium px-3.5 py-1.5 rounded-full bg-[#8E6B47]/15 border border-[#8E6B47]/30">
-                      <FileCheck className="w-3.5 h-3.5 text-[#8E6B47]" />
+                    <span className="inline-flex items-center gap-1.5 font-sans text-[12px] sm:text-[12px] tracking-wider uppercase text-[#1C443B] font-medium px-3.5 py-1.5 rounded-full bg-[#9E6D38]/15 border border-[#9E6D38]/30">
+                      <FileCheck className="w-3.5 h-3.5 text-[#9E6D38]" />
                       <span>OC: {project.occupancyCertificate}</span>
                     </span>
                   )}
@@ -193,14 +193,14 @@ export const ProjectDetailPage: React.FC = () => {
                     {project.name}
                   </h1>
                   <div className="flex items-center gap-2 text-[#1C443B]/75 font-sans text-[14px] sm:text-[16px] mt-2">
-                    <MapPin className="w-4 h-4 text-[#8E6B47] shrink-0" />
+                    <MapPin className="w-4 h-4 text-[#9E6D38] shrink-0" />
                     <span>{project.location}</span>
                   </div>
                 </div>
 
                 {/* Tagline / Subtitle */}
                 {project.tagline && (
-                  <p className="font-sans text-[17px] sm:text-[19px] lg:text-[21px] text-[#1C443B]/85 font-light leading-relaxed border-l-2 border-[#8E6B47] pl-4 pt-1">
+                  <p className="font-sans text-[17px] sm:text-[19px] lg:text-[21px] text-[#1C443B]/85 font-light leading-relaxed border-l-2 border-[#9E6D38] pl-4 pt-1">
                     {project.tagline}
                   </p>
                 )}
@@ -218,7 +218,7 @@ export const ProjectDetailPage: React.FC = () => {
                 ]).slice(0, 6).map((stat, i) => (
                   <div
                     key={i}
-                    className="space-y-1 border-l-2 border-[#8E6B47]/30 pl-3 py-0.5"
+                    className="space-y-1 border-l-2 border-[#9E6D38]/30 pl-3 py-0.5"
                   >
                     <span className="block font-sans text-[12px] uppercase tracking-wider text-[#1C443B]/60 font-medium">
                       {stat.label}
@@ -236,7 +236,7 @@ export const ProjectDetailPage: React.FC = () => {
                   onClick={openEnquiryDrawer}
                   onMouseEnter={() => setCursorVariant('pointer')}
                   onMouseLeave={resetCursor}
-                  className="inline-flex items-center gap-2.5 px-7 py-3.5 rounded-full bg-[#1C443B] hover:bg-[#1C3D35] text-white font-sans text-[13px] sm:text-[14px] uppercase tracking-wider font-semibold transition-all cursor-pointer shadow-md hover:scale-[1.02] active:scale-[0.98]"
+                  className="inline-flex items-center gap-2.5 px-7 py-3.5 rounded-full bg-[#1C443B] hover:bg-[#1C443B] text-white font-sans text-[13px] sm:text-[14px] uppercase tracking-wider font-semibold transition-all cursor-pointer shadow-md hover:scale-[1.02] active:scale-[0.98]"
                 >
                   <PhoneCall className="w-4 h-4" />
                   <span>Schedule Private Tour</span>
@@ -248,7 +248,7 @@ export const ProjectDetailPage: React.FC = () => {
                   onMouseLeave={resetCursor}
                   className="inline-flex items-center gap-2 px-6 py-3.5 rounded-full border border-[#1C443B]/25 hover:border-[#1C443B] bg-white text-[#1C443B] font-sans text-[13px] sm:text-[14px] uppercase tracking-wider font-semibold transition-all cursor-pointer shadow-xs hover:bg-[#FAF8F5]"
                 >
-                  <Download className="w-4 h-4 text-[#8E6B47]" />
+                  <Download className="w-4 h-4 text-[#9E6D38]" />
                   <span>Brochure</span>
                 </button>
 
@@ -267,9 +267,9 @@ export const ProjectDetailPage: React.FC = () => {
 
             {/* RIGHT COLUMN: The Architectural Elevation Image — Placed with Reverence & Full Clarity */}
             <div className="lg:col-span-6 xl:col-span-5 order-1 lg:order-2">
-              <div className="relative w-full aspect-[3/4] sm:aspect-[4/5] lg:aspect-[3/4] max-h-[640px] rounded-[24px] sm:rounded-[30px] overflow-hidden bg-[#ECE8DF] border border-[#1C443B]/15 shadow-[0_12px_40px_rgba(28,68,59,0.12)] p-3 sm:p-4 flex items-center justify-center group">
+              <div className="relative w-full aspect-[3/4] sm:aspect-[4/5] lg:aspect-[3/4] max-h-[640px] rounded-[24px] sm:rounded-[30px] overflow-hidden bg-[#EAE4D6] border border-[#1C443B]/15 shadow-[0_12px_40px_rgba(28,68,59,0.12)] p-3 sm:p-4 flex items-center justify-center group">
                 {/* Clean Ivory Architectural Pedestal Backdrop (No messy blur duplicate) */}
-                <div className="absolute inset-0 bg-gradient-to-b from-[#FAF8F5]/80 via-[#ECE8DF] to-[#E2DDD2] pointer-events-none" />
+                <div className="absolute inset-0 bg-gradient-to-b from-[#FAF8F5]/80 via-[#EAE4D6] to-[#EAE4D6] pointer-events-none" />
 
                 {/* The Architectural Building Elevation Photograph — Properly Placed & Full Height */}
                 <img
@@ -300,16 +300,16 @@ export const ProjectDetailPage: React.FC = () => {
         {/* ───────────────────────────────────────────────────────────── */}
         <section className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 items-start">
           <div className="lg:col-span-5 space-y-4">
-            <span className="font-sans text-[12px] sm:text-[13px] tracking-[0.25em] uppercase text-[#8E6B47] font-semibold block">
+            <span className="font-sans text-[12px] sm:text-[13px] tracking-[0.25em] uppercase text-[#9E6D38] font-semibold block">
               ARCHITECTURAL NARRATIVE
             </span>
             <h2 className="font-editorial text-[32px] sm:text-[42px] lg:text-[48px] font-light leading-[1.12] text-[#1C443B] tracking-tight">
               Crafted with restraint. <br />
-              <span className="italic font-normal text-[#8E6B47]">
+              <span className="italic font-normal text-[#9E6D38]">
                 Delivered without compromise.
               </span>
             </h2>
-            <div className="w-16 h-[1.5px] bg-[#8E6B47]/40 pt-1" />
+            <div className="w-16 h-[1.5px] bg-[#9E6D38]/40 pt-1" />
 
             {/* Project Credentials Table */}
             <div className="pt-6 space-y-3 font-sans text-[13px] sm:text-[14px]">
@@ -363,7 +363,7 @@ export const ProjectDetailPage: React.FC = () => {
                 onClick={openEnquiryDrawer}
                 onMouseEnter={() => setCursorVariant('pointer')}
                 onMouseLeave={resetCursor}
-                className="inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-[#1C443B] hover:bg-[#1C3D35] text-white font-sans text-[14px] uppercase tracking-wider font-semibold transition-all cursor-pointer shadow-md"
+                className="inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-[#1C443B] hover:bg-[#1C443B] text-white font-sans text-[14px] uppercase tracking-wider font-semibold transition-all cursor-pointer shadow-md"
               >
                 <span>Request Detailed Brochure</span>
                 <Download className="w-4 h-4" />
@@ -389,7 +389,7 @@ export const ProjectDetailPage: React.FC = () => {
           <section className="space-y-10">
             <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 border-b border-[#1C443B]/10 pb-5">
               <div>
-                <span className="font-sans text-[12px] sm:text-[13px] tracking-[0.25em] uppercase text-[#8E6B47] font-semibold block">
+                <span className="font-sans text-[12px] sm:text-[13px] tracking-[0.25em] uppercase text-[#9E6D38] font-semibold block">
                   DISTINCTIVE ADVANTAGES
                 </span>
                 <h2 className="font-editorial text-[32px] sm:text-[42px] font-light text-[#1C443B] leading-tight tracking-tight mt-1">
@@ -411,7 +411,7 @@ export const ProjectDetailPage: React.FC = () => {
                   transition={{ duration: 0.5, delay: idx * 0.08, ease: luxuryEase }}
                   className="rounded-[24px] bg-[#FAF8F5] border border-[#1C443B]/10 p-6 sm:p-7 hover:bg-white hover:border-[#1C443B]/30 hover:shadow-lg transition-all duration-300 space-y-3"
                 >
-                  <div className="w-10 h-10 rounded-full bg-[#1C443B]/[0.06] text-[#8E6B47] flex items-center justify-center font-mono text-[13px] font-semibold">
+                  <div className="w-10 h-10 rounded-full bg-[#1C443B]/[0.06] text-[#9E6D38] flex items-center justify-center font-mono text-[13px] font-semibold">
                     0{idx + 1}
                   </div>
                   <h3 className="font-editorial text-[22px] sm:text-[24px] font-normal text-[#1C443B] leading-snug">
@@ -432,7 +432,7 @@ export const ProjectDetailPage: React.FC = () => {
         {project.specifications && project.specifications.length > 0 && (
           <section className="space-y-8 rounded-[32px] bg-[#FAF8F5] border border-[#1C443B]/12 p-6 sm:p-10 lg:p-12">
             <div className="max-w-2xl space-y-2">
-              <span className="font-sans text-[12px] sm:text-[13px] tracking-[0.25em] uppercase text-[#8E6B47] font-semibold block">
+              <span className="font-sans text-[12px] sm:text-[13px] tracking-[0.25em] uppercase text-[#9E6D38] font-semibold block">
                 TECHNICAL RIGOR
               </span>
               <h2 className="font-editorial text-[32px] sm:text-[42px] font-light text-[#1C443B] tracking-tight">
@@ -478,7 +478,7 @@ export const ProjectDetailPage: React.FC = () => {
                       key={iIdx}
                       className="flex items-start gap-3 p-4 rounded-xl bg-white border border-[#1C443B]/8"
                     >
-                      <CheckCircle2 className="w-5 h-5 text-[#8E6B47] shrink-0 mt-0.5" />
+                      <CheckCircle2 className="w-5 h-5 text-[#9E6D38] shrink-0 mt-0.5" />
                       <span className="font-sans text-[14px] sm:text-[15px] text-[#1C443B]/85 font-light leading-relaxed">
                         {item}
                       </span>
@@ -496,7 +496,7 @@ export const ProjectDetailPage: React.FC = () => {
         <section className="space-y-8">
           <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 border-b border-[#1C443B]/10 pb-5">
             <div>
-              <span className="font-sans text-[12px] sm:text-[13px] tracking-[0.25em] uppercase text-[#8E6B47] font-semibold block">
+              <span className="font-sans text-[12px] sm:text-[13px] tracking-[0.25em] uppercase text-[#9E6D38] font-semibold block">
                 PHOTOGRAPHY & SPATIAL VISTAS
               </span>
               <h2 className="font-editorial text-[32px] sm:text-[42px] font-light text-[#1C443B] tracking-tight mt-1">
@@ -517,7 +517,7 @@ export const ProjectDetailPage: React.FC = () => {
                 onClick={() => setActiveGalleryIndex(idx)}
                 onMouseEnter={() => setCursorVariant('pointer')}
                 onMouseLeave={resetCursor}
-                className="group relative aspect-[4/3] rounded-[20px] overflow-hidden bg-[#ECE8DF] border border-[#1C443B]/10 cursor-pointer shadow-sm flex items-center justify-center"
+                className="group relative aspect-[4/3] rounded-[20px] overflow-hidden bg-[#EAE4D6] border border-[#1C443B]/10 cursor-pointer shadow-sm flex items-center justify-center"
               >
                 <img
                   src={img.src}
@@ -544,7 +544,7 @@ export const ProjectDetailPage: React.FC = () => {
         {project.locationAdvantages && project.locationAdvantages.length > 0 && (
           <section className="space-y-8">
             <div className="border-b border-[#1C443B]/10 pb-5">
-              <span className="font-sans text-[12px] sm:text-[13px] tracking-[0.25em] uppercase text-[#8E6B47] font-semibold block">
+              <span className="font-sans text-[12px] sm:text-[13px] tracking-[0.25em] uppercase text-[#9E6D38] font-semibold block">
                 LOCATION ADVANTAGE
               </span>
               <h2 className="font-editorial text-[32px] sm:text-[42px] font-light text-[#1C443B] tracking-tight mt-1">
@@ -562,7 +562,7 @@ export const ProjectDetailPage: React.FC = () => {
                   className="p-6 rounded-[24px] bg-[#FAF8F5] border border-[#1C443B]/10 space-y-3"
                 >
                   <div className="flex items-center justify-between">
-                    <span className="font-sans text-[12px] font-mono tracking-wider uppercase px-2.5 py-1 rounded-full bg-[#8E6B47]/15 text-[#8E6B47] font-semibold">
+                    <span className="font-sans text-[12px] font-mono tracking-wider uppercase px-2.5 py-1 rounded-full bg-[#9E6D38]/15 text-[#9E6D38] font-semibold">
                       {loc.distance}
                     </span>
                   </div>
@@ -572,7 +572,7 @@ export const ProjectDetailPage: React.FC = () => {
                   <ul className="space-y-1.5 pt-1 text-[13px] sm:text-[14px] text-[#1C443B]/75 font-light">
                     {loc.places.map((p, pIdx) => (
                       <li key={pIdx} className="flex items-center gap-2">
-                        <span className="w-1 h-1 rounded-full bg-[#8E6B47]" />
+                        <span className="w-1 h-1 rounded-full bg-[#9E6D38]" />
                         <span>{p}</span>
                       </li>
                     ))}
@@ -588,13 +588,13 @@ export const ProjectDetailPage: React.FC = () => {
         {/* ───────────────────────────────────────────────────────────── */}
         <section className="rounded-[32px] sm:rounded-[40px] bg-[#1C443B] text-white p-8 sm:p-12 lg:p-16 relative overflow-hidden shadow-2xl">
           <div className="relative z-10 max-w-3xl space-y-6">
-            <span className="font-sans text-[12px] sm:text-[13px] tracking-[0.25em] uppercase text-[#E8DFD1] font-semibold block">
+            <span className="font-sans text-[12px] sm:text-[13px] tracking-[0.25em] uppercase text-[#EAE4D6] font-semibold block">
               SITE VISIT
             </span>
             <h2 className="font-editorial text-[36px] sm:text-[48px] lg:text-[56px] font-light leading-[1.08] tracking-tight text-[#FAF8F5]">
               Experience {project.name} in person.
             </h2>
-            <p className="font-sans text-[16px] sm:text-[18px] text-[#D8E6E0] font-light leading-relaxed">
+            <p className="font-sans text-[16px] sm:text-[18px] text-[#EAE4D6] font-light leading-relaxed">
               Residences at {project.name} have been handed over. Get in touch with our sales team to enquire about available opportunities.
             </p>
 
@@ -627,7 +627,7 @@ export const ProjectDetailPage: React.FC = () => {
           <section className="space-y-8 pt-6 border-t border-[#1C443B]/10">
             <div className="flex items-center justify-between">
               <div>
-                <span className="font-sans text-[12px] sm:text-[13px] tracking-[0.25em] uppercase text-[#8E6B47] font-semibold block">
+                <span className="font-sans text-[12px] sm:text-[13px] tracking-[0.25em] uppercase text-[#9E6D38] font-semibold block">
                   CONTINUE EXPLORING
                 </span>
                 <h3 className="font-editorial text-[28px] sm:text-[36px] font-light text-[#1C443B] tracking-tight mt-1">
@@ -636,7 +636,7 @@ export const ProjectDetailPage: React.FC = () => {
               </div>
               <Link
                 to="/projects?tab=recently-handed-over"
-                className="hidden sm:inline-flex items-center gap-1.5 font-sans text-[14px] font-medium text-[#1C443B] hover:text-[#8E6B47] transition-colors"
+                className="hidden sm:inline-flex items-center gap-1.5 font-sans text-[14px] font-medium text-[#1C443B] hover:text-[#9E6D38] transition-colors"
               >
                 <span>View All (3)</span>
                 <ChevronRight className="w-4 h-4" />
@@ -652,7 +652,7 @@ export const ProjectDetailPage: React.FC = () => {
                   onMouseLeave={resetCursor}
                   className="group rounded-[24px] bg-[#FAF8F5] border border-[#1C443B]/10 p-5 hover:bg-white hover:border-[#1C443B]/30 hover:shadow-xl transition-all duration-300 cursor-pointer flex flex-col sm:flex-row gap-5 items-center"
                 >
-                  <div className="w-full sm:w-44 h-40 sm:h-36 rounded-[18px] overflow-hidden bg-[#ECE8DF] border border-[#1C443B]/10 shrink-0 relative flex items-center justify-center p-2.5">
+                  <div className="w-full sm:w-44 h-40 sm:h-36 rounded-[18px] overflow-hidden bg-[#EAE4D6] border border-[#1C443B]/10 shrink-0 relative flex items-center justify-center p-2.5">
                     <img
                       src={p.image}
                       alt={p.name}
@@ -660,16 +660,16 @@ export const ProjectDetailPage: React.FC = () => {
                     />
                   </div>
                   <div className="space-y-2 flex-1 w-full">
-                    <span className="font-sans text-[12px] tracking-wider uppercase text-[#8E6B47] font-semibold">
+                    <span className="font-sans text-[12px] tracking-wider uppercase text-[#9E6D38] font-semibold">
                       {p.location} • Handed Over {p.completedYear || p.year}
                     </span>
-                    <h4 className="font-editorial text-[26px] sm:text-[28px] font-light text-[#1C443B] group-hover:text-[#8E6B47] transition-colors leading-tight">
+                    <h4 className="font-editorial text-[26px] sm:text-[28px] font-light text-[#1C443B] group-hover:text-[#9E6D38] transition-colors leading-tight">
                       {p.name}
                     </h4>
                     <p className="font-sans text-[13px] text-[#1C443B]/70 line-clamp-2">
                       {p.tagline || p.bedrooms}
                     </p>
-                    <div className="pt-1 text-[13px] font-sans font-medium text-[#1C443B] group-hover:text-[#8E6B47] flex items-center gap-1">
+                    <div className="pt-1 text-[13px] font-sans font-medium text-[#1C443B] group-hover:text-[#9E6D38] flex items-center gap-1">
                       <span>Open Landing Page →</span>
                     </div>
                   </div>

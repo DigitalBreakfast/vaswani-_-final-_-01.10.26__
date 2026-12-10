@@ -11,58 +11,16 @@
   --font-agency: "Plus Jakarta Sans", sans-serif;
   --font-mono: "Plus Jakarta Sans", sans-serif;
 
-  /* Primary Brand Colors */
-  --color-luxury-dark: #135A5C;
-  --color-luxury-dark-deep: #061f1a;
-  --color-luxury-light: #f8f6f2;
-  --color-luxury-ivory: #faf8f5;
-  --color-luxury-cream: #f4efe6;
-  --color-luxury-accent: #1e5e45;
-  --color-luxury-accent-light: #68c29f;
-
-  /* 1. Primary Base: Warm Ivory Palette */
-  --color-ivory-50: #ffffff;
-  --color-ivory-100: #faf8f5;
-  --color-ivory-200: #f8f6f2;
-  --color-ivory-300: #eae4d6;
-  --color-ivory-400: #dfd7c5;
-  --color-ivory-500: #c8beaa;
-
-  /* 2. Primary Text & Contrast: Deep Warm Charcoal & Luxury Dark */
-  --color-charcoal-950: #061f1a;
-  --color-charcoal-900: #135A5C;
-  --color-charcoal-850: #143328;
-  --color-charcoal-800: #1a2e26;
-  --color-charcoal-700: #2d453c;
-  --color-charcoal-600: #4a6358;
-  --color-charcoal-500: #657e74;
-  --color-charcoal-400: #869e95;
-  --color-charcoal-300: #b0c4bc;
-  --color-charcoal-200: #d6e2dc;
-  --color-charcoal-100: #f0f5f2;
-
-  /* 3. Primary Accent: Sea Green */
-  --color-sea-950: #0b2219;
-  --color-sea-900: #143c2e;
-  --color-sea-850: #194e3b;
-  --color-sea-800: #1e5e45;
-  --color-sea-700: #257355;
-  --color-sea-600: #2d8966;
-  --color-sea-500: #35936f;
-  --color-sea-400: #46a882;
-  --color-sea-300: #68c29f;
-  --color-sea-200: #9ce0c7;
-  --color-sea-100: #d3f3e7;
-  --color-sea-50: #f0faf6;
-
-  /* 4. Secondary Brand Palette */
-  --color-forest: #143328;
-  --color-sand: #e5dac8;
-  --color-stone: #e8e4da;
-  --color-bronze: #8e7963;
-  --color-terracotta: #a8644e;
-  --color-teal: #4a6b69;
-  --color-slate: #5e6573;
+  /* Brand palette: keep to these colours */
+  --color-brand: #1c443b;        /* primary green */
+  --color-brand-deep: #061d19;   /* deepest green, overlays */
+  --color-mint: #68c29f;      /* light accent on dark */
+  --color-ivory: #faf8f5;       /* page background */
+  --color-sand: #eae4d6;      /* borders, soft panels */
+  --color-ink: #1a1c1e;        /* body text */
+  --color-grey: #6c7382;      /* muted text */
+  --color-gold: #9e6d38;      /* accent on light */
+  --color-gold-light: #d7c2a3;  /* accent on dark */
 }
 
 /* Custom Scrollbar */
@@ -76,13 +34,13 @@
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #dcd7ca;
+  background: #EAE4D6;
   border-radius: 9999px;
   transition: background 0.3s ease;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: #1e5e45;
+  background: #1C443B;
 }
 
 /* Base Styles */
@@ -243,7 +201,7 @@ body {
 
 /* Architectural Ambient Lighting & Glows */
 .architectural-glow-mist {
-  background: radial-gradient(circle at 50% 0%, rgba(30, 94, 69, 0.07) 0%, rgba(250, 248, 245, 0) 70%);
+  background: radial-gradient(circle at 50% 0%, rgba(28,68,59,0.07) 0%, rgba(250, 248, 245, 0) 70%);
 }
 
 .architectural-glow-stone {

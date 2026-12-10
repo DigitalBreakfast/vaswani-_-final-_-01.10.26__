@@ -34,11 +34,11 @@ const AppLayout: React.FC = () => {
   const location = useLocation();
 
   return (
-    <div className="min-h-screen bg-[#F8F6F2] text-[#135A5C] selection:bg-[#135A5C] selection:text-[#FAF8F5] relative overflow-x-hidden font-sans flex flex-col justify-between">
+    <div className="min-h-screen bg-[#FAF8F5] text-[#1C443B] selection:bg-[#1C443B] selection:text-[#FAF8F5] relative overflow-x-hidden font-sans flex flex-col justify-between">
       {/* ───────────────────────────────────────────────────────────── */}
       {/* GLOBAL ARCHITECTURAL CANVAS BACKGROUND (WHOLE WEBSITE)         */}
       {/* ───────────────────────────────────────────────────────────── */}
-      <div className="fixed inset-0 w-full h-full pointer-events-none z-0 bg-[#F8F6F2] bg-[radial-gradient(1100px_600px_at_50%_-10%,#FFFFFF_0%,transparent_65%)]" />
+      <div className="fixed inset-0 w-full h-full pointer-events-none z-0 bg-[#FAF8F5] bg-[radial-gradient(1100px_600px_at_50%_-10%,#FFFFFF_0%,transparent_65%)]" />
       {/* Soft linen grain over the ivory canvas (visible only in the open, light areas) */}
       <div className="linen-grain fixed inset-0 w-full h-full pointer-events-none z-0" />
 

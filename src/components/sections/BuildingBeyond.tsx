@@ -118,11 +118,11 @@ export const BuildingBeyond: React.FC = () => {
             transition={{ duration: 0.7, ease: luxuryEase }}
             className="inline-flex items-center justify-center gap-3 mb-3.5"
           >
-            <span className="w-6 h-[1px] bg-[#8E6B47]" />
-            <span className="font-sans text-[13px] sm:text-[14px] tracking-[0.25em] uppercase text-[#8E6B47] font-semibold">
+            <span className="w-6 h-[1px] bg-[#9E6D38]" />
+            <span className="font-sans text-[13px] sm:text-[14px] tracking-[0.25em] uppercase text-[#9E6D38] font-semibold">
               SOCIAL IMPACT & RESPONSIBILITY
             </span>
-            <span className="w-6 h-[1px] bg-[#8E6B47]" />
+            <span className="w-6 h-[1px] bg-[#9E6D38]" />
           </motion.div>
 
           {/* Section Heading */}
@@ -133,7 +133,7 @@ export const BuildingBeyond: React.FC = () => {
             transition={{ duration: 0.8, delay: 0.1, ease: luxuryEase }}
             className="font-editorial text-[38px] sm:text-[46px] lg:text-[56px] font-light leading-[1.1] tracking-tight text-[#1C443B] mb-4"
           >
-            Building beyond <span className="italic font-normal text-[#8E6B47]">homes.</span>
+            Building beyond <span className="italic font-normal text-[#9E6D38]">homes.</span>
           </motion.h2>
 
           {/* Intro Paragraph */}
@@ -163,7 +163,7 @@ export const BuildingBeyond: React.FC = () => {
             onClick={() => setActiveModal('swes')}
             onMouseEnter={() => setCursorVariant('pointer')}
             onMouseLeave={resetCursor}
-            className="group relative rounded-2xl bg-white border border-[#1C443B]/10 hover:border-[#8E6B47]/40 shadow-xs hover:shadow-xl transition-all duration-500 overflow-hidden flex flex-col cursor-pointer hover:-translate-y-1"
+            className="group relative rounded-2xl bg-white border border-[#1C443B]/10 hover:border-[#9E6D38]/40 shadow-xs hover:shadow-xl transition-all duration-500 overflow-hidden flex flex-col cursor-pointer hover:-translate-y-1"
           >
             {/* Visual / Banner Image Showcase */}
             <div className="relative aspect-[16/9] w-full overflow-hidden bg-[#FAF8F5] border-b border-[#1C443B]/10">
@@ -178,7 +178,7 @@ export const BuildingBeyond: React.FC = () => {
               {/* Top Bar with Badge & Action Arrow */}
               <div className="absolute top-4 inset-x-4 sm:inset-x-5 flex items-center justify-between z-10 pointer-events-none">
                 <span className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/95 backdrop-blur-md border border-white/50 text-[#1C443B] font-sans text-[12px] sm:text-[13px] tracking-wider uppercase font-semibold shadow-xs">
-                  <GraduationCap className="w-3.5 h-3.5 text-[#8E6B47]" />
+                  <GraduationCap className="w-3.5 h-3.5 text-[#9E6D38]" />
                   SWES PARTNERSHIP
                 </span>
 
@@ -191,10 +191,10 @@ export const BuildingBeyond: React.FC = () => {
             {/* Content Body */}
             <div className="p-6 sm:p-8 flex flex-col justify-between flex-1 bg-white">
               <div>
-                <span className="font-sans text-[12px] sm:text-[13px] tracking-[0.25em] uppercase text-[#8E6B47] font-semibold block mb-2">
+                <span className="font-sans text-[12px] sm:text-[13px] tracking-[0.25em] uppercase text-[#9E6D38] font-semibold block mb-2">
                   SWES PARTNERSHIP
                 </span>
-                <h3 className="font-editorial text-[28px] sm:text-[34px] lg:text-[38px] font-light leading-tight text-[#1C443B] group-hover:text-[#8E6B47] transition-colors mb-3.5">
+                <h3 className="font-editorial text-[28px] sm:text-[34px] lg:text-[38px] font-light leading-tight text-[#1C443B] group-hover:text-[#9E6D38] transition-colors mb-3.5">
                   Empowering young minds.
                 </h3>
                 <p className="font-sans text-[16px] sm:text-[17px] text-[#1C443B]/80 font-normal leading-relaxed">
@@ -203,7 +203,7 @@ export const BuildingBeyond: React.FC = () => {
               </div>
 
               <div className="pt-6 mt-6 border-t border-[#1C443B]/10 flex items-center justify-between">
-                <span className="font-sans text-[14px] sm:text-[15px] tracking-wide uppercase font-semibold text-[#1C443B] group-hover:text-[#8E6B47] transition-colors flex items-center gap-2">
+                <span className="font-sans text-[14px] sm:text-[15px] tracking-wide uppercase font-semibold text-[#1C443B] group-hover:text-[#9E6D38] transition-colors flex items-center gap-2">
                   <span>Explore the initiative</span>
                   <ArrowRight className="w-4 h-4 transition-transform duration-300 group-hover:translate-x-1" />
                 </span>
@@ -222,7 +222,7 @@ export const BuildingBeyond: React.FC = () => {
             onClick={() => setActiveModal('sparsh')}
             onMouseEnter={() => setCursorVariant('pointer')}
             onMouseLeave={resetCursor}
-            className="group relative rounded-2xl bg-white border border-[#1C443B]/10 hover:border-[#8E6B47]/40 shadow-xs hover:shadow-xl transition-all duration-500 overflow-hidden flex flex-col cursor-pointer hover:-translate-y-1"
+            className="group relative rounded-2xl bg-white border border-[#1C443B]/10 hover:border-[#9E6D38]/40 shadow-xs hover:shadow-xl transition-all duration-500 overflow-hidden flex flex-col cursor-pointer hover:-translate-y-1"
           >
             {/* Visual / Banner Image Showcase */}
             <div className="relative aspect-[16/9] w-full overflow-hidden bg-[#FAF8F5] border-b border-[#1C443B]/10">
@@ -237,7 +237,7 @@ export const BuildingBeyond: React.FC = () => {
               {/* Top Bar with Badge & Action Arrow */}
               <div className="absolute top-4 inset-x-4 sm:inset-x-5 flex items-center justify-between z-10 pointer-events-none">
                 <span className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/95 backdrop-blur-md border border-white/50 text-[#1C443B] font-sans text-[12px] sm:text-[13px] tracking-wider uppercase font-semibold shadow-xs">
-                  <Droplets className="w-3.5 h-3.5 text-[#8E6B47]" />
+                  <Droplets className="w-3.5 h-3.5 text-[#9E6D38]" />
                   SPARSH INITIATIVE
                 </span>
 
@@ -250,10 +250,10 @@ export const BuildingBeyond: React.FC = () => {
             {/* Content Body */}
             <div className="p-6 sm:p-8 flex flex-col justify-between flex-1 bg-white">
               <div>
-                <span className="font-sans text-[12px] sm:text-[13px] tracking-[0.25em] uppercase text-[#8E6B47] font-semibold block mb-2">
+                <span className="font-sans text-[12px] sm:text-[13px] tracking-[0.25em] uppercase text-[#9E6D38] font-semibold block mb-2">
                   SPARSH INITIATIVE
                 </span>
-                <h3 className="font-editorial text-[28px] sm:text-[34px] lg:text-[38px] font-light leading-tight text-[#1C443B] group-hover:text-[#8E6B47] transition-colors mb-3.5">
+                <h3 className="font-editorial text-[28px] sm:text-[34px] lg:text-[38px] font-light leading-tight text-[#1C443B] group-hover:text-[#9E6D38] transition-colors mb-3.5">
                   Clean water, for every family.
                 </h3>
                 <p className="font-sans text-[16px] sm:text-[17px] text-[#1C443B]/80 font-normal leading-relaxed">
@@ -262,7 +262,7 @@ export const BuildingBeyond: React.FC = () => {
               </div>
 
               <div className="pt-6 mt-6 border-t border-[#1C443B]/10 flex items-center justify-between">
-                <span className="font-sans text-[14px] sm:text-[15px] tracking-wide uppercase font-semibold text-[#1C443B] group-hover:text-[#8E6B47] transition-colors flex items-center gap-2">
+                <span className="font-sans text-[14px] sm:text-[15px] tracking-wide uppercase font-semibold text-[#1C443B] group-hover:text-[#9E6D38] transition-colors flex items-center gap-2">
                   <span>Explore the initiative</span>
                   <ArrowRight className="w-4 h-4 transition-transform duration-300 group-hover:translate-x-1" />
                 </span>
@@ -318,7 +318,7 @@ export const BuildingBeyond: React.FC = () => {
 
               {/* Modal Eyebrow & Title */}
               <div className="space-y-2 mb-6 pr-8">
-                <span className="font-sans text-[14px] sm:text-[15px] tracking-[0.25em] uppercase text-[#8E6B47] font-semibold block">
+                <span className="font-sans text-[14px] sm:text-[15px] tracking-[0.25em] uppercase text-[#9E6D38] font-semibold block">
                   {modalDetails[activeModal].initiative}
                 </span>
                 <h3 className="font-editorial text-[34px] sm:text-[42px] lg:text-[48px] font-light text-[#1C443B] leading-tight">
@@ -344,7 +344,7 @@ export const BuildingBeyond: React.FC = () => {
                 {modalDetails[activeModal].metrics.map((m, idx) => (
                   <div key={idx} className={idx === 1 ? 'border-x border-[#1C443B]/10' : ''}>
                     <div className="font-editorial text-[26px] sm:text-[32px] font-light text-[#1C443B]">{m.value}</div>
-                    <div className="font-sans text-[12px] sm:text-[13px] tracking-wider uppercase text-[#8E6B47] font-medium">{m.label}</div>
+                    <div className="font-sans text-[12px] sm:text-[13px] tracking-wider uppercase text-[#9E6D38] font-medium">{m.label}</div>
                   </div>
                 ))}
               </div>
@@ -367,13 +367,13 @@ export const BuildingBeyond: React.FC = () => {
 
               {/* Commitment Pillars */}
               <div className="p-5 rounded-xl bg-white border border-[#1C443B]/10 mb-6 space-y-3">
-                <span className="font-sans text-[13px] sm:text-[14px] tracking-wider uppercase text-[#8E6B47] font-semibold block">
+                <span className="font-sans text-[13px] sm:text-[14px] tracking-wider uppercase text-[#9E6D38] font-semibold block">
                   Commitment Highlights
                 </span>
                 <ul className="space-y-2">
                   {modalDetails[activeModal].keyPillars.map((pillar, idx) => (
                     <li key={idx} className="flex items-start gap-2.5 text-[15px] sm:text-[16px] text-[#1C443B]/85">
-                      <CheckCircle2 className="w-5 h-5 text-[#8E6B47] shrink-0 mt-0.5" />
+                      <CheckCircle2 className="w-5 h-5 text-[#9E6D38] shrink-0 mt-0.5" />
                       <span className="font-sans font-normal">{pillar}</span>
                     </li>
                   ))}
@@ -387,7 +387,7 @@ export const BuildingBeyond: React.FC = () => {
                     setActiveModal(null);
                     openEnquiryDrawer();
                   }}
-                  className="px-7 py-3 rounded-full bg-[#1C443B] text-white hover:bg-[#14332C] font-sans text-[14px] sm:text-[15px] tracking-wider uppercase font-medium transition-all cursor-pointer shadow-xs"
+                  className="px-7 py-3 rounded-full bg-[#1C443B] text-white hover:bg-[#1C443B] font-sans text-[14px] sm:text-[15px] tracking-wider uppercase font-medium transition-all cursor-pointer shadow-xs"
                 >
                   Partner With Us
                 </button>

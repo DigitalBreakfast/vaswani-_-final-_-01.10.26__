@@ -31,13 +31,13 @@ export const EditorialSplitCTA: React.FC<{
       {/* Left Content */}
       <div className="lg:col-span-7 p-8 sm:p-12 lg:p-16 flex flex-col justify-between space-y-8">
         <div className="space-y-4">
-          <span className="font-sans text-[16px] md:text-[17px] lg:text-[18px] uppercase tracking-wide text-[#1E5E45] font-semibold block">
+          <span className="font-sans text-[16px] md:text-[17px] lg:text-[18px] uppercase tracking-wide text-[#1C443B] font-semibold block">
             {subtitle}
           </span>
           <h3 className="font-editorial text-[36px] md:text-[44px] lg:text-[56px] font-light text-[#1A1C1E] leading-[1.1]">
             {title}
           </h3>
-          <p className="font-sans text-[16px] md:text-[17px] lg:text-[18px] text-[#525866] leading-relaxed max-w-xl">
+          <p className="font-sans text-[16px] md:text-[17px] lg:text-[18px] text-[#6C7382] leading-relaxed max-w-xl">
             {description}
           </p>
         </div>
@@ -58,7 +58,7 @@ export const EditorialSplitCTA: React.FC<{
       </div>
 
       {/* Right Image */}
-      <div className="lg:col-span-5 relative min-h-[300px] lg:min-h-full bg-[#F5F2EA]">
+      <div className="lg:col-span-5 relative min-h-[300px] lg:min-h-full bg-[#FAF8F5]">
         <img
           src={image}
           alt={title}
@@ -90,13 +90,13 @@ export const FullscreenCTA: React.FC<{
 
   return (
     <div className={`py-20 sm:py-28 px-4 sm:px-8 text-center rounded-2xl bg-[#FAF8F5] border border-[#EAE4D6] space-y-6 max-w-5xl mx-auto ${className}`}>
-      <span className="font-sans text-[16px] md:text-[17px] lg:text-[18px] uppercase tracking-wide text-[#1E5E45] font-semibold block">
+      <span className="font-sans text-[16px] md:text-[17px] lg:text-[18px] uppercase tracking-wide text-[#1C443B] font-semibold block">
         The Vaswani Experience
       </span>
       <h3 className="font-editorial text-[36px] md:text-[44px] lg:text-[56px] font-light text-[#1A1C1E] leading-[1.1] max-w-3xl mx-auto">
         {title}
       </h3>
-      <p className="font-sans text-[20px] md:text-[22px] lg:text-[24px] text-[#525866] max-w-[700px] mx-auto font-light leading-[1.5]">
+      <p className="font-sans text-[20px] md:text-[22px] lg:text-[24px] text-[#6C7382] max-w-[700px] mx-auto font-light leading-[1.5]">
         {description}
       </p>
       <div className="pt-4 flex justify-center">
@@ -136,7 +136,7 @@ export const ImageBannerCTA: React.FC<{
       <div className="absolute inset-0 bg-gradient-to-r from-[#1A1C1E]/90 via-[#1A1C1E]/70 to-transparent" />
 
       <div className="relative z-10 space-y-6 max-w-xl text-[#FAF8F5]">
-        <span className="px-4 py-1.5 rounded-full bg-[#1E5E45]/80 text-[#FAF8F5] font-sans text-[16px] md:text-[17px] lg:text-[18px] uppercase tracking-wide font-semibold backdrop-blur-md inline-block">
+        <span className="px-4 py-1.5 rounded-full bg-[#1C443B]/80 text-[#FAF8F5] font-sans text-[16px] md:text-[17px] lg:text-[18px] uppercase tracking-wide font-semibold backdrop-blur-md inline-block">
           {subtitle}
         </span>
         <h3 className="font-editorial text-[36px] md:text-[44px] lg:text-[56px] font-light leading-[1.1]">

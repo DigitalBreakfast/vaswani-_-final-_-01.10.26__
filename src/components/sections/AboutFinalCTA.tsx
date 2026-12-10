@@ -81,7 +81,7 @@ export const AboutFinalCTA: React.FC<AboutFinalCTAProps> = ({
             className="font-editorial text-[36px] md:text-[44px] lg:text-[56px] font-light leading-[1.08] tracking-tight text-white mb-6 sm:mb-8"
           >
             <span className="block">Find A Place That</span>
-            <span className="block italic font-normal text-[#F4EFE6]">
+            <span className="block italic font-normal text-[#FAF8F5]">
               Simply Feels Right.
             </span>
           </motion.h2>
@@ -110,7 +110,7 @@ export const AboutFinalCTA: React.FC<AboutFinalCTAProps> = ({
               onClick={handleExploreProjects}
               onMouseEnter={() => setCursorVariant('pointer')}
               onMouseLeave={resetCursor}
-              className="group w-full sm:w-auto inline-flex items-center justify-center gap-3.5 px-8 sm:px-10 h-[56px] rounded-full bg-white text-[#1C443B] hover:bg-[#F4EFE6] font-sans text-[16px] md:text-[17px] lg:text-[18px] tracking-wide uppercase font-semibold transition-all duration-300 shadow-[0_12px_40px_rgba(0,0,0,0.25)] hover:shadow-[0_18px_50px_rgba(0,0,0,0.35)] hover:-translate-y-0.5 cursor-pointer"
+              className="group w-full sm:w-auto inline-flex items-center justify-center gap-3.5 px-8 sm:px-10 h-[56px] rounded-full bg-white text-[#1C443B] hover:bg-[#FAF8F5] font-sans text-[16px] md:text-[17px] lg:text-[18px] tracking-wide uppercase font-semibold transition-all duration-300 shadow-[0_12px_40px_rgba(0,0,0,0.25)] hover:shadow-[0_18px_50px_rgba(0,0,0,0.35)] hover:-translate-y-0.5 cursor-pointer"
             >
               <span>Explore Our Projects</span>
               <ArrowRight className="w-5 h-5 text-[#1C443B] transition-transform duration-300 group-hover:translate-x-1.5" />

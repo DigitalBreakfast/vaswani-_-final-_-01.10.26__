@@ -18,13 +18,13 @@ export const NavigationShowcase: React.FC = () => {
     <div className="space-y-12 select-none">
       {/* Header Info */}
       <div className="space-y-4">
-        <span className="font-sans text-[16px] md:text-[17px] lg:text-[18px] uppercase tracking-wide text-[#1E5E45] font-semibold block">
+        <span className="font-sans text-[16px] md:text-[17px] lg:text-[18px] uppercase tracking-wide text-[#1C443B] font-semibold block">
           Global Navigation & Mega Menu System
         </span>
         <h2 className="font-editorial text-[36px] md:text-[44px] lg:text-[56px] font-light text-[#1A1C1E] leading-[1.1]">
           Architectural Navigation Suite
         </h2>
-        <p className="font-sans text-[20px] md:text-[22px] lg:text-[24px] text-[#525866] max-w-[700px] font-light leading-[1.5]">
+        <p className="font-sans text-[20px] md:text-[22px] lg:text-[24px] text-[#6C7382] max-w-[700px] font-light leading-[1.5]">
           A quiet luxury navigation system engineered for world-class architectural brands. Features an adaptive frosted glass header and a fullscreen deep charcoal mega menu with dynamic visual transitions.
         </p>
       </div>
@@ -34,14 +34,14 @@ export const NavigationShowcase: React.FC = () => {
         {/* Card 1: Header Scroll State */}
         <div className="p-8 rounded-2xl bg-white border border-[#EAE4D6] shadow-sm space-y-4 flex flex-col justify-between">
           <div className="space-y-2">
-            <span className="font-semibold uppercase text-[#1E5E45] tracking-wide block">01 / STICKY ADAPTATION</span>
+            <span className="font-semibold uppercase text-[#1C443B] tracking-wide block">01 / STICKY ADAPTATION</span>
             <h4 className="font-editorial text-[24px] sm:text-[28px] font-light text-[#1A1C1E]">Top Bar Scroll Physics</h4>
             <p className="text-[#6C7382] leading-relaxed">
               Current state: <span className="font-semibold text-[#1A1C1E]">{isScrolled ? 'Frosted Glass Surface' : 'Transparent Floating Header'}</span>.
             </p>
           </div>
           <div className="pt-4 border-t border-[#EAE4D6] flex items-center justify-between">
-            <span className="text-[#8990A0]">Scroll page to test blur</span>
+            <span className="text-[#6C7382]">Scroll page to test blur</span>
             <Button
               variant="secondary"
               size="sm"
@@ -55,14 +55,14 @@ export const NavigationShowcase: React.FC = () => {
         {/* Card 2: Fullscreen Mega Menu */}
         <div className="p-8 rounded-2xl bg-white border border-[#EAE4D6] shadow-sm space-y-4 flex flex-col justify-between">
           <div className="space-y-2">
-            <span className="font-semibold uppercase text-[#1E5E45] tracking-wide block">02 / FULLSCREEN OVERLAY</span>
+            <span className="font-semibold uppercase text-[#1C443B] tracking-wide block">02 / FULLSCREEN OVERLAY</span>
             <h4 className="font-editorial text-[24px] sm:text-[28px] font-light text-[#1A1C1E]">Fullscreen Mega Menu</h4>
             <p className="text-[#6C7382] leading-relaxed">
               Deep charcoal canvas with dynamic visual cross-dissolves and sub-navigation links.
             </p>
           </div>
           <div className="pt-4 border-t border-[#EAE4D6] flex items-center justify-between">
-            <span className="text-[#8990A0]">Press ESC to close</span>
+            <span className="text-[#6C7382]">Press ESC to close</span>
             <Button
               variant="primary"
               size="sm"
@@ -77,14 +77,14 @@ export const NavigationShowcase: React.FC = () => {
         {/* Card 3: Consultation Drawer */}
         <div className="p-8 rounded-2xl bg-white border border-[#EAE4D6] shadow-sm space-y-4 flex flex-col justify-between">
           <div className="space-y-2">
-            <span className="font-semibold uppercase text-[#1E5E45] tracking-wide block">03 / PRIVATE ADVISORY</span>
+            <span className="font-semibold uppercase text-[#1C443B] tracking-wide block">03 / PRIVATE ADVISORY</span>
             <h4 className="font-editorial text-[24px] sm:text-[28px] font-light text-[#1A1C1E]">Primary Consultation Drawer</h4>
             <p className="text-[#6C7382] leading-relaxed">
               Slide-over VIP registration drawer connected to discrete concierge routing.
             </p>
           </div>
           <div className="pt-4 border-t border-[#EAE4D6] flex items-center justify-between">
-            <span className="text-[#8990A0]">Right CTA Trigger</span>
+            <span className="text-[#6C7382]">Right CTA Trigger</span>
             <Button
               variant="secondary"
               size="sm"
@@ -101,7 +101,7 @@ export const NavigationShowcase: React.FC = () => {
       <div className="p-8 rounded-2xl bg-white border border-[#EAE4D6] shadow-sm space-y-6">
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 font-sans text-[16px] md:text-[17px] lg:text-[18px]">
           <div className="space-y-1">
-            <span className="uppercase tracking-wide text-[#1E5E45] font-semibold block">Direct Section Jump & Visual Dissolve Preview</span>
+            <span className="uppercase tracking-wide text-[#1C443B] font-semibold block">Direct Section Jump & Visual Dissolve Preview</span>
             <h4 className="font-editorial text-[28px] font-light text-[#1A1C1E]">
               Test Mega Menu Sections with Dynamic Imagery
             </h4>
@@ -116,10 +116,10 @@ export const NavigationShowcase: React.FC = () => {
               onClick={() => openMegaMenuToSection(item.id)}
               onMouseEnter={() => setCursorVariant('pointer')}
               onMouseLeave={resetCursor}
-              className="group p-5 rounded-xl bg-[#FAF8F5] hover:bg-white border border-[#EAE4D6] hover:border-[#1E5E45]/40 transition-all text-left space-y-3 cursor-pointer font-sans"
+              className="group p-5 rounded-xl bg-[#FAF8F5] hover:bg-white border border-[#EAE4D6] hover:border-[#1C443B]/40 transition-all text-left space-y-3 cursor-pointer font-sans"
             >
               <div className="flex items-center justify-between">
-                <span className="font-semibold text-[16px] text-[#1E5E45]">0{idx + 1}</span>
+                <span className="font-semibold text-[16px] text-[#1C443B]">0{idx + 1}</span>
                 <ArrowRight className="w-4 h-4 text-[#6C7382] transform group-hover:translate-x-1 transition-transform" />
               </div>
               <div className="space-y-1">

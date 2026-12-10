@@ -9,7 +9,7 @@ export const ScrollProgress: React.FC = () => {
     <motion.div
       aria-hidden
       style={{ scaleX }}
-      className="fixed top-0 left-0 right-0 h-[2px] origin-left bg-[#B89B6A] z-[9400] pointer-events-none"
+      className="fixed top-0 left-0 right-0 h-[2px] origin-left bg-[#D7C2A3] z-[9400] pointer-events-none"
     />
   );
 };

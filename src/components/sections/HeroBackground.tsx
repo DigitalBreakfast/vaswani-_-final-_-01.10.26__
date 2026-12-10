@@ -27,7 +27,7 @@ export const HeroBackground: React.FC<HeroBackgroundProps> = ({
   const videoRef = useRef<HTMLVideoElement>(null);
 
   if (!mediaUrl) {
-    return <div className="absolute inset-0 w-full h-full bg-[#135A5C]" style={{ zIndex: 0 }} />;
+    return <div className="absolute inset-0 w-full h-full bg-[#1C443B]" style={{ zIndex: 0 }} />;
   }
 
   const isVideo =

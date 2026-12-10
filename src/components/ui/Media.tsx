@@ -60,12 +60,12 @@ export const CinematicImage: React.FC<CinematicImageProps> = ({
       ref={containerRef}
       onMouseEnter={handleMouseEnter}
       onMouseLeave={resetCursor}
-      className={`group relative overflow-hidden rounded-xl bg-[#F5F2EA] border border-[#EAE4D6] shadow-sm ${className}`}
+      className={`group relative overflow-hidden rounded-xl bg-[#FAF8F5] border border-[#EAE4D6] shadow-sm ${className}`}
     >
       <div className={`relative w-full overflow-hidden ${aspectClass}`}>
         {!isLoaded && (
           <div className="absolute inset-0 bg-[#EAE4D6] animate-pulse flex items-center justify-center">
-            <div className="w-8 h-8 rounded-full border-2 border-[#1A1C1E]/15 border-t-[#1E5E45] animate-spin" />
+            <div className="w-8 h-8 rounded-full border-2 border-[#1A1C1E]/15 border-t-[#1C443B] animate-spin" />
           </div>
         )}
 
@@ -88,7 +88,7 @@ export const CinematicImage: React.FC<CinematicImageProps> = ({
       </div>
 
       {(caption || credit) && (
-        <figcaption className="p-4 bg-white border-t border-[#EAE4D6] flex items-center justify-between text-[16px] md:text-[17px] lg:text-[18px] text-[#525866] font-sans">
+        <figcaption className="p-4 bg-white border-t border-[#EAE4D6] flex items-center justify-between text-[16px] md:text-[17px] lg:text-[18px] text-[#6C7382] font-sans">
           {caption && <span className="font-medium text-[#1A1C1E]">{caption}</span>}
           {credit && <span className="text-[#6C7382] font-light">{credit}</span>}
         </figcaption>
@@ -168,7 +168,7 @@ export const CinematicVideo: React.FC<CinematicVideoProps> = ({
       ref={containerRef}
       onMouseEnter={() => setCursorVariant(isPlaying ? 'pause' : 'play')}
       onMouseLeave={resetCursor}
-      className={`relative overflow-hidden rounded-xl bg-[#F5F2EA] border border-[#EAE4D6] shadow-sm group cursor-pointer ${className}`}
+      className={`relative overflow-hidden rounded-xl bg-[#FAF8F5] border border-[#EAE4D6] shadow-sm group cursor-pointer ${className}`}
       onClick={togglePlay}
     >
       <div className={`relative w-full ${aspectClass} overflow-hidden`}>
@@ -192,14 +192,14 @@ export const CinematicVideo: React.FC<CinematicVideoProps> = ({
           <div className="flex items-center gap-2">
             <button
               onClick={togglePlay}
-              className="p-3 rounded-full bg-[#1A1C1E]/80 hover:bg-[#1E5E45] backdrop-blur-md border border-white/15 text-white transition-colors cursor-pointer"
+              className="p-3 rounded-full bg-[#1A1C1E]/80 hover:bg-[#1C443B] backdrop-blur-md border border-white/15 text-white transition-colors cursor-pointer"
               aria-label={isPlaying ? 'Pause' : 'Play'}
             >
               {isPlaying ? <Pause className="w-4 h-4" /> : <Play className="w-4 h-4 fill-current" />}
             </button>
             <button
               onClick={toggleMute}
-              className="p-3 rounded-full bg-[#1A1C1E]/80 hover:bg-[#1E5E45] backdrop-blur-md border border-white/15 text-white transition-colors cursor-pointer"
+              className="p-3 rounded-full bg-[#1A1C1E]/80 hover:bg-[#1C443B] backdrop-blur-md border border-white/15 text-white transition-colors cursor-pointer"
               aria-label={isMuted ? 'Unmute' : 'Mute'}
             >
               {isMuted ? <VolumeX className="w-4 h-4" /> : <Volume2 className="w-4 h-4" />}

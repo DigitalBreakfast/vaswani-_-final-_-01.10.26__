@@ -22,7 +22,7 @@ export const Breadcrumbs: React.FC<{
         const isLast = index === items.length - 1;
         return (
           <React.Fragment key={index}>
-            {index > 0 && <span className="text-[#8990A0]">/</span>}
+            {index > 0 && <span className="text-[#6C7382]">/</span>}
             {isLast ? (
               <span className="text-[#1A1C1E] font-semibold tracking-wide" aria-current="page">
                 {item.label}
@@ -32,7 +32,7 @@ export const Breadcrumbs: React.FC<{
                 href={item.href || '#'}
                 onMouseEnter={() => setCursorVariant('pointer')}
                 onMouseLeave={resetCursor}
-                className="hover:text-[#1E5E45] transition-colors tracking-wide"
+                className="hover:text-[#1C443B] transition-colors tracking-wide"
               >
                 {item.label}
               </a>
@@ -56,7 +56,7 @@ export const BackButton: React.FC<{
   const { setCursorVariant, resetCursor } = useCursor();
 
   const content = (
-    <span className="inline-flex items-center gap-2 font-sans text-[16px] md:text-[17px] lg:text-[18px] uppercase tracking-wide text-[#6C7382] hover:text-[#1E5E45] transition-colors group font-semibold">
+    <span className="inline-flex items-center gap-2 font-sans text-[16px] md:text-[17px] lg:text-[18px] uppercase tracking-wide text-[#6C7382] hover:text-[#1C443B] transition-colors group font-semibold">
       <ArrowLeft className="w-4 h-4 transform transition-transform group-hover:-translate-x-1" />
       <span>{label}</span>
     </span>
@@ -106,7 +106,7 @@ export const Pagination: React.FC<{
         onClick={() => onPageChange(currentPage - 1)}
         onMouseEnter={() => setCursorVariant('pointer')}
         onMouseLeave={resetCursor}
-        className="flex items-center gap-2 uppercase tracking-wide text-[#1A1C1E] disabled:opacity-30 disabled:pointer-events-none hover:text-[#1E5E45] transition-colors cursor-pointer font-semibold"
+        className="flex items-center gap-2 uppercase tracking-wide text-[#1A1C1E] disabled:opacity-30 disabled:pointer-events-none hover:text-[#1C443B] transition-colors cursor-pointer font-semibold"
       >
         <ChevronLeft className="w-5 h-5" />
         <span className="hidden sm:inline">Previous</span>
@@ -125,7 +125,7 @@ export const Pagination: React.FC<{
               onMouseLeave={resetCursor}
               className={`w-11 h-11 rounded-full font-sans font-semibold transition-all cursor-pointer flex items-center justify-center ${
                 isActive
-                  ? 'bg-[#1E5E45] text-[#FAF8F5] shadow-xs'
+                  ? 'bg-[#1C443B] text-[#FAF8F5] shadow-xs'
                   : 'bg-transparent text-[#6C7382] hover:text-[#1A1C1E] hover:bg-[#FAF8F5]'
               }`}
             >
@@ -141,7 +141,7 @@ export const Pagination: React.FC<{
         onClick={() => onPageChange(currentPage + 1)}
         onMouseEnter={() => setCursorVariant('pointer')}
         onMouseLeave={resetCursor}
-        className="flex items-center gap-2 uppercase tracking-wide text-[#1A1C1E] disabled:opacity-30 disabled:pointer-events-none hover:text-[#1E5E45] transition-colors cursor-pointer font-semibold"
+        className="flex items-center gap-2 uppercase tracking-wide text-[#1A1C1E] disabled:opacity-30 disabled:pointer-events-none hover:text-[#1C443B] transition-colors cursor-pointer font-semibold"
       >
         <span className="hidden sm:inline">Next</span>
         <ChevronRight className="w-5 h-5" />
@@ -175,7 +175,7 @@ export const PrevNextProjectNav: React.FC<{
           href={prevProject.href}
           onMouseEnter={() => setCursorVariant('pointer')}
           onMouseLeave={resetCursor}
-          className="group p-6 rounded-xl bg-white hover:bg-[#FAF8F5] border border-[#EAE4D6] hover:border-[#1E5E45]/40 transition-all duration-300 flex items-center gap-4 cursor-pointer"
+          className="group p-6 rounded-xl bg-white hover:bg-[#FAF8F5] border border-[#EAE4D6] hover:border-[#1C443B]/40 transition-all duration-300 flex items-center gap-4 cursor-pointer"
         >
           <img
             src={prevProject.image}
@@ -184,12 +184,12 @@ export const PrevNextProjectNav: React.FC<{
           />
           <div className="space-y-1 font-sans">
             <span className="text-[16px] uppercase text-[#6C7382] tracking-wider flex items-center gap-1.5 font-medium">
-              <ArrowLeft className="w-4 h-4 text-[#1E5E45]" /> Previous Project
+              <ArrowLeft className="w-4 h-4 text-[#1C443B]" /> Previous Project
             </span>
-            <h4 className="font-editorial text-[24px] sm:text-[28px] font-normal text-[#1A1C1E] group-hover:text-[#1E5E45] transition-colors leading-snug">
+            <h4 className="font-editorial text-[24px] sm:text-[28px] font-normal text-[#1A1C1E] group-hover:text-[#1C443B] transition-colors leading-snug">
               {prevProject.title}
             </h4>
-            <span className="text-[16px] text-[#8990A0]">{prevProject.category}</span>
+            <span className="text-[16px] text-[#6C7382]">{prevProject.category}</span>
           </div>
         </a>
       ) : <div />}
@@ -200,16 +200,16 @@ export const PrevNextProjectNav: React.FC<{
           href={nextProject.href}
           onMouseEnter={() => setCursorVariant('pointer')}
           onMouseLeave={resetCursor}
-          className="group p-6 rounded-xl bg-white hover:bg-[#FAF8F5] border border-[#EAE4D6] hover:border-[#1E5E45]/40 transition-all duration-300 flex items-center justify-end text-right gap-4 cursor-pointer"
+          className="group p-6 rounded-xl bg-white hover:bg-[#FAF8F5] border border-[#EAE4D6] hover:border-[#1C443B]/40 transition-all duration-300 flex items-center justify-end text-right gap-4 cursor-pointer"
         >
           <div className="space-y-1 font-sans">
             <span className="text-[16px] uppercase text-[#6C7382] tracking-wider flex items-center justify-end gap-1.5 font-medium">
-              Next Project <ArrowRight className="w-4 h-4 text-[#1E5E45]" />
+              Next Project <ArrowRight className="w-4 h-4 text-[#1C443B]" />
             </span>
-            <h4 className="font-editorial text-[24px] sm:text-[28px] font-normal text-[#1A1C1E] group-hover:text-[#1E5E45] transition-colors leading-snug">
+            <h4 className="font-editorial text-[24px] sm:text-[28px] font-normal text-[#1A1C1E] group-hover:text-[#1C443B] transition-colors leading-snug">
               {nextProject.title}
             </h4>
-            <span className="text-[16px] text-[#8990A0]">{nextProject.category}</span>
+            <span className="text-[16px] text-[#6C7382]">{nextProject.category}</span>
           </div>
           <img
             src={nextProject.image}

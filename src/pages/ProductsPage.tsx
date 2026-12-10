@@ -29,7 +29,7 @@ const getProjectImageStyle = (
     case 'vastu':
       // Vaswani Vastu: Slender 18-storey tower.
       // object-fit: contain preserves 100% of the building height from ground car to curved apex roof cap with zero cropping.
-      return { objectFit: 'contain', objectPosition: 'center center', background: '#F4F1EA' };
+      return { objectFit: 'contain', objectPosition: 'center center', background: '#FAF8F5' };
 
     case '36-ab':
       // Vaswani 36 AB: Natively 3:4 portrait photograph (1760x2352).
@@ -96,7 +96,7 @@ const getProjectImageStyle = (
       return { objectFit: 'cover', objectPosition: '45% 65%' };
 
     default:
-      return { objectFit: 'cover', objectPosition: 'center center', background: '#F4F1EA' };
+      return { objectFit: 'cover', objectPosition: 'center center', background: '#FAF8F5' };
   }
 };
 
@@ -227,7 +227,7 @@ export const ProductsPage: React.FC = () => {
                     {isActive && (
                       <motion.div
                         layoutId="activePortfolioTabPill"
-                        className="absolute inset-0 rounded-full bg-[#1C443B] shadow-[0_4px_14px_rgba(28,68,59,0.22)] border border-[#8E6B47]/30"
+                        className="absolute inset-0 rounded-full bg-[#1C443B] shadow-[0_4px_14px_rgba(28,68,59,0.22)] border border-[#9E6D38]/30"
                         transition={{ type: 'spring', stiffness: 420, damping: 32 }}
                       />
                     )}
@@ -235,7 +235,7 @@ export const ProductsPage: React.FC = () => {
                     <span
                       className={`relative z-10 text-[12px] sm:text-[12px] font-mono px-2 py-0.5 rounded-full transition-colors ${
                         isActive
-                          ? 'bg-[#8E6B47]/30 text-[#E8DFD1] border border-[#8E6B47]/30'
+                          ? 'bg-[#9E6D38]/30 text-[#EAE4D6] border border-[#9E6D38]/30'
                           : 'bg-[#1C443B]/[0.07] text-[#1C443B]/60'
                       }`}
                     >
@@ -265,7 +265,7 @@ export const ProductsPage: React.FC = () => {
                   className="group rounded-[24px] sm:rounded-[28px] overflow-hidden bg-white border border-[#1C443B]/10 hover:border-[#1C443B]/30 hover:shadow-2xl transition-all duration-500 cursor-pointer flex flex-col justify-between"
                 >
                   {/* 1. Large Architectural Photograph (Universal 3:4 Vertical Portrait ~65-70% of Card) */}
-                  <div className="relative w-full aspect-[3/4] bg-[#F4F1EA] overflow-hidden">
+                  <div className="relative w-full aspect-[3/4] bg-[#FAF8F5] overflow-hidden">
                     <img
                       src={project.image}
                       alt={project.name}
@@ -276,7 +276,7 @@ export const ProductsPage: React.FC = () => {
                       } transition-transform duration-700 ease-out group-hover:scale-[1.02]`}
                       style={{
                         objectPosition: projectImageStyle.objectPosition,
-                        backgroundColor: projectImageStyle.background || '#F4F1EA',
+                        backgroundColor: projectImageStyle.background || '#FAF8F5',
                       }}
                       loading="lazy"
                     />
@@ -302,13 +302,13 @@ export const ProductsPage: React.FC = () => {
                   <div className="p-4 sm:p-5 space-y-3 flex-1 flex flex-col justify-between bg-white">
                     <div className="space-y-1">
                       {/* 2. Project Name */}
-                      <h3 className="font-editorial text-[24px] sm:text-[26px] lg:text-[28px] font-light text-[#1C443B] group-hover:text-[#8E6B47] transition-colors leading-[1.15] tracking-tight">
+                      <h3 className="font-editorial text-[24px] sm:text-[26px] lg:text-[28px] font-light text-[#1C443B] group-hover:text-[#9E6D38] transition-colors leading-[1.15] tracking-tight">
                         {project.name}
                       </h3>
 
                       {/* 3. Location */}
                       <div className="flex items-center gap-1.5 text-[13px] sm:text-[13.5px] font-sans text-[#1C443B]/65">
-                        <MapPin className="w-3.5 h-3.5 text-[#8E6B47] shrink-0" />
+                        <MapPin className="w-3.5 h-3.5 text-[#9E6D38] shrink-0" />
                         <span>{project.location}</span>
                       </div>
                     </div>
@@ -358,7 +358,7 @@ export const ProductsPage: React.FC = () => {
                       )}
 
                       {/* 5. View Project Details Link */}
-                      <div className="pt-2 border-t border-[#1C443B]/10 text-[12px] sm:text-[12.5px] font-sans font-medium text-[#1C443B] group-hover:text-[#8E6B47] flex items-center justify-between transition-colors">
+                      <div className="pt-2 border-t border-[#1C443B]/10 text-[12px] sm:text-[12.5px] font-sans font-medium text-[#1C443B] group-hover:text-[#9E6D38] flex items-center justify-between transition-colors">
                         <span>
                           {project.externalUrl
                             ? 'Visit Seascape Website'
@@ -427,21 +427,21 @@ export const ProductsPage: React.FC = () => {
 
               {/* Header: Project Name & Location */}
               <div className="space-y-2 mb-5 pr-10">
-                <span className="font-sans text-[12px] sm:text-[12px] tracking-[0.2em] uppercase text-[#8E6B47] font-semibold block">
+                <span className="font-sans text-[12px] sm:text-[12px] tracking-[0.2em] uppercase text-[#9E6D38] font-semibold block">
                   {selectedProject.category} • {selectedProject.year || selectedProject.completedYear}
                 </span>
                 <h3 className="font-editorial text-[34px] sm:text-[42px] md:text-[48px] font-light text-[#1C443B] leading-[1.1] tracking-tight">
                   {selectedProject.name}
                 </h3>
                 <div className="flex items-start gap-2 text-[14px] sm:text-[15px] font-sans text-[#1C443B]/75 pt-1">
-                  <MapPin className="w-4 h-4 text-[#8E6B47] shrink-0 mt-0.5" />
+                  <MapPin className="w-4 h-4 text-[#9E6D38] shrink-0 mt-0.5" />
                   <span>{selectedProject.location}</span>
                 </div>
               </div>
 
               {/* Vertical Architectural Project Elevation Showcase */}
-              <div className="w-full max-w-[460px] sm:max-w-[480px] mx-auto aspect-[3/4] sm:aspect-[4/5] max-h-[500px] sm:max-h-[540px] rounded-[22px] sm:rounded-[26px] overflow-hidden mb-6 bg-[#ECE8DF] border border-[#1C443B]/12 flex items-center justify-center relative p-3 sm:p-4 shadow-[inset_0_2px_8px_rgba(28,68,59,0.04)]">
-                <div className="absolute inset-0 bg-gradient-to-b from-[#FAF8F5]/90 via-[#ECE8DF] to-[#E2DDD2] pointer-events-none" />
+              <div className="w-full max-w-[460px] sm:max-w-[480px] mx-auto aspect-[3/4] sm:aspect-[4/5] max-h-[500px] sm:max-h-[540px] rounded-[22px] sm:rounded-[26px] overflow-hidden mb-6 bg-[#EAE4D6] border border-[#1C443B]/12 flex items-center justify-center relative p-3 sm:p-4 shadow-[inset_0_2px_8px_rgba(28,68,59,0.04)]">
+                <div className="absolute inset-0 bg-gradient-to-b from-[#FAF8F5]/90 via-[#EAE4D6] to-[#EAE4D6] pointer-events-none" />
                 <img
                   src={selectedProject.image}
                   alt={selectedProject.name}
@@ -521,9 +521,9 @@ export const ProductsPage: React.FC = () => {
 
                   {/* MahaRERA Registration Number (where provided) */}
                   {selectedProject.reraNumber && (
-                    <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-1 px-5 sm:px-6 py-3.5 bg-[#8E6B47]/[0.03]">
+                    <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-1 px-5 sm:px-6 py-3.5 bg-[#9E6D38]/[0.03]">
                       <span className="text-[#1C443B]/65 font-medium">MahaRERA Registration No.</span>
-                      <span className="font-semibold text-[#8E6B47] font-mono tracking-wider">
+                      <span className="font-semibold text-[#9E6D38] font-mono tracking-wider">
                         {selectedProject.reraNumber}
                       </span>
                     </div>
@@ -548,7 +548,7 @@ export const ProductsPage: React.FC = () => {
                     href={selectedProject.externalUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-[#1C443B] hover:bg-[#1C3D35] text-white font-sans text-[13px] sm:text-[14px] tracking-wide uppercase font-semibold transition-all cursor-pointer shadow-sm"
+                    className="inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-[#1C443B] hover:bg-[#1C443B] text-white font-sans text-[13px] sm:text-[14px] tracking-wide uppercase font-semibold transition-all cursor-pointer shadow-sm"
                   >
                     <span>Visit Official Seascape Website</span>
                     <ExternalLink className="w-4 h-4" />
@@ -559,7 +559,7 @@ export const ProductsPage: React.FC = () => {
                       setSelectedProject(null);
                       openEnquiryDrawer();
                     }}
-                    className="px-7 py-3.5 rounded-full bg-[#1C443B] hover:bg-[#1C3D35] text-white font-sans text-[13px] sm:text-[14px] tracking-wide uppercase font-semibold transition-all cursor-pointer shadow-sm"
+                    className="px-7 py-3.5 rounded-full bg-[#1C443B] hover:bg-[#1C443B] text-white font-sans text-[13px] sm:text-[14px] tracking-wide uppercase font-semibold transition-all cursor-pointer shadow-sm"
                   >
                     Enquire About {selectedProject.name}
                   </button>

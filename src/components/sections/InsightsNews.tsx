@@ -87,7 +87,7 @@ export const InsightsNews: React.FC = () => {
   return (
     <section
       id="insights-news"
-      className="relative w-full bg-[#FAF8F5] text-[#135A5C] py-16 sm:py-20 lg:py-24 px-6 sm:px-10 lg:px-16 select-none overflow-hidden border-t border-[#135A5C]/10"
+      className="relative w-full bg-[#FAF8F5] text-[#1C443B] py-16 sm:py-20 lg:py-24 px-6 sm:px-10 lg:px-16 select-none overflow-hidden border-t border-[#1C443B]/10"
       aria-label="Vaswani Insights & News"
     >
       <div className="w-full max-w-[1440px] mx-auto space-y-10 sm:space-y-12">
@@ -95,10 +95,10 @@ export const InsightsNews: React.FC = () => {
         {/* ========================================================================= */}
         {/* SECTION HEADER: Compact, Clean Eyebrow & Title                            */}
         {/* ========================================================================= */}
-        <div className="pb-6 border-b border-[#135A5C]/12">
-          <h2 className="font-editorial text-[34px] sm:text-[42px] lg:text-[48px] font-light leading-[1.1] tracking-tight text-[#135A5C]">
+        <div className="pb-6 border-b border-[#1C443B]/12">
+          <h2 className="font-editorial text-[34px] sm:text-[42px] lg:text-[48px] font-light leading-[1.1] tracking-tight text-[#1C443B]">
             Insights. Trends.{' '}
-            <span className="italic font-editorial text-[#C4A265]">
+            <span className="italic font-editorial text-[#9E6D38]">
               Perspectives.
             </span>
           </h2>
@@ -118,7 +118,7 @@ export const InsightsNews: React.FC = () => {
               onClick={() => setSelectedArticle(article)}
               onMouseEnter={() => setCursorVariant('pointer')}
               onMouseLeave={resetCursor}
-              className="group flex flex-col justify-between bg-white border border-[#135A5C]/10 rounded-2xl p-5 sm:p-6 hover:border-[#135A5C]/30 hover:shadow-[0_12px_36px_rgba(19,90,92,0.06)] hover:-translate-y-1 transition-all duration-500 cursor-pointer"
+              className="group flex flex-col justify-between bg-white border border-[#1C443B]/10 rounded-2xl p-5 sm:p-6 hover:border-[#1C443B]/30 hover:shadow-[0_12px_36px_rgba(28,68,59,0.06)] hover:-translate-y-1 transition-all duration-500 cursor-pointer"
             >
               <div className="space-y-4">
                 {/* Visual Thumbnail */}
@@ -133,22 +133,22 @@ export const InsightsNews: React.FC = () => {
 
                 {/* Headline & Excerpt */}
                 <div className="space-y-2">
-                  <h3 className="font-editorial text-[20px] sm:text-[22px] lg:text-[24px] text-[#135A5C] font-normal leading-[1.25] tracking-tight group-hover:text-[#1C443B] transition-colors">
+                  <h3 className="font-editorial text-[20px] sm:text-[22px] lg:text-[24px] text-[#1C443B] font-normal leading-[1.25] tracking-tight group-hover:text-[#1C443B] transition-colors">
                     {article.title}
                   </h3>
 
-                  <p className="font-sans text-[13px] text-[#135A5C]/65 font-light leading-relaxed line-clamp-2">
+                  <p className="font-sans text-[13px] text-[#1C443B]/65 font-light leading-relaxed line-clamp-2">
                     {article.excerpt}
                   </p>
                 </div>
               </div>
 
               {/* Read Action Line */}
-              <div className="pt-4 mt-4 border-t border-[#135A5C]/8 flex items-center justify-between text-[#135A5C]">
-                <span className="font-sans text-[12px] uppercase tracking-wider font-medium group-hover:text-[#C4A265] transition-colors">
+              <div className="pt-4 mt-4 border-t border-[#1C443B]/8 flex items-center justify-between text-[#1C443B]">
+                <span className="font-sans text-[12px] uppercase tracking-wider font-medium group-hover:text-[#9E6D38] transition-colors">
                   Read Dispatch
                 </span>
-                <div className="w-7 h-7 rounded-full border border-[#135A5C]/15 group-hover:border-[#135A5C] group-hover:bg-[#135A5C] group-hover:text-white flex items-center justify-center transition-all duration-300">
+                <div className="w-7 h-7 rounded-full border border-[#1C443B]/15 group-hover:border-[#1C443B] group-hover:bg-[#1C443B] group-hover:text-white flex items-center justify-center transition-all duration-300">
                   <ArrowRight className="w-3.5 h-3.5 transition-transform duration-300 group-hover:translate-x-0.5" />
                 </div>
               </div>
@@ -173,7 +173,7 @@ export const InsightsNews: React.FC = () => {
                 modalScrollRef.current.scrollTop += e.deltaY;
               }
             }}
-            className="fixed inset-0 z-50 bg-[#135A5C]/85 backdrop-blur-md flex items-center justify-center p-4 sm:p-8 cursor-pointer"
+            className="fixed inset-0 z-50 bg-[#1C443B]/85 backdrop-blur-md flex items-center justify-center p-4 sm:p-8 cursor-pointer"
           >
             <motion.div
               ref={modalScrollRef}
@@ -187,11 +187,11 @@ export const InsightsNews: React.FC = () => {
               initial={{ scale: 0.95, y: 20 }}
               animate={{ scale: 1, y: 0 }}
               exit={{ scale: 0.95, y: 20 }}
-              className="relative w-full max-w-2xl bg-[#F8F6F2] rounded-[32px] overflow-y-auto overscroll-contain p-8 sm:p-12 shadow-2xl text-[#135A5C] space-y-6 max-h-[90vh] cursor-default"
+              className="relative w-full max-w-2xl bg-[#FAF8F5] rounded-[32px] overflow-y-auto overscroll-contain p-8 sm:p-12 shadow-2xl text-[#1C443B] space-y-6 max-h-[90vh] cursor-default"
             >
               <button
                 onClick={() => setSelectedArticle(null)}
-                className="absolute top-6 right-6 p-2.5 rounded-full border border-[#135A5C]/20 hover:border-[#135A5C] text-[#135A5C] cursor-pointer transition-colors"
+                className="absolute top-6 right-6 p-2.5 rounded-full border border-[#1C443B]/20 hover:border-[#1C443B] text-[#1C443B] cursor-pointer transition-colors"
                 aria-label="Close article modal"
               >
                 <X className="w-5 h-5" />
@@ -201,7 +201,7 @@ export const InsightsNews: React.FC = () => {
                 <span className="font-sans text-[13px] md:text-[14px] tracking-wide uppercase text-[#1C443B] font-semibold">
                   {selectedArticle.category} • {selectedArticle.readTime}
                 </span>
-                <h3 className="font-editorial text-[26px] md:text-[32px] lg:text-[36px] text-[#135A5C] leading-[1.15] tracking-tight font-light">
+                <h3 className="font-editorial text-[26px] md:text-[32px] lg:text-[36px] text-[#1C443B] leading-[1.15] tracking-tight font-light">
                   {selectedArticle.title}
                 </h3>
               </div>
@@ -214,16 +214,16 @@ export const InsightsNews: React.FC = () => {
                 />
               </div>
 
-              <div className="space-y-4 font-sans text-[16px] md:text-[17px] lg:text-[18px] text-[#4A6358] font-light leading-relaxed">
+              <div className="space-y-4 font-sans text-[16px] md:text-[17px] lg:text-[18px] text-[#1C443B] font-light leading-relaxed">
                 {selectedArticle.fullContent.map((paragraph, pIdx) => (
                   <p key={pIdx}>{paragraph}</p>
                 ))}
               </div>
 
-              <div className="pt-4 border-t border-[#135A5C]/10 flex justify-end">
+              <div className="pt-4 border-t border-[#1C443B]/10 flex justify-end">
                 <button
                   onClick={() => setSelectedArticle(null)}
-                  className="px-7 py-3 rounded-full bg-[#1C443B] text-white font-sans text-[16px] md:text-[17px] lg:text-[18px] tracking-wide uppercase cursor-pointer hover:bg-[#1C3D35] transition-colors"
+                  className="px-7 py-3 rounded-full bg-[#1C443B] text-white font-sans text-[16px] md:text-[17px] lg:text-[18px] tracking-wide uppercase cursor-pointer hover:bg-[#1C443B] transition-colors"
                 >
                   Close Story
                 </button>

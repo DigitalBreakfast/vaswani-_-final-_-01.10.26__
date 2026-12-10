@@ -145,7 +145,7 @@ export const Header: React.FC = () => {
               onClick={openEnquiryDrawer}
               onMouseEnter={() => setCursorVariant('pointer')}
               onMouseLeave={resetCursor}
-              className="relative px-5 sm:px-6 py-2.5 rounded-full select-none cursor-pointer outline-none focus-visible:outline-none flex items-center justify-center transition-colors duration-300 ease-[cubic-bezier(0.16,1,0.3,1)] bg-[#1C443B] text-[#FAF8F5] shadow-[0_8px_24px_rgba(28,68,59,0.25)] hover:bg-[#143328]"
+              className="relative px-5 sm:px-6 py-2.5 rounded-full select-none cursor-pointer outline-none focus-visible:outline-none flex items-center justify-center transition-colors duration-300 ease-[cubic-bezier(0.16,1,0.3,1)] bg-[#1C443B] text-[#FAF8F5] shadow-[0_8px_24px_rgba(28,68,59,0.25)] hover:bg-[#1C443B]"
             >
               <span className="text-[13px] sm:text-[13.5px] lg:text-[14px] font-medium tracking-[0.04em] transition-colors duration-200 leading-none">
                 Enquire

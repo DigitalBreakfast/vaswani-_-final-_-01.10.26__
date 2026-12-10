@@ -117,7 +117,7 @@ export const VideoTestimonials: React.FC = () => {
         {/* Section Header */}
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12 sm:mb-16 pb-6 border-b border-white/10">
           <div className="max-w-[760px] space-y-3">
-            <span className="font-sans text-[12px] sm:text-[13px] tracking-[0.25em] uppercase text-[#C4A265] font-semibold block">
+            <span className="font-sans text-[12px] sm:text-[13px] tracking-[0.25em] uppercase text-[#D7C2A3] font-semibold block">
               VOICES OF OUR RESIDENTS
             </span>
             <h2 className="font-editorial text-[38px] sm:text-[50px] lg:text-[62px] font-light leading-[1.08] text-white tracking-tight">
@@ -126,7 +126,7 @@ export const VideoTestimonials: React.FC = () => {
           </div>
 
           <div className="shrink-0 flex items-center gap-2 text-[13px] font-sans text-white/70 uppercase tracking-wider">
-            <span className="inline-block w-2 h-2 rounded-full bg-[#C4A265] animate-pulse" />
+            <span className="inline-block w-2 h-2 rounded-full bg-[#D7C2A3] animate-pulse" />
             <span>Their Experience. Our Reward.</span>
           </div>
         </div>
@@ -189,14 +189,14 @@ export const VideoTestimonials: React.FC = () => {
 
                   {/* Center Play Button Overlay */}
                   <div className="absolute inset-0 flex items-center justify-center z-10">
-                    <div className="w-14 h-14 sm:w-16 sm:h-16 rounded-full bg-white/15 backdrop-blur-md border border-white/30 group-hover:border-white group-hover:bg-[#C4A265] text-white group-hover:text-[#0B1E1A] flex items-center justify-center transition-all duration-300 shadow-lg group-hover:scale-110">
+                    <div className="w-14 h-14 sm:w-16 sm:h-16 rounded-full bg-white/15 backdrop-blur-md border border-white/30 group-hover:border-white group-hover:bg-[#D7C2A3] text-white group-hover:text-[#061D19] flex items-center justify-center transition-all duration-300 shadow-lg group-hover:scale-110">
                       <Play className="w-6 h-6 fill-current ml-1 transition-colors" />
                     </div>
                   </div>
 
                   {/* Bottom Project Tag on Preview */}
                   <div className="absolute bottom-3 left-4 right-4 z-10 flex items-center justify-between text-white/90">
-                    <span className="font-sans text-[12px] uppercase tracking-[0.18em] font-medium text-[#C4A265]">
+                    <span className="font-sans text-[12px] uppercase tracking-[0.18em] font-medium text-[#D7C2A3]">
                       {item.project}
                     </span>
                     <span className="text-[12px] font-sans text-white/60 uppercase tracking-wider">
@@ -212,12 +212,12 @@ export const VideoTestimonials: React.FC = () => {
                       {item.resident}
                     </h4>
                     <div className="flex items-center gap-1.5 text-[12px] font-sans text-white/60 mt-0.5">
-                      <MapPin className="w-3 h-3 text-[#C4A265] shrink-0" />
+                      <MapPin className="w-3 h-3 text-[#D7C2A3] shrink-0" />
                       <span>{item.location}</span>
                     </div>
                   </div>
 
-                  <span className="font-sans text-[12px] uppercase tracking-wider text-white/80 font-medium group-hover:text-[#C4A265] flex items-center gap-1 transition-colors">
+                  <span className="font-sans text-[12px] uppercase tracking-wider text-white/80 font-medium group-hover:text-[#D7C2A3] flex items-center gap-1 transition-colors">
                     <span>Watch</span>
                     <span className="transition-transform duration-300 group-hover:translate-x-1">→</span>
                   </span>

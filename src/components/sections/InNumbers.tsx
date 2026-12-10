@@ -8,7 +8,7 @@ interface InNumbersProps {
 }
 
 // Hairline dividers: a 2x2 grid below lg, a single row of four from lg up.
-const LINE = 'border-[#135A5C]/12';
+const LINE = 'border-[#1C443B]/12';
 const DIVIDERS = [
   '',
   `border-l ${LINE}`,
@@ -92,7 +92,7 @@ export const InNumbers: React.FC<InNumbersProps> = ({ className = '' }) => {
     <section
       id="in-numbers"
       ref={containerRef}
-      className={`relative w-full bg-[#EFECE6] border-y border-[#135A5C]/12 text-[#135A5C] py-10 sm:py-12 lg:py-14 select-none overflow-hidden ${className}`}
+      className={`relative w-full bg-[#EAE4D6] border-y border-[#1C443B]/12 text-[#1C443B] py-10 sm:py-12 lg:py-14 select-none overflow-hidden ${className}`}
       aria-label="Vaswani Legacy In Numbers"
     >
       <div className="w-full max-w-[1440px] mx-auto px-6 sm:px-10 lg:px-16">
@@ -123,10 +123,10 @@ export const InNumbers: React.FC<InNumbersProps> = ({ className = '' }) => {
                 <div>
                   {/* Metric Numeral */}
                   <div className="flex items-baseline mb-1">
-                    <span className="font-editorial text-[40px] sm:text-[52px] lg:text-[64px] font-light leading-none tracking-tight text-[#135A5C]">
+                    <span className="font-editorial text-[40px] sm:text-[52px] lg:text-[64px] font-light leading-none tracking-tight text-[#1C443B]">
                       {item.numeral}
                       {item.suffix && (
-                        <span className="font-editorial font-light text-[#C4A265] ml-0.5">
+                        <span className="font-editorial font-light text-[#9E6D38] ml-0.5">
                           {item.suffix}
                         </span>
                       )}
@@ -134,13 +134,13 @@ export const InNumbers: React.FC<InNumbersProps> = ({ className = '' }) => {
                   </div>
 
                   {/* Metric Label */}
-                  <p className="font-sans text-[12px] sm:text-[13px] tracking-[0.2em] uppercase text-[#135A5C] font-semibold leading-snug">
+                  <p className="font-sans text-[12px] sm:text-[13px] tracking-[0.2em] uppercase text-[#1C443B] font-semibold leading-snug">
                     {item.label}
                   </p>
                 </div>
 
                 {/* Subtitle */}
-                <p className="font-sans text-[12px] text-[#135A5C]/60 mt-1.5 leading-relaxed hidden md:block">
+                <p className="font-sans text-[12px] text-[#1C443B]/60 mt-1.5 leading-relaxed hidden md:block">
                   {item.sublabel}
                 </p>
               </motion.div>

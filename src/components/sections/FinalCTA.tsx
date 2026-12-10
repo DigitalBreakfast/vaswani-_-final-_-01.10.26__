@@ -22,8 +22,8 @@ export const FinalCTA: React.FC = () => {
           className="w-full h-full object-cover object-center scale-105"
         />
         {/* Sleek multi-stage contrast gradient overlay */}
-        <div className="absolute inset-0 bg-[#061A16]/80 backdrop-blur-[1px]" />
-        <div className="absolute inset-0 bg-gradient-to-t from-[#041310] via-transparent to-[#061A16]/80" />
+        <div className="absolute inset-0 bg-[#061D19]/80 backdrop-blur-[1px]" />
+        <div className="absolute inset-0 bg-gradient-to-t from-[#061D19] via-transparent to-[#061D19]/80" />
       </div>
 
       <div className="relative z-10 w-full max-w-[1100px] mx-auto text-center flex flex-col items-center justify-center space-y-8">
@@ -36,8 +36,8 @@ export const FinalCTA: React.FC = () => {
           transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
           className="flex items-center gap-2.5"
         >
-          <span className="w-1.5 h-1.5 rounded-full bg-[#C4A265]" />
-          <span className="font-sans text-xs tracking-[0.3em] uppercase text-[#C4A265] font-medium">
+          <span className="w-1.5 h-1.5 rounded-full bg-[#D7C2A3]" />
+          <span className="font-sans text-xs tracking-[0.3em] uppercase text-[#D7C2A3] font-medium">
             BEGIN YOUR HOME SEARCH HERE.
           </span>
         </motion.div>
@@ -51,7 +51,7 @@ export const FinalCTA: React.FC = () => {
           className="font-editorial text-[40px] sm:text-[54px] lg:text-[68px] xl:text-[76px] font-light leading-[1.06] tracking-tight text-white max-w-4xl"
         >
           Explore, Experience &amp;{' '}
-          <span className="italic font-editorial font-normal text-[#E8D6C5]">
+          <span className="italic font-editorial font-normal text-[#D7C2A3]">
             Discover Our Exceptional Properties.
           </span>
         </motion.h2>

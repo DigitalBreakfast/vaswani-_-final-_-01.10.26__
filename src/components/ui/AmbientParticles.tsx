@@ -38,7 +38,7 @@ export const AmbientParticles: React.FC<{
     // Warm ivory, subtle emerald, and soft sunlight particles
     const particleColors = [
       '234, 228, 214', // Warm Ivory (#EAE4D6)
-      '30, 94, 69',    // Deep Sea Green (#1E5E45)
+      '30, 94, 69',    // Deep Sea Green (#1C443B)
       '104, 194, 159', // Mint Accent (#68C29F)
       '255, 250, 240', // Sunlight White
     ];

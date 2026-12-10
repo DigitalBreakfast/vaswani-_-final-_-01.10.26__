@@ -24,7 +24,7 @@ export const TypographySpecimen: React.FC = () => {
     <div className="space-y-12 select-none">
       {/* Header Intro */}
       <div className="space-y-4">
-        <span className="font-sans text-[16px] md:text-[17px] lg:text-[18px] uppercase tracking-wide text-[#1E5E45] font-semibold block">
+        <span className="font-sans text-[16px] md:text-[17px] lg:text-[18px] uppercase tracking-wide text-[#1C443B] font-semibold block">
           Vaswani Editorial Typography System
         </span>
         <HeroDisplay>
@@ -48,8 +48,8 @@ export const TypographySpecimen: React.FC = () => {
             onClick={() => setActiveTab(tab.id as any)}
             className={`px-5 py-3 rounded-full font-sans text-[16px] md:text-[17px] lg:text-[18px] uppercase tracking-wide transition-all cursor-pointer ${
               activeTab === tab.id
-                ? 'bg-[#1E5E45] text-[#FAF8F5] shadow-sm font-semibold'
-                : 'bg-white text-[#525866] hover:text-[#1A1C1E] border border-[#EAE4D6]'
+                ? 'bg-[#1C443B] text-[#FAF8F5] shadow-sm font-semibold'
+                : 'bg-white text-[#6C7382] hover:text-[#1A1C1E] border border-[#EAE4D6]'
             }`}
           >
             {tab.label}
@@ -67,20 +67,20 @@ export const TypographySpecimen: React.FC = () => {
             <div className="p-8 sm:p-10 rounded-2xl bg-white border border-[#EAE4D6] shadow-sm space-y-6 flex flex-col justify-between relative overflow-hidden">
               <div className="space-y-4">
                 <div className="flex items-center justify-between">
-                  <span className="px-3.5 py-1 rounded-full bg-[#1E5E45]/10 text-[#1E5E45] font-sans text-[16px] md:text-[17px] lg:text-[18px] uppercase tracking-wide font-semibold">
+                  <span className="px-3.5 py-1 rounded-full bg-[#1C443B]/10 text-[#1C443B] font-sans text-[16px] md:text-[17px] lg:text-[18px] uppercase tracking-wide font-semibold">
                     Editorial Headings
                   </span>
-                  <span className="font-sans text-[16px] text-[#8990A0]">Level 01 & Level 02</span>
+                  <span className="font-sans text-[16px] text-[#6C7382]">Level 01 & Level 02</span>
                 </div>
                 <h3 className="font-editorial text-[36px] md:text-[44px] lg:text-[56px] font-light text-[#1A1C1E] leading-[1.1]">
                   Cormorant Garamond
                 </h3>
-                <p className="font-sans text-[16px] md:text-[17px] lg:text-[18px] text-[#525866] leading-relaxed">
+                <p className="font-sans text-[16px] md:text-[17px] lg:text-[18px] text-[#6C7382] leading-relaxed">
                   Traditional serif elegance engineered for quiet architectural authority and monumental headlines.
                 </p>
                 <div className="space-y-2 pt-3 border-t border-[#EAE4D6]">
-                  <span className="font-sans text-[16px] uppercase tracking-wide text-[#1E5E45] font-semibold block">Primary Roles:</span>
-                  <ul className="text-[16px] md:text-[17px] lg:text-[18px] font-sans text-[#404550] space-y-1.5 list-disc list-inside">
+                  <span className="font-sans text-[16px] uppercase tracking-wide text-[#1C443B] font-semibold block">Primary Roles:</span>
+                  <ul className="text-[16px] md:text-[17px] lg:text-[18px] font-sans text-[#1A1C1E] space-y-1.5 list-disc list-inside">
                     <li>Level 01: Hero Display (Homepage & Page Heros)</li>
                     <li>Level 02: Section Headings, Project Titles, Editorial Headlines</li>
                     <li>CTA Headlines & Major Landmarks</li>
@@ -88,7 +88,7 @@ export const TypographySpecimen: React.FC = () => {
                 </div>
               </div>
               <div className="pt-6 border-t border-[#EAE4D6]">
-                <p className="font-editorial italic text-[24px] sm:text-[32px] text-[#1E5E45]">
+                <p className="font-editorial italic text-[24px] sm:text-[32px] text-[#1C443B]">
                   "Architecture that simply feels right."
                 </p>
               </div>
@@ -101,17 +101,17 @@ export const TypographySpecimen: React.FC = () => {
                   <span className="px-3.5 py-1 rounded-full bg-[#1A1C1E]/10 text-[#1A1C1E] font-sans text-[16px] md:text-[17px] lg:text-[18px] uppercase tracking-wide font-semibold">
                     UI & Body Text
                   </span>
-                  <span className="font-sans text-[16px] text-[#8990A0]">Level 03 & Level 04</span>
+                  <span className="font-sans text-[16px] text-[#6C7382]">Level 03 & Level 04</span>
                 </div>
                 <h3 className="font-sans text-[36px] md:text-[44px] lg:text-[56px] font-light text-[#1A1C1E] leading-[1.1]">
                   Plus Jakarta Sans
                 </h3>
-                <p className="font-sans text-[16px] md:text-[17px] lg:text-[18px] text-[#525866] leading-relaxed">
+                <p className="font-sans text-[16px] md:text-[17px] lg:text-[18px] text-[#6C7382] leading-relaxed">
                   Contemporary humanist sans-serif providing crystal-clear legibility across interface elements, paragraphs, and data.
                 </p>
                 <div className="space-y-2 pt-3 border-t border-[#EAE4D6]">
-                  <span className="font-sans text-[16px] uppercase tracking-wide text-[#1E5E45] font-semibold block">Primary Roles:</span>
-                  <ul className="text-[16px] md:text-[17px] lg:text-[18px] font-sans text-[#404550] space-y-1.5 list-disc list-inside">
+                  <span className="font-sans text-[16px] uppercase tracking-wide text-[#1C443B] font-semibold block">Primary Roles:</span>
+                  <ul className="text-[16px] md:text-[17px] lg:text-[18px] font-sans text-[#1A1C1E] space-y-1.5 list-disc list-inside">
                     <li>Level 03: Lead Paragraphs & Supporting Statements</li>
                     <li>Level 04: Paragraphs, Navigation, Buttons, Forms</li>
                     <li>Footer, Labels, Cards, Metadata, Captions, Lists, Eyebrows</li>
@@ -136,10 +136,10 @@ export const TypographySpecimen: React.FC = () => {
           {/* Level 01 */}
           <div className="p-8 sm:p-10 rounded-2xl bg-white border border-[#EAE4D6] shadow-sm space-y-4">
             <div className="flex flex-wrap items-center justify-between gap-2 border-b border-[#EAE4D6] pb-3">
-              <span className="font-sans text-[16px] md:text-[17px] lg:text-[18px] uppercase tracking-wide font-semibold text-[#1E5E45]">
+              <span className="font-sans text-[16px] md:text-[17px] lg:text-[18px] uppercase tracking-wide font-semibold text-[#1C443B]">
                 LEVEL 01 — Hero Display
               </span>
-              <span className="font-sans text-[16px] text-[#8990A0]">
+              <span className="font-sans text-[16px] text-[#6C7382]">
                 Cormorant Garamond • Desktop: 88px | Tablet: 72px | Mobile: 52px
               </span>
             </div>
@@ -154,10 +154,10 @@ export const TypographySpecimen: React.FC = () => {
           {/* Level 02 */}
           <div className="p-8 sm:p-10 rounded-2xl bg-white border border-[#EAE4D6] shadow-sm space-y-4">
             <div className="flex flex-wrap items-center justify-between gap-2 border-b border-[#EAE4D6] pb-3">
-              <span className="font-sans text-[16px] md:text-[17px] lg:text-[18px] uppercase tracking-wide font-semibold text-[#1E5E45]">
+              <span className="font-sans text-[16px] md:text-[17px] lg:text-[18px] uppercase tracking-wide font-semibold text-[#1C443B]">
                 LEVEL 02 — Section Headings
               </span>
-              <span className="font-sans text-[16px] text-[#8990A0]">
+              <span className="font-sans text-[16px] text-[#6C7382]">
                 Cormorant Garamond • Desktop: 56px | Tablet: 44px | Mobile: 36px
               </span>
             </div>
@@ -172,10 +172,10 @@ export const TypographySpecimen: React.FC = () => {
           {/* Level 03 */}
           <div className="p-8 sm:p-10 rounded-2xl bg-white border border-[#EAE4D6] shadow-sm space-y-4">
             <div className="flex flex-wrap items-center justify-between gap-2 border-b border-[#EAE4D6] pb-3">
-              <span className="font-sans text-[16px] md:text-[17px] lg:text-[18px] uppercase tracking-wide font-semibold text-[#1E5E45]">
+              <span className="font-sans text-[16px] md:text-[17px] lg:text-[18px] uppercase tracking-wide font-semibold text-[#1C443B]">
                 LEVEL 03 — Lead Paragraph
               </span>
-              <span className="font-sans text-[16px] text-[#8990A0]">
+              <span className="font-sans text-[16px] text-[#6C7382]">
                 Plus Jakarta Sans • Desktop: 24px | Tablet: 22px | Mobile: 20px (Max-width: 700px)
               </span>
             </div>
@@ -190,20 +190,20 @@ export const TypographySpecimen: React.FC = () => {
           {/* Level 04 */}
           <div className="p-8 sm:p-10 rounded-2xl bg-white border border-[#EAE4D6] shadow-sm space-y-4">
             <div className="flex flex-wrap items-center justify-between gap-2 border-b border-[#EAE4D6] pb-3">
-              <span className="font-sans text-[16px] md:text-[17px] lg:text-[18px] uppercase tracking-wide font-semibold text-[#1E5E45]">
+              <span className="font-sans text-[16px] md:text-[17px] lg:text-[18px] uppercase tracking-wide font-semibold text-[#1C443B]">
                 LEVEL 04 — Body & Interface
               </span>
-              <span className="font-sans text-[16px] text-[#8990A0]">
+              <span className="font-sans text-[16px] text-[#6C7382]">
                 Plus Jakarta Sans • Desktop: 18px | Tablet: 17px | Mobile: 16px
               </span>
             </div>
-            <BodyInterface className="text-[#525866] max-w-3xl">
+            <BodyInterface className="text-[#6C7382] max-w-3xl">
               Every detail is calibrated to feel serene, timeless, and architectural. Used consistently across paragraphs, navigation links, buttons, form controls, footer elements, cards, project metadata, and labels.
             </BodyInterface>
             <div className="flex flex-wrap gap-4 pt-2">
               <Button variant="primary" size="md">Primary Action</Button>
               <Button variant="secondary" size="md">Secondary Action</Button>
-              <span className="px-4 py-2 rounded-full border border-[#EAE4D6] font-sans text-[16px] md:text-[17px] lg:text-[18px] uppercase tracking-wide text-[#1E5E45] font-semibold">
+              <span className="px-4 py-2 rounded-full border border-[#EAE4D6] font-sans text-[16px] md:text-[17px] lg:text-[18px] uppercase tracking-wide text-[#1C443B] font-semibold">
                 Interface Tag
               </span>
             </div>
@@ -217,7 +217,7 @@ export const TypographySpecimen: React.FC = () => {
       {activeTab === 'interactive' && (
         <div className="p-8 sm:p-10 rounded-2xl bg-white border border-[#EAE4D6] shadow-sm space-y-8">
           <div className="flex items-center justify-between">
-            <span className="font-sans text-[16px] md:text-[17px] lg:text-[18px] uppercase tracking-wide font-semibold text-[#1E5E45]">
+            <span className="font-sans text-[16px] md:text-[17px] lg:text-[18px] uppercase tracking-wide font-semibold text-[#1C443B]">
               Live Typographic Tester
             </span>
             <Button variant="secondary" size="sm" onClick={replayAnimations} icon={<RotateCcw className="w-4 h-4" />}>
@@ -232,7 +232,7 @@ export const TypographySpecimen: React.FC = () => {
                 type="text"
                 value={specimenText}
                 onChange={(e) => setSpecimenText(e.target.value)}
-                className="w-full px-5 py-3.5 border border-[#EAE4D6] rounded-xl text-[16px] outline-none focus:border-[#1E5E45]"
+                className="w-full px-5 py-3.5 border border-[#EAE4D6] rounded-xl text-[16px] outline-none focus:border-[#1C443B]"
               />
             </div>
             <div className="space-y-2 font-sans">
@@ -249,7 +249,7 @@ export const TypographySpecimen: React.FC = () => {
                     onClick={() => setSelectedLevel(lvl.id as any)}
                     className={`py-3 rounded-xl font-sans text-[16px] font-semibold transition-all cursor-pointer ${
                       selectedLevel === lvl.id
-                        ? 'bg-[#1E5E45] text-white'
+                        ? 'bg-[#1C443B] text-white'
                         : 'bg-[#FAF8F5] border border-[#EAE4D6] text-[#1A1C1E]'
                     }`}
                   >
@@ -263,17 +263,17 @@ export const TypographySpecimen: React.FC = () => {
           {/* Result Preview Box */}
           <div className="p-8 sm:p-12 rounded-2xl bg-[#FAF8F5] border border-[#EAE4D6] min-h-[180px] flex items-center justify-center text-center">
             {selectedLevel === 'level1' && (
-              <HeroDisplay key={animationKey} className="text-[#135A5C]">
+              <HeroDisplay key={animationKey} className="text-[#1C443B]">
                 {specimenText}
               </HeroDisplay>
             )}
             {selectedLevel === 'level2' && (
-              <SectionHeading key={animationKey} className="text-[#135A5C]">
+              <SectionHeading key={animationKey} className="text-[#1C443B]">
                 {specimenText}
               </SectionHeading>
             )}
             {selectedLevel === 'level3' && (
-              <LeadParagraph key={animationKey} className="text-[#3A534A] mx-auto">
+              <LeadParagraph key={animationKey} className="text-[#1C443B] mx-auto">
                 {specimenText}
               </LeadParagraph>
             )}
@@ -292,13 +292,13 @@ export const TypographySpecimen: React.FC = () => {
       {activeTab === 'specimen' && (
         <div className="p-8 sm:p-14 rounded-2xl bg-white border border-[#EAE4D6] shadow-sm space-y-10 max-w-4xl mx-auto">
           <div className="space-y-4 text-center">
-            <span className="font-sans text-[16px] md:text-[17px] lg:text-[18px] uppercase tracking-widest text-[#1E5E45] font-semibold block">
+            <span className="font-sans text-[16px] md:text-[17px] lg:text-[18px] uppercase tracking-widest text-[#1C443B] font-semibold block">
               VASWANI EDITORIAL ESSAY
             </span>
             <SectionHeading className="text-[#1A1C1E]">
               The Discipline of Quiet Luxury
             </SectionHeading>
-            <LeadParagraph className="mx-auto text-[#525866]">
+            <LeadParagraph className="mx-auto text-[#6C7382]">
               When every architectural detail is calibrated with patience, the result simply feels right.
             </LeadParagraph>
           </div>
@@ -314,7 +314,7 @@ export const TypographySpecimen: React.FC = () => {
 
           <div className="pt-8 border-t border-[#EAE4D6] flex items-center justify-between font-sans text-[16px] md:text-[17px] lg:text-[18px] text-[#6C7382]">
             <span>Published by Vaswani Group</span>
-            <span className="text-[#1E5E45] font-semibold">Bengaluru • Mumbai • Dubai</span>
+            <span className="text-[#1C443B] font-semibold">Bengaluru • Mumbai • Dubai</span>
           </div>
         </div>
       )}

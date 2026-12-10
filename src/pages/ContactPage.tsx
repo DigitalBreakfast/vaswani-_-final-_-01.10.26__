@@ -102,8 +102,8 @@ export const ContactPage: React.FC = () => {
             className="w-full h-full object-cover object-[center_35%]"
           />
           {/* Moody Architectural Dusk Contrast Gradient Overlay */}
-          <div className="absolute inset-0 bg-gradient-to-r from-[#12181F]/95 via-[#182028]/85 to-[#1F2730]/65" />
-          <div className="absolute inset-0 bg-gradient-to-t from-[#12181F]/90 via-transparent to-[#12181F]/70" />
+          <div className="absolute inset-0 bg-gradient-to-r from-[#1A1C1E]/95 via-[#1A1C1E]/85 to-[#1A1C1E]/65" />
+          <div className="absolute inset-0 bg-gradient-to-t from-[#1A1C1E]/90 via-transparent to-[#1A1C1E]/70" />
         </div>
 
         {/* Hero Title */}
@@ -132,20 +132,20 @@ export const ContactPage: React.FC = () => {
             initial={{ opacity: 0, y: 15 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5, delay: 0.05, ease: [0.16, 1, 0.3, 1] }}
-            className="bg-white rounded-xl p-4 sm:p-5 border border-[#EBE7DF] shadow-[0_4px_20px_rgba(0,0,0,0.04)] hover:shadow-[0_8px_30px_rgba(181,130,99,0.1)] hover:border-[#B58263]/30 transition-all duration-300 flex items-center gap-4 group"
+            className="bg-white rounded-xl p-4 sm:p-5 border border-[#EAE4D6] shadow-[0_4px_20px_rgba(0,0,0,0.04)] hover:shadow-[0_8px_30px_rgba(158,109,56,0.1)] hover:border-[#9E6D38]/30 transition-all duration-300 flex items-center gap-4 group"
           >
-            <div className="w-11 h-11 rounded-lg border border-[#B58263]/25 bg-[#B58263]/8 flex items-center justify-center text-[#B58263] shrink-0 group-hover:scale-105 group-hover:bg-[#B58263] group-hover:text-white transition-all duration-300">
+            <div className="w-11 h-11 rounded-lg border border-[#9E6D38]/25 bg-[#9E6D38]/8 flex items-center justify-center text-[#9E6D38] shrink-0 group-hover:scale-105 group-hover:bg-[#9E6D38] group-hover:text-white transition-all duration-300">
               <MapPin className="w-5 h-5 stroke-[1.5]" />
             </div>
 
             <div className="min-w-0 flex-1">
-              <span className="block font-sans text-[12px] font-semibold text-[#B58263] uppercase tracking-wider mb-0.5">
+              <span className="block font-sans text-[12px] font-semibold text-[#9E6D38] uppercase tracking-wider mb-0.5">
                 Office Location
               </span>
               <h3 className="font-sans font-semibold text-sm sm:text-[15px] text-[#1A1C1E] leading-snug truncate">
                 Kalpak Optimus, Bandra West
               </h3>
-              <p className="font-sans text-xs text-[#6B7280] truncate mt-0.5">
+              <p className="font-sans text-xs text-[#6C7382] truncate mt-0.5">
                 601, Turner Rd, Mumbai 400050
               </p>
             </div>
@@ -156,25 +156,25 @@ export const ContactPage: React.FC = () => {
             initial={{ opacity: 0, y: 15 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5, delay: 0.1, ease: [0.16, 1, 0.3, 1] }}
-            className="bg-white rounded-xl p-4 sm:p-5 border border-[#EBE7DF] shadow-[0_4px_20px_rgba(0,0,0,0.04)] hover:shadow-[0_8px_30px_rgba(181,130,99,0.1)] hover:border-[#B58263]/30 transition-all duration-300 flex items-center gap-4 group"
+            className="bg-white rounded-xl p-4 sm:p-5 border border-[#EAE4D6] shadow-[0_4px_20px_rgba(0,0,0,0.04)] hover:shadow-[0_8px_30px_rgba(158,109,56,0.1)] hover:border-[#9E6D38]/30 transition-all duration-300 flex items-center gap-4 group"
           >
-            <div className="w-11 h-11 rounded-lg border border-[#B58263]/25 bg-[#B58263]/8 flex items-center justify-center text-[#B58263] shrink-0 group-hover:scale-105 group-hover:bg-[#B58263] group-hover:text-white transition-all duration-300">
+            <div className="w-11 h-11 rounded-lg border border-[#9E6D38]/25 bg-[#9E6D38]/8 flex items-center justify-center text-[#9E6D38] shrink-0 group-hover:scale-105 group-hover:bg-[#9E6D38] group-hover:text-white transition-all duration-300">
               <Mail className="w-5 h-5 stroke-[1.5]" />
             </div>
 
             <div className="min-w-0 flex-1">
-              <span className="block font-sans text-[12px] font-semibold text-[#B58263] uppercase tracking-wider mb-0.5">
+              <span className="block font-sans text-[12px] font-semibold text-[#9E6D38] uppercase tracking-wider mb-0.5">
                 Email Address
               </span>
               <h3 className="font-sans font-semibold text-sm sm:text-[15px] text-[#1A1C1E] leading-snug truncate">
                 <a 
                   href={`mailto:${activeOffice.email}`}
-                  className="inline-block py-1.5 -my-1.5 hover:text-[#B58263] transition-colors"
+                  className="inline-block py-1.5 -my-1.5 hover:text-[#9E6D38] transition-colors"
                 >
                   {activeOffice.email}
                 </a>
               </h3>
-              <p className="font-sans text-xs text-[#6B7280] truncate mt-0.5">
+              <p className="font-sans text-xs text-[#6C7382] truncate mt-0.5">
                 Project enquiry & redevelopment
               </p>
             </div>
@@ -185,25 +185,25 @@ export const ContactPage: React.FC = () => {
             initial={{ opacity: 0, y: 15 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5, delay: 0.15, ease: [0.16, 1, 0.3, 1] }}
-            className="bg-white rounded-xl p-4 sm:p-5 border border-[#EBE7DF] shadow-[0_4px_20px_rgba(0,0,0,0.04)] hover:shadow-[0_8px_30px_rgba(181,130,99,0.1)] hover:border-[#B58263]/30 transition-all duration-300 flex items-center gap-4 group"
+            className="bg-white rounded-xl p-4 sm:p-5 border border-[#EAE4D6] shadow-[0_4px_20px_rgba(0,0,0,0.04)] hover:shadow-[0_8px_30px_rgba(158,109,56,0.1)] hover:border-[#9E6D38]/30 transition-all duration-300 flex items-center gap-4 group"
           >
-            <div className="w-11 h-11 rounded-lg border border-[#B58263]/25 bg-[#B58263]/8 flex items-center justify-center text-[#B58263] shrink-0 group-hover:scale-105 group-hover:bg-[#B58263] group-hover:text-white transition-all duration-300">
+            <div className="w-11 h-11 rounded-lg border border-[#9E6D38]/25 bg-[#9E6D38]/8 flex items-center justify-center text-[#9E6D38] shrink-0 group-hover:scale-105 group-hover:bg-[#9E6D38] group-hover:text-white transition-all duration-300">
               <Phone className="w-5 h-5 stroke-[1.5]" />
             </div>
 
             <div className="min-w-0 flex-1">
-              <span className="block font-sans text-[12px] font-semibold text-[#B58263] uppercase tracking-wider mb-0.5">
+              <span className="block font-sans text-[12px] font-semibold text-[#9E6D38] uppercase tracking-wider mb-0.5">
                 Hotline
               </span>
               <h3 className="font-sans font-semibold text-sm sm:text-[15px] text-[#1A1C1E] leading-snug truncate">
                 <a 
                   href={`tel:${activeOffice.phone.replace(/[^0-9+]/g, '')}`}
-                  className="inline-block py-1.5 -my-1.5 hover:text-[#B58263] transition-colors"
+                  className="inline-block py-1.5 -my-1.5 hover:text-[#9E6D38] transition-colors"
                 >
                   {activeOffice.phone}
                 </a>
               </h3>
-              <p className="font-sans text-xs text-[#6B7280] truncate mt-0.5">
+              <p className="font-sans text-xs text-[#6C7382] truncate mt-0.5">
                 Mon – Sat: 09:30 – 19:00 IST
               </p>
             </div>
@@ -221,7 +221,7 @@ export const ContactPage: React.FC = () => {
           {/* LEFT: MAP PRESENTATION (6 COLS) */}
           <div className="lg:col-span-6 flex flex-col">
             {/* Map Frame Container */}
-            <div className="relative w-full h-[460px] sm:h-[520px] lg:h-full min-h-[480px] rounded-2xl overflow-hidden border border-[#E5DAC8] shadow-[0_12px_36px_rgba(0,0,0,0.06)] bg-[#E8E6E1]">
+            <div className="relative w-full h-[460px] sm:h-[520px] lg:h-full min-h-[480px] rounded-2xl overflow-hidden border border-[#EAE4D6] shadow-[0_12px_36px_rgba(0,0,0,0.06)] bg-[#EAE4D6]">
               
               {/* Google Map iframe */}
               <div 
@@ -241,8 +241,8 @@ export const ContactPage: React.FC = () => {
               </div>
 
               {/* Floating Architectural Location Badge on Map */}
-              <div className="absolute top-5 left-5 z-10 max-w-[280px] sm:max-w-[320px] bg-white/95 backdrop-blur-md rounded-xl p-4 border border-[#135A5C]/15 shadow-xl space-y-1.5">
-                <div className="flex items-center gap-2 text-[#B58263]">
+              <div className="absolute top-5 left-5 z-10 max-w-[280px] sm:max-w-[320px] bg-white/95 backdrop-blur-md rounded-xl p-4 border border-[#1C443B]/15 shadow-xl space-y-1.5">
+                <div className="flex items-center gap-2 text-[#9E6D38]">
                   <Building2 className="w-4 h-4 shrink-0" />
                   <span className="font-sans text-xs font-bold uppercase tracking-wider truncate">
                     {activeOffice.city} Office
@@ -251,16 +251,16 @@ export const ContactPage: React.FC = () => {
                 <h4 className="font-sans font-bold text-sm text-[#1A1C1E] leading-snug">
                   {activeOffice.label}
                 </h4>
-                <p className="font-sans text-xs text-[#555E68] leading-relaxed">
+                <p className="font-sans text-xs text-[#6C7382] leading-relaxed">
                   {activeOffice.address}
                 </p>
-                <div className="pt-2 flex items-center justify-between border-t border-[#F0EBE1] text-[12px]">
-                  <span className="text-[#889098]">{activeOffice.coords}</span>
+                <div className="pt-2 flex items-center justify-between border-t border-[#EAE4D6] text-[12px]">
+                  <span className="text-[#6C7382]">{activeOffice.coords}</span>
                   <a
                     href={`https://www.google.com/maps/search/?api=1&query=${activeOffice.mapQuery}`}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="text-[#B58263] font-semibold hover:underline flex items-center gap-1 py-2 -my-2"
+                    className="text-[#9E6D38] font-semibold hover:underline flex items-center gap-1 py-2 -my-2"
                   >
                     <span>Directions</span>
                     <ExternalLink className="w-3 h-3" />
@@ -269,18 +269,18 @@ export const ContactPage: React.FC = () => {
               </div>
 
               {/* Minimal Zoom Controls (Matching Screenshot + / -) */}
-              <div className="absolute bottom-5 right-5 z-10 flex flex-col rounded-lg overflow-hidden bg-white/95 backdrop-blur-md border border-[#E5DAC8] shadow-lg">
+              <div className="absolute bottom-5 right-5 z-10 flex flex-col rounded-lg overflow-hidden bg-white/95 backdrop-blur-md border border-[#EAE4D6] shadow-lg">
                 <button
                   onClick={() => handleZoom(1)}
                   aria-label="Zoom in"
-                  className="w-9 h-9 flex items-center justify-center text-[#555E68] hover:text-[#1A1C1E] hover:bg-[#FAF8F5] border-b border-[#E5DAC8] transition-colors"
+                  className="w-9 h-9 flex items-center justify-center text-[#6C7382] hover:text-[#1A1C1E] hover:bg-[#FAF8F5] border-b border-[#EAE4D6] transition-colors"
                 >
                   <Plus className="w-4 h-4" />
                 </button>
                 <button
                   onClick={() => handleZoom(-1)}
                   aria-label="Zoom out"
-                  className="w-9 h-9 flex items-center justify-center text-[#555E68] hover:text-[#1A1C1E] hover:bg-[#FAF8F5] transition-colors"
+                  className="w-9 h-9 flex items-center justify-center text-[#6C7382] hover:text-[#1A1C1E] hover:bg-[#FAF8F5] transition-colors"
                 >
                   <Minus className="w-4 h-4" />
                 </button>
@@ -295,11 +295,11 @@ export const ContactPage: React.FC = () => {
             
             {/* Header: Eyebrow + Title */}
             <div className="space-y-2">
-              <div className="flex items-center gap-2 text-[#B58263]">
+              <div className="flex items-center gap-2 text-[#9E6D38]">
                 {/* Decorative Double Horizontal Line */}
                 <div className="flex flex-col gap-[3px] w-5">
-                  <div className="w-full h-[2px] bg-[#B58263]" />
-                  <div className="w-full h-[2px] bg-[#B58263]" />
+                  <div className="w-full h-[2px] bg-[#9E6D38]" />
+                  <div className="w-full h-[2px] bg-[#9E6D38]" />
                 </div>
                 <span className="font-sans text-xs sm:text-sm font-bold uppercase tracking-widest">
                   Contact Us
@@ -316,9 +316,9 @@ export const ContactPage: React.FC = () => {
               <motion.div
                 initial={{ opacity: 0, scale: 0.96 }}
                 animate={{ opacity: 1, scale: 1 }}
-                className="bg-white rounded-2xl p-8 sm:p-10 border border-[#B58263]/20 shadow-xl text-center space-y-5"
+                className="bg-white rounded-2xl p-8 sm:p-10 border border-[#9E6D38]/20 shadow-xl text-center space-y-5"
               >
-                <div className="w-16 h-16 rounded-full bg-[#B58263]/10 text-[#B58263] mx-auto flex items-center justify-center">
+                <div className="w-16 h-16 rounded-full bg-[#9E6D38]/10 text-[#9E6D38] mx-auto flex items-center justify-center">
                   <CheckCircle2 className="w-8 h-8" />
                 </div>
 
@@ -326,7 +326,7 @@ export const ContactPage: React.FC = () => {
                   <h3 className="font-sans font-bold text-2xl text-[#1A1C1E]">
                     Request Received
                   </h3>
-                  <p className="font-sans text-sm sm:text-base text-[#555E68] max-w-[420px] mx-auto leading-relaxed">
+                  <p className="font-sans text-sm sm:text-base text-[#6C7382] max-w-[420px] mx-auto leading-relaxed">
                     Thank you, <span className="font-semibold text-[#1A1C1E]">{formData.fullName}</span>. A Vaswani Group representative will reach out to you at the earliest.
                   </p>
                 </div>
@@ -336,7 +336,7 @@ export const ContactPage: React.FC = () => {
                     setIsSubmitted(false);
                     setFormData({ fullName: '', email: '', phone: '', reason: '', message: '' });
                   }}
-                  className="px-6 py-2.5 rounded-lg border border-[#B58263] text-[#B58263] hover:bg-[#B58263] hover:text-white text-sm font-semibold transition-colors cursor-pointer"
+                  className="px-6 py-2.5 rounded-lg border border-[#9E6D38] text-[#9E6D38] hover:bg-[#9E6D38] hover:text-white text-sm font-semibold transition-colors cursor-pointer"
                 >
                   Send Another Inquiry
                 </button>
@@ -356,7 +356,7 @@ export const ContactPage: React.FC = () => {
                       placeholder="Full name"
                       value={formData.fullName}
                       onChange={(e) => setFormData({ ...formData, fullName: e.target.value })}
-                      className="w-full px-4.5 py-3.5 rounded-lg bg-[#F8F8F8] border border-[#ECEAE4] text-[#1A1C1E] placeholder-[#889098] font-sans text-sm sm:text-[15px] focus:outline-none focus:border-[#B58263] focus:bg-white transition-all"
+                      className="w-full px-4.5 py-3.5 rounded-lg bg-[#FAF8F5] border border-[#EAE4D6] text-[#1A1C1E] placeholder-[#6C7382] font-sans text-sm sm:text-[15px] focus:outline-none focus:border-[#9E6D38] focus:bg-white transition-all"
                     />
                   </div>
 
@@ -369,7 +369,7 @@ export const ContactPage: React.FC = () => {
                       placeholder="Email Address"
                       value={formData.email}
                       onChange={(e) => setFormData({ ...formData, email: e.target.value })}
-                      className="w-full px-4.5 py-3.5 rounded-lg bg-[#F8F8F8] border border-[#ECEAE4] text-[#1A1C1E] placeholder-[#889098] font-sans text-sm sm:text-[15px] focus:outline-none focus:border-[#B58263] focus:bg-white transition-all"
+                      className="w-full px-4.5 py-3.5 rounded-lg bg-[#FAF8F5] border border-[#EAE4D6] text-[#1A1C1E] placeholder-[#6C7382] font-sans text-sm sm:text-[15px] focus:outline-none focus:border-[#9E6D38] focus:bg-white transition-all"
                     />
                   </div>
                 </div>
@@ -385,7 +385,7 @@ export const ContactPage: React.FC = () => {
                       placeholder="Phone"
                       value={formData.phone}
                       onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
-                      className="w-full px-4.5 py-3.5 rounded-lg bg-[#F8F8F8] border border-[#ECEAE4] text-[#1A1C1E] placeholder-[#889098] font-sans text-sm sm:text-[15px] focus:outline-none focus:border-[#B58263] focus:bg-white transition-all"
+                      className="w-full px-4.5 py-3.5 rounded-lg bg-[#FAF8F5] border border-[#EAE4D6] text-[#1A1C1E] placeholder-[#6C7382] font-sans text-sm sm:text-[15px] focus:outline-none focus:border-[#9E6D38] focus:bg-white transition-all"
                     />
                   </div>
 
@@ -396,7 +396,7 @@ export const ContactPage: React.FC = () => {
                       required
                       value={formData.reason}
                       onChange={(e) => setFormData({ ...formData, reason: e.target.value })}
-                      className="w-full px-4.5 py-3.5 rounded-lg bg-[#F8F8F8] border border-[#ECEAE4] text-[#1A1C1E] font-sans text-sm sm:text-[15px] focus:outline-none focus:border-[#B58263] focus:bg-white transition-all appearance-none {formData.reason ? '' : 'text-[#889098]'}"
+                      className="w-full px-4.5 py-3.5 rounded-lg bg-[#FAF8F5] border border-[#EAE4D6] text-[#1A1C1E] font-sans text-sm sm:text-[15px] focus:outline-none focus:border-[#9E6D38] focus:bg-white transition-all appearance-none {formData.reason ? '' : 'text-[#6C7382]'}"
                     >
                       <option value="" disabled>Reason for enquiry</option>
                       <option value="Sales enquiry">Sales enquiry</option>
@@ -417,7 +417,7 @@ export const ContactPage: React.FC = () => {
                     placeholder="Message (please share details of your enquiry)"
                     value={formData.message}
                     onChange={(e) => setFormData({ ...formData, message: e.target.value })}
-                    className="w-full px-4.5 py-3.5 rounded-lg bg-[#F8F8F8] border border-[#ECEAE4] text-[#1A1C1E] placeholder-[#889098] font-sans text-sm sm:text-[15px] focus:outline-none focus:border-[#B58263] focus:bg-white transition-all resize-none"
+                    className="w-full px-4.5 py-3.5 rounded-lg bg-[#FAF8F5] border border-[#EAE4D6] text-[#1A1C1E] placeholder-[#6C7382] font-sans text-sm sm:text-[15px] focus:outline-none focus:border-[#9E6D38] focus:bg-white transition-all resize-none"
                   />
                 </div>
 
@@ -427,7 +427,7 @@ export const ContactPage: React.FC = () => {
                   disabled={isSubmitting}
                   onMouseEnter={() => setCursorVariant('pointer')}
                   onMouseLeave={resetCursor}
-                  className="w-full py-4 px-8 rounded-lg bg-[#2D1B16] hover:bg-[#3D251F] active:bg-[#20130F] text-white font-sans text-base font-semibold tracking-wide shadow-md hover:shadow-[0_8px_24px_rgba(45,27,22,0.28)] transition-all duration-300 cursor-pointer flex items-center justify-center gap-2"
+                  className="w-full py-4 px-8 rounded-lg bg-[#1A1C1E] hover:bg-[#1A1C1E] active:bg-[#1A1C1E] text-white font-sans text-base font-semibold tracking-wide shadow-md hover:shadow-[0_8px_24px_rgba(26,28,30,0.28)] transition-all duration-300 cursor-pointer flex items-center justify-center gap-2"
                 >
                   {isSubmitting ? (
                     <div className="w-5 h-5 border-2 border-white/30 border-t-white rounded-full animate-spin" />
