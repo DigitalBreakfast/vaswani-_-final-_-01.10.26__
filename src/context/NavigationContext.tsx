@@ -54,6 +54,22 @@ export const GLOBAL_NAV_ITEMS: NavItem[] = [
     ],
   },
   {
+    id: 'redevelopment',
+    label: 'REDEVELOPMENT',
+    href: '/redevelopment',
+    description: 'Renewing homes and reimagining futures. Partner with Vaswani Group to redevelop your society.',
+    tag: 'Redevelopment',
+    image: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80',
+    visualTitle: 'Renewing Homes. Reimagining Futures.',
+    visualLocation: 'Mumbai',
+    visualCredit: 'Four decades of trust',
+    subItems: [
+      { label: 'Our Process', href: '/redevelopment', description: 'Five steps, one shared vision' },
+      { label: 'FAQs', href: '/redevelopment', description: 'Questions societies often ask' },
+      { label: 'Partner With Us', href: '/redevelopment#partner-form', description: 'Share your society details' },
+    ],
+  },
+  {
     id: 'contact',
     label: 'CONTACT',
     href: '/contact',
@@ -66,7 +82,7 @@ export const GLOBAL_NAV_ITEMS: NavItem[] = [
     subItems: [
       { label: 'Mumbai Office', href: '/contact', description: '601 Kalpak Optimus, Turner Road, Bandra (West)' },
       { label: 'Bengaluru Office', href: '/contact', description: 'Vaswani Victoria, Victoria Road' },
-      { label: 'Redevelopment', href: '/redevelopment', description: 'Partner with Vaswani Group' },
+      { label: 'Email Us', href: `mailto:${CONTACT.email}`, description: CONTACT.email },
     ],
   },
   {
