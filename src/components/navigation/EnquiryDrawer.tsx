@@ -6,6 +6,7 @@ import { useCursor } from '../../context/CursorContext';
 import { useSmoothScroll } from '../../context/SmoothScrollContext';
 import { Input, Select, Textarea, Checkbox } from '../ui/Form';
 import { Button } from '../ui/Button';
+import { CONTACT } from '../../config/contact';
 
 export const EnquiryDrawer: React.FC = () => {
   const { isEnquiryDrawerOpen, closeEnquiryDrawer } = useNavigation();
@@ -37,8 +38,8 @@ export const EnquiryDrawer: React.FC = () => {
     name: '',
     email: '',
     phone: '',
-    propertyType: 'residential',
-    preferredTimeline: 'immediate',
+    propertyType: '',
+    preferredTimeline: '',
     investmentRange: '',
     message: '',
     agreedToPrivacy: false,
@@ -51,8 +52,9 @@ export const EnquiryDrawer: React.FC = () => {
   const validate = () => {
     const errs: Record<string, string> = {};
     if (!formData.name.trim()) errs.name = 'Full name is required';
-    if (!formData.email.trim()) errs.email = 'Email address is required';
-    else if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(formData.email)) errs.email = 'Please provide a valid email';
+    if (!formData.phone.trim()) errs.phone = 'Phone number is required';
+    else if (formData.phone.replace(/\D/g, '').length < 8) errs.phone = 'Please provide a valid phone number';
+    if (formData.email.trim() && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(formData.email)) errs.email = 'Please provide a valid email';
     if (!formData.agreedToPrivacy) errs.agreedToPrivacy = 'Please accept privacy terms to proceed';
     setErrors(errs);
     return Object.keys(errs).length === 0;
@@ -75,8 +77,8 @@ export const EnquiryDrawer: React.FC = () => {
       name: '',
       email: '',
       phone: '',
-      propertyType: 'residential',
-      preferredTimeline: 'immediate',
+      propertyType: '',
+      preferredTimeline: '',
       investmentRange: '',
       message: '',
       agreedToPrivacy: false,
@@ -123,7 +125,7 @@ export const EnquiryDrawer: React.FC = () => {
             <div className="p-6 sm:p-8 border-b border-[#EAE4D6] flex items-center justify-between sticky top-0 bg-[#FAF8F5]/95 backdrop-blur-xl z-20">
               <div>
                 <span className="font-sans text-[16px] md:text-[17px] lg:text-[18px] uppercase tracking-wider text-[#1C443B] font-semibold block">
-                  Private Office Advisory
+                  Project Enquiry
                 </span>
                 <h3 className="font-editorial text-[36px] md:text-[44px] lg:text-[56px] font-light text-[#1A1C1E] mt-1 leading-[1.1]">
                   Enquire with Vaswani
@@ -149,23 +151,23 @@ export const EnquiryDrawer: React.FC = () => {
                   </div>
                   <div className="space-y-2 max-w-md">
                     <span className="font-sans text-[16px] md:text-[17px] lg:text-[18px] uppercase tracking-wider text-[#1C443B] font-semibold block">
-                      Consultation Requested
+                      Enquiry Received
                     </span>
                     <h4 className="font-editorial text-[36px] md:text-[44px] lg:text-[56px] font-light text-[#1A1C1E] leading-[1.1]">
                       Thank You, {formData.name}
                     </h4>
                     <p className="font-sans text-[16px] md:text-[17px] lg:text-[18px] text-[#525866] leading-relaxed">
-                      A senior partner from the Vaswani Private Client advisory group will contact you within 24 hours to arrange a confidential discussion.
+                      Thank you for your interest. A Vaswani Group representative will reach out to you at the earliest.
                     </p>
                   </div>
                   <Button variant="secondary" size="md" onClick={handleReset}>
-                    Submit Another Request
+                    Submit Another Enquiry
                   </Button>
                 </div>
               ) : (
                 <form onSubmit={handleSubmit} className="space-y-6">
                   <p className="font-sans text-[16px] md:text-[17px] lg:text-[18px] text-[#525866] leading-relaxed">
-                    Please share your requirements. Every enquiry is handled with complete discretion by our executive advisory desk.
+                    Please share a few details and our sales team will get in touch.
                   </p>
 
                   <div className="space-y-4">
@@ -180,51 +182,56 @@ export const EnquiryDrawer: React.FC = () => {
 
                     <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                       <Input
-                        label="Email Address"
+                        label="Email Address (optional)"
                         type="email"
                         placeholder="eleanor@example.com"
-                        required
                         value={formData.email}
                         onChange={(e) => setFormData({ ...formData, email: e.target.value })}
                         error={errors.email}
                       />
 
                       <Input
-                        label="Direct Phone"
+                        label="Phone Number"
                         type="tel"
                         placeholder="+91 98000 00000"
+                        required
+                        error={errors.phone}
                         value={formData.phone}
                         onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
                       />
                     </div>
 
                     <Select
-                      label="Portfolio / Property Interest"
+                      label="Property or Location of Interest"
+                      placeholder="Select project name, location"
                       value={formData.propertyType}
                       onChange={(val) => setFormData({ ...formData, propertyType: val })}
                       options={[
-                        { value: 'residential', label: 'Bespoke Luxury Residence / Villa' },
-                        { value: 'sky_mansion', label: 'Signature Penthouse / Sky Residence' },
-                        { value: 'commercial', label: 'Grade-A Commercial / Corporate HQ' },
-                        { value: 'hospitality', label: 'Hospitality / Investment Asset' },
+                        { value: 'seascape', label: 'Seascape, Juhu' },
+                        { value: 'verano-montclaire', label: 'Verano / Montclaire, Bandra West' },
+                        { value: 'viona', label: 'Viona, Andheri West' },
+                        { value: 'vista-one', label: 'Vista One, Kandivali West' },
+                        { value: 'avania', label: 'Avania, Bandra West' },
+                        { value: 'bel-air', label: 'Bel Air, Bandra West' },
+                        { value: 'other', label: 'Other / Not sure yet' },
                       ]}
                     />
 
                     <Select
                       label="Anticipated Timeline"
+                      placeholder="Select a timeline"
                       value={formData.preferredTimeline}
                       onChange={(val) => setFormData({ ...formData, preferredTimeline: val })}
                       options={[
-                        { value: 'immediate', label: 'Immediate Acquisition (0-3 Months)' },
-                        { value: 'medium', label: 'Mid-term Planning (3-6 Months)' },
-                        { value: 'long', label: 'Strategic Investment (6-12 Months)' },
-                        { value: 'exploratory', label: 'Exploratory Discussion' },
+                        { value: 'nearing-possession', label: 'Nearing possession' },
+                        { value: 'under-construction', label: 'Under construction' },
+                        { value: 'newly-launched', label: 'Newly launched' },
                       ]}
                     />
 
                     <Textarea
-                      label="Specific Requirements / Vision"
-                      placeholder="Share details regarding preferred location, square footage, or architectural preferences..."
+                      label="Message"
+                      placeholder="Please share details of your enquiry"
                       rows={3}
                       value={formData.message}
                       onChange={(e) => setFormData({ ...formData, message: e.target.value })}
@@ -236,8 +243,8 @@ export const EnquiryDrawer: React.FC = () => {
                         onChange={(checked) => setFormData({ ...formData, agreedToPrivacy: checked })}
                         label={
                           <span>
-                            I agree to receive confidential correspondence and acknowledge the{' '}
-                            <span className="text-[#1C443B] underline font-semibold">Privacy Charter</span>.
+                            I agree to be contacted by Vaswani Group about my enquiry and acknowledge the{' '}
+                            <span className="text-[#1C443B] underline font-semibold">Privacy Policy</span>.
                           </span>
                         }
                       />
@@ -256,7 +263,7 @@ export const EnquiryDrawer: React.FC = () => {
                       className="w-full"
                       icon={<Send className="w-5 h-5" />}
                     >
-                      Request Consultation
+                      Request a Preview
                     </Button>
                   </div>
                 </form>
@@ -266,10 +273,10 @@ export const EnquiryDrawer: React.FC = () => {
             {/* Direct Line Footer - Level 04 */}
             <div className="p-6 bg-[#F5F2EA] border-t border-[#EAE4D6] flex items-center justify-between font-sans text-[16px] md:text-[17px] lg:text-[18px] text-[#6C7382]">
               <span className="flex items-center gap-2">
-                <Phone className="w-4 h-4 text-[#1C443B]" /> Concierge Direct
+                <Phone className="w-4 h-4 text-[#1C443B]" /> Call us
               </span>
-              <a href="tel:+918049111000" className="text-[#1A1C1E] hover:text-[#1C443B] font-semibold">
-                +91 80 4911 1000
+              <a href={`tel:${CONTACT.phoneTel}`} className="text-[#1A1C1E] hover:text-[#1C443B] font-semibold">
+                {CONTACT.phoneDisplay}
               </a>
             </div>
           </motion.div>

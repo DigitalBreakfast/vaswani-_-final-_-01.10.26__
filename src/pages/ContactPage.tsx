@@ -29,35 +29,24 @@ const OFFICE_LOCATIONS: OfficeLocation[] = [
   {
     id: 'bengaluru',
     city: 'Bengaluru',
-    label: 'Global Headquarters & Design Studio',
+    label: 'Office Location',
     address: 'Vaswani Victoria, 3rd Floor, Victoria Road, Bengaluru 560047',
     coords: '12.9698° N, 77.6146° E',
     phone: '+91 80 4911 0000',
-    email: 'advisory@vaswanigroup.com',
+    email: CONTACT.email,
     mapQuery: 'Vaswani+Victoria+Victoria+Road+Bengaluru',
     mapEmbedUrl: 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3888.001602417765!2d77.61461937584488!3d12.969838087345324!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bae1681283d5a2b%3A0x6b8ce901bc0935da!2sVictoria%20Rd%2C%20Bengaluru%2C%20Karnataka!5e0!3m2!1sen!2sin!4v1711538920102!5m2!1sen!2sin',
   },
   {
     id: 'mumbai',
     city: 'Mumbai',
-    label: 'Private Client Suite',
+    label: 'Office Location',
     address: '601 Kalpak Optimus, Turner Road, Bandra (West), Mumbai 400050',
     coords: '19.0584° N, 72.8315° E',
     phone: CONTACT.phoneDisplay,
-    email: 'sales.mumbai@vaswanigroup.com',
+    email: CONTACT.email,
     mapQuery: 'Kalpak+Optimus+Turner+Road+Bandra+West+Mumbai+400050',
     mapEmbedUrl: 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3771.2952865918737!2d72.82914187597092!3d19.058392182142273!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7c938c5b8e9b9%3A0x6a0a811c76899478!2sTurner%20Rd%2C%20Bandra%20West%2C%20Mumbai%2C%20Maharashtra%20400050!5e0!3m2!1sen!2sin!4v1711539400000!5m2!1sen!2sin',
-  },
-  {
-    id: 'dubai',
-    city: 'Dubai',
-    label: 'Middle East Representative Office',
-    address: 'DIFF Gate Precinct 4, Level 5, Dubai, UAE',
-    coords: '25.2048° N, 55.2708° E',
-    phone: '+971 4 362 7000',
-    email: 'dubai@vaswanigroup.com',
-    mapQuery: 'DIFC+Gate+Precinct+4+Dubai',
-    mapEmbedUrl: 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3610.1786506306646!2d55.27854617613768!3d25.204781477708573!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3e5f4281896a30c5%3A0x6b105d1fb1b97063!2sGate%20Precinct%204!5e0!3m2!1sen!2sin!4v1711539112450!5m2!1sen!2sin',
   },
 ];
 
@@ -74,7 +63,7 @@ export const ContactPage: React.FC = () => {
     fullName: '',
     email: '',
     phone: '',
-    company: '',
+    reason: '',
     message: '',
   });
 
@@ -186,7 +175,7 @@ export const ContactPage: React.FC = () => {
                 </a>
               </h3>
               <p className="font-sans text-xs text-[#6B7280] truncate mt-0.5">
-                Direct Advisory & Support
+                Project enquiry & redevelopment
               </p>
             </div>
           </motion.div>
@@ -338,14 +327,14 @@ export const ContactPage: React.FC = () => {
                     Request Received
                   </h3>
                   <p className="font-sans text-sm sm:text-base text-[#555E68] max-w-[420px] mx-auto leading-relaxed">
-                    Thank you, <span className="font-semibold text-[#1A1C1E]">{formData.fullName}</span>. A senior advisory partner from Vaswani Group will reach out to you within 2 business hours.
+                    Thank you, <span className="font-semibold text-[#1A1C1E]">{formData.fullName}</span>. A Vaswani Group representative will reach out to you at the earliest.
                   </p>
                 </div>
 
                 <button
                   onClick={() => {
                     setIsSubmitted(false);
-                    setFormData({ fullName: '', email: '', phone: '', company: '', message: '' });
+                    setFormData({ fullName: '', email: '', phone: '', reason: '', message: '' });
                   }}
                   className="px-6 py-2.5 rounded-lg border border-[#B58263] text-[#B58263] hover:bg-[#B58263] hover:text-white text-sm font-semibold transition-colors cursor-pointer"
                 >
@@ -385,7 +374,7 @@ export const ContactPage: React.FC = () => {
                   </div>
                 </div>
 
-                {/* Row 2: Phone + Company */}
+                {/* Row 2: Phone + Reason for enquiry */}
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   <div>
                     <label htmlFor="phone-number" className="sr-only">Phone</label>
@@ -401,15 +390,20 @@ export const ContactPage: React.FC = () => {
                   </div>
 
                   <div>
-                    <label htmlFor="company-name" className="sr-only">Company</label>
-                    <input
-                      id="company-name"
-                      type="text"
-                      placeholder="Company"
-                      value={formData.company}
-                      onChange={(e) => setFormData({ ...formData, company: e.target.value })}
-                      className="w-full px-4.5 py-3.5 rounded-lg bg-[#F8F8F8] border border-[#ECEAE4] text-[#1A1C1E] placeholder-[#889098] font-sans text-sm sm:text-[15px] focus:outline-none focus:border-[#B58263] focus:bg-white transition-all"
-                    />
+                    <label htmlFor="reason-for-enquiry" className="sr-only">Reason for enquiry</label>
+                    <select
+                      id="reason-for-enquiry"
+                      required
+                      value={formData.reason}
+                      onChange={(e) => setFormData({ ...formData, reason: e.target.value })}
+                      className="w-full px-4.5 py-3.5 rounded-lg bg-[#F8F8F8] border border-[#ECEAE4] text-[#1A1C1E] font-sans text-sm sm:text-[15px] focus:outline-none focus:border-[#B58263] focus:bg-white transition-all appearance-none {formData.reason ? '' : 'text-[#889098]'}"
+                    >
+                      <option value="" disabled>Reason for enquiry</option>
+                      <option value="Sales enquiry">Sales enquiry</option>
+                      <option value="Redevelopment">Redevelopment</option>
+                      <option value="Channel Partner">Channel Partner</option>
+                      <option value="Other Partners & Vendor / Agency">Other Partners &amp; Vendor / Agency</option>
+                    </select>
                   </div>
                 </div>
 
@@ -420,7 +414,7 @@ export const ContactPage: React.FC = () => {
                     id="message-box"
                     required
                     rows={5}
-                    placeholder="Message"
+                    placeholder="Message (please share details of your enquiry)"
                     value={formData.message}
                     onChange={(e) => setFormData({ ...formData, message: e.target.value })}
                     className="w-full px-4.5 py-3.5 rounded-lg bg-[#F8F8F8] border border-[#ECEAE4] text-[#1A1C1E] placeholder-[#889098] font-sans text-sm sm:text-[15px] focus:outline-none focus:border-[#B58263] focus:bg-white transition-all resize-none"
