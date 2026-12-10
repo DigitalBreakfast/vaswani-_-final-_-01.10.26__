@@ -27,6 +27,7 @@ import { AboutPage } from './pages/AboutPage';
 import { ProductsPage } from './pages/ProductsPage';
 import { ProjectDetailPage } from './pages/ProjectDetailPage';
 import { PartnerPage } from './pages/PartnerPage';
+import { RedevelopmentPage } from './pages/RedevelopmentPage';
 import { ContactPage } from './pages/ContactPage';
 
 const AppLayout: React.FC = () => {
@@ -80,6 +81,7 @@ const AppLayout: React.FC = () => {
               <Route path="/projects/:id" element={<ProjectDetailPage />} />
               <Route path="/project/:id" element={<ProjectDetailPage />} />
               <Route path="/insights" element={<HomePage />} />
+              <Route path="/redevelopment" element={<RedevelopmentPage />} />
               <Route path="/partner" element={<PartnerPage />} />
               <Route path="/contact" element={<ContactPage />} />
               {/* Fallback */}

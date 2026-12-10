@@ -7,6 +7,7 @@ import { useCursor } from '../../context/CursorContext';
 import { Eyebrow } from '../ui/Typography';
 import { Button } from '../ui/Button';
 import { useSmoothScroll } from '../../context/SmoothScrollContext';
+import { CONTACT } from '../../config/contact';
 
 export const MegaMenu: React.FC = () => {
   const { isMegaMenuOpen, toggleMegaMenu, openEnquiryDrawer, setActiveNavId } = useNavigation();
@@ -268,8 +269,8 @@ export const MegaMenu: React.FC = () => {
               {/* Consultation Card with Direct Primary Trigger */}
               <div className="p-6 rounded-2xl bg-white/[0.04] border border-white/[0.08] flex items-center justify-between gap-4">
                 <div className="space-y-1">
-                  <p className="text-[16px] md:text-[17px] lg:text-[18px] font-sans text-[#FAF8F5] font-medium">Private Advisory Consultation</p>
-                  <p className="text-[16px] md:text-[17px] lg:text-[18px] text-[#8990A0] font-sans">Connect directly with our senior architectural partners.</p>
+                  <p className="text-[16px] md:text-[17px] lg:text-[18px] font-sans text-[#FAF8F5] font-medium">Project Enquiry</p>
+                  <p className="text-[16px] md:text-[17px] lg:text-[18px] text-[#8990A0] font-sans">Connect with our sales team for a preview of our developments.</p>
                 </div>
                 <Button
                   variant="primary"
@@ -291,27 +292,27 @@ export const MegaMenu: React.FC = () => {
           <div className="relative z-10 w-full max-w-7xl mx-auto px-4 sm:px-8 lg:px-12 py-6 border-t border-white/[0.08] flex flex-col sm:flex-row items-center justify-between gap-4 text-[16px] md:text-[17px] lg:text-[18px] font-sans text-[#8990A0]">
             <div className="flex items-center gap-6">
               <span className="flex items-center gap-2"><MapPin className="w-4 h-4 text-[#68C29F]" /> Bengaluru: Victoria Road</span>
-              <span className="hidden sm:inline-flex items-center gap-2"><MapPin className="w-4 h-4 text-[#68C29F]" /> Dubai: DIFC Precinct</span>
+              <span className="hidden sm:inline-flex items-center gap-2"><MapPin className="w-4 h-4 text-[#68C29F]" /> Mumbai: Turner Road, Bandra (W)</span>
             </div>
 
             <div className="flex items-center gap-6">
               <a
-                href="mailto:concierge@vaswanigroup.com"
+                href={`mailto:${CONTACT.email}`}
                 onMouseEnter={() => setCursorVariant('pointer')}
                 onMouseLeave={resetCursor}
                 className="flex items-center gap-2 hover:text-[#68C29F] transition-colors"
               >
                 <Mail className="w-4 h-4" />
-                <span>concierge@vaswanigroup.com</span>
+                <span>{CONTACT.email}</span>
               </a>
               <a
-                href="tel:+918049111000"
+                href={`tel:${CONTACT.phoneTel}`}
                 onMouseEnter={() => setCursorVariant('pointer')}
                 onMouseLeave={resetCursor}
                 className="flex items-center gap-2 hover:text-[#68C29F] transition-colors"
               >
                 <Phone className="w-4 h-4" />
-                <span>+91 80 4911 1000</span>
+                <span>{CONTACT.phoneDisplay}</span>
               </a>
             </div>
           </div>

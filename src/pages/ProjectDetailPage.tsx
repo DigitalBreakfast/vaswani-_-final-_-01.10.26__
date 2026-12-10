@@ -584,18 +584,18 @@ export const ProjectDetailPage: React.FC = () => {
         )}
 
         {/* ───────────────────────────────────────────────────────────── */}
-        {/* 8. SCHEDULE PRIVATE ADVISORY / SITE CONSULTATION               */}
+        {/* 8. SITE VISIT / ENQUIRY                                         */}
         {/* ───────────────────────────────────────────────────────────── */}
         <section className="rounded-[32px] sm:rounded-[40px] bg-[#1C443B] text-white p-8 sm:p-12 lg:p-16 relative overflow-hidden shadow-2xl">
           <div className="relative z-10 max-w-3xl space-y-6">
             <span className="font-sans text-[12px] sm:text-[13px] tracking-[0.25em] uppercase text-[#E8DFD1] font-semibold block">
-              PRIVATE CONSULTATION
+              SITE VISIT
             </span>
             <h2 className="font-editorial text-[36px] sm:text-[48px] lg:text-[56px] font-light leading-[1.08] tracking-tight text-[#FAF8F5]">
               Experience {project.name} in person.
             </h2>
             <p className="font-sans text-[16px] sm:text-[18px] text-[#D8E6E0] font-light leading-relaxed">
-              Residences at {project.name} have been handed over. Schedule a private walkthrough of available opportunities or consult with our advisory team.
+              Residences at {project.name} have been handed over. Get in touch with our sales team to enquire about available opportunities.
             </p>
 
             <div className="pt-4 flex flex-wrap items-center gap-4">
@@ -605,7 +605,7 @@ export const ProjectDetailPage: React.FC = () => {
                 onMouseLeave={resetCursor}
                 className="px-8 py-4 rounded-full bg-[#FAF8F5] hover:bg-white text-[#1C443B] font-sans text-[14px] uppercase tracking-wider font-semibold transition-all cursor-pointer shadow-lg hover:scale-105 active:scale-95"
               >
-                Schedule Private Viewing
+                Enquire Now
               </button>
 
               <button

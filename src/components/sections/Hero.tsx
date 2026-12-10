@@ -267,7 +267,24 @@ export const Hero: React.FC = () => {
       {/* ───────────────────────────────────────────────────────────── */}
       {/* 3. HERO CONTENT LAYER (MINIMAL FULL-CANVAS PRESENTATION)      */}
       {/* ───────────────────────────────────────────────────────────── */}
-      <div className="relative w-full max-w-[1440px] mx-auto my-auto z-10 pointer-events-none" />
+      <div className="relative w-full max-w-[1440px] mx-auto my-auto z-10 pointer-events-none flex justify-center px-6 sm:px-10">
+        <AnimatePresence>
+          {currentSlide === 0 && (
+            <motion.p
+              key="brand-line"
+              initial={{ opacity: 0, y: 14 }}
+              animate={{ opacity: 1, y: 0, transition: { duration: 1.2, delay: 1.5, ease: [0.16, 1, 0.3, 1] } }}
+              exit={{ opacity: 0, transition: { duration: 0.5 } }}
+              className="max-w-[760px] text-center font-editorial text-[26px] sm:text-[34px] lg:text-[42px] font-light leading-[1.2] text-white drop-shadow-[0_2px_24px_rgba(0,0,0,0.55)]"
+            >
+              A home is more than what you see. It is what generations come to cherish.
+              <span className="block mt-4 font-sans text-[14px] sm:text-[16px] tracking-[0.04em] text-white/85">
+                That&rsquo;s why we build it with quality, thoughtful design and enduring craftsmanship.
+              </span>
+            </motion.p>
+          )}
+        </AnimatePresence>
+      </div>
 
       {/* ───────────────────────────────────────────────────────────── */}
       {/* 4. BOTTOM BAR: 3-SCROLL PROGRESS TABS & SCROLL DOWN           */}

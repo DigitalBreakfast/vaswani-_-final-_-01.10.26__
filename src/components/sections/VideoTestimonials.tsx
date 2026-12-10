@@ -121,13 +121,13 @@ export const VideoTestimonials: React.FC = () => {
               VOICES OF OUR RESIDENTS
             </span>
             <h2 className="font-editorial text-[38px] sm:text-[50px] lg:text-[62px] font-light leading-[1.08] text-white tracking-tight">
-              VIDEO TESTIMONIALS
+              Voices of Trust.
             </h2>
           </div>
 
           <div className="shrink-0 flex items-center gap-2 text-[13px] font-sans text-white/70 uppercase tracking-wider">
             <span className="inline-block w-2 h-2 rounded-full bg-[#C4A265] animate-pulse" />
-            <span>Watch Resident Stories</span>
+            <span>Their Experience. Our Reward.</span>
           </div>
         </div>
 

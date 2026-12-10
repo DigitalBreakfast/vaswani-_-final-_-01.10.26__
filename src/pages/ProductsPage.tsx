@@ -113,8 +113,8 @@ export const ProductsPage: React.FC = () => {
 
   const TABS: { id: PortfolioCategory; label: string }[] = [
     { id: 'Rising now', label: 'Rising now' },
-    { id: 'Recently handed over', label: 'Recently Handed Over' },
-    { id: 'Delivered', label: 'Delivered' },
+    { id: 'Recently handed over', label: 'Delivered' },
+    { id: 'Delivered', label: 'Completed' },
   ];
 
   const getCategoryCount = (catId: PortfolioCategory) =>
@@ -207,7 +207,7 @@ export const ProductsPage: React.FC = () => {
               </h2>
             </div>
 
-            {/* Three Categories Preserved in requested order: Rising now / Recently Handed Over / Delivered */}
+            {/* Three Categories Preserved in requested order: Rising now / Delivered / Completed */}
             <div className="inline-flex flex-wrap items-center gap-1.5 sm:gap-2 p-1.5 rounded-full bg-[#1C443B]/[0.04] border border-[#1C443B]/10 backdrop-blur-sm shadow-[inset_0_1px_3px_rgba(28,68,59,0.04)]">
               {TABS.map(({ id, label }) => {
                 const isActive = activeTab === id;

@@ -17,6 +17,7 @@ export const Footer: React.FC = () => {
     { label: 'Home', path: '/' },
     { label: 'About', path: '/about' },
     { label: 'Projects', path: '/products' },
+    { label: 'Redevelopment', path: '/redevelopment' },
     { label: 'Contact', path: '/contact' },
     { label: 'Enquire', isEnquiry: true },
   ];
@@ -185,12 +186,12 @@ export const Footer: React.FC = () => {
 
               <p>
                 <a
-                  href="mailto:sales.mumbai@vaswanigroup.com"
+                  href={`mailto:${CONTACT.email}`}
                   onMouseEnter={() => setCursorVariant('pointer')}
                   onMouseLeave={resetCursor}
                   className="group relative inline-block py-1 text-white/70 hover:text-white transition-colors duration-300"
                 >
-                  <span>sales.mumbai@vaswanigroup.com</span>
+                  <span>{CONTACT.email}</span>
                   <span className="absolute left-0 bottom-0 w-0 h-[1px] bg-white/70 transition-all duration-300 group-hover:w-full" />
                 </a>
               </p>

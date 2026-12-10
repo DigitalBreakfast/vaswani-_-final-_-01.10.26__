@@ -39,7 +39,7 @@ export const WhereItAllBegan: React.FC = () => {
     <section
       id="where-it-all-began"
       className="relative w-full text-[#135A5C] py-28 sm:py-36 md:py-44 lg:py-48 px-6 sm:px-10 lg:px-16 select-none overflow-hidden"
-      aria-label="Where It All Began — Vaswani Founding Story"
+      aria-label="The Beginning of a Belief — Vaswani Founding Story"
     >
       {/* Subtle warm architectural ambient glow */}
       <div className="absolute top-1/2 left-0 -translate-y-1/2 w-96 h-96 bg-[#1A4E40]/5 rounded-full blur-3xl pointer-events-none" />
@@ -170,23 +170,27 @@ export const WhereItAllBegan: React.FC = () => {
 
               {/* Section Heading - Level 02: 56px desktop, 44px tablet, 36px mobile */}
               <h2 className="font-editorial text-[36px] md:text-[44px] lg:text-[56px] font-light leading-[1.1] tracking-tight text-[#135A5C]">
-                Where It All <br />
-                <span className="italic font-normal text-[#1A4E40]">Began</span>
+                The Beginning <br />
+                <span className="italic font-normal text-[#1A4E40]">of a Belief</span>
               </h2>
             </div>
 
             {/* Supporting Copy */}
             <div className="space-y-6 font-sans text-[17px] sm:text-[18px] text-[#2C4A40] font-light leading-[1.75] max-w-[580px]">
               <p>
-                In 1985, two men who had spent years beside buyers and developers saw what was missing. Layouts were compared and locations weighed. Yet something always felt unresolved: a detail overlooked, a promise stretched, a compromise quietly accepted.
-              </p>
-              
-              <p>
-                That gap stayed with Ramesh and Maniklal Vaswani. They founded the Group to close it.
+                In 1985, two men who had spent years understanding the perspectives of homebuyers and developers recognised a gap that went beyond location, layouts or specifications. It was the gap between what people aspired for and what they were actually offered. A compromise in design, a promise left unfulfilled, or a detail that mattered more than it seemed &mdash; they believed a better way was possible.
               </p>
 
               <p>
-                They believed a family does not invest in square footage. A family places its trust in the people behind the building. So they built the company on discipline in planning, clarity in conversation and accountability in everything they delivered.
+                That conviction stayed with Mr. Ramesh Vaswani and Mr. Maniklal Vaswani. And from their desire to bridge this gap emerged Vaswani Group, founded on a simple yet enduring philosophy &mdash; to create spaces that truly matter.
+              </p>
+
+              <p>
+                For them, a home was never merely about square footage. It was about the trust people place in those who build it, the relationships that shape the journey, and the lives that unfold within those walls.
+              </p>
+
+              <p>
+                Their vision of delivering better has since been guided by three timeless principles &mdash; <strong className="font-medium">discipline in planning, clarity in every conversation, and accountability in every commitment.</strong> Principles that continue to define not just what they build, but who they are.
               </p>
             </div>
 

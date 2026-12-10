@@ -84,11 +84,11 @@ export const AboutHero: React.FC<AboutHeroProps> = () => {
             transition={{ duration: 1.1, delay: 0.25, ease: [0.16, 1, 0.3, 1] }}
             className="font-editorial text-[52px] md:text-[72px] lg:text-[88px] font-light leading-[1.02] tracking-tight text-[#1C443B]"
           >
-            <span className="block">Building Places That</span>
+            <span className="block">Building</span>
             <span className="block mt-1 sm:mt-2">
-              Simply Feel{' '}
+              marquee spaces{' '}
               <span className="italic font-normal text-[#9E6D38]">
-                Right.
+                since 1985.
               </span>
             </span>
           </motion.h1>
@@ -101,10 +101,16 @@ export const AboutHero: React.FC<AboutHeroProps> = () => {
             className="space-y-5 font-sans text-[20px] md:text-[22px] lg:text-[24px] text-[#1C443B]/85 font-normal leading-[1.55] max-w-[720px]"
           >
             <p>
-              Some homes impress you at the door. Others settle around you, slowly, until you cannot imagine living anywhere else. We have spent four decades building the second kind.
+              A legacy spanning 40+ years, 11.3 Mn+ sq. ft. and 72 projects delivered and under construction, across Mumbai and Bengaluru, Vaswani Group is shaping the cityscape through thoughtfully crafted residential and commercial developments. From South Mumbai to Borivali, its footprint reflects a commitment to quality, purposeful design and enduring value.
             </p>
             <p className="text-[#1C443B]/75 pt-1">
-              From the first conversation to the day the keys change hands, every step is shaped to feel unhurried, considered and entirely your own.
+              Evolving as a key real estate brand in the space of redevelopment, it brings a deeper understanding of the emotional connection people share with their homes, the communities they belong to and the aspirations that shape their future.
+            </p>
+            <p className="text-[#1C443B]/75 pt-1">
+              At Vaswani Group, customer satisfaction remains at the heart of everything we do. We strive to create a sense of pride, security and comfort among everyone associated with us, building relationships that endure well beyond possession.
+            </p>
+            <p className="text-[#1C443B]/75 pt-1">
+              We don&rsquo;t just build spaces. We create places, experiences and a sense of belonging that simply feel right.
             </p>
           </motion.div>
 

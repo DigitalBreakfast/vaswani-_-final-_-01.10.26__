@@ -129,10 +129,10 @@ export const HomeownerStories: React.FC = () => {
             className="max-w-2xl space-y-2"
           >
             <span className="font-sans text-[13px] sm:text-[14px] tracking-[0.25em] uppercase text-[#135A5C]/70 font-semibold block">
-              VOICES OF OUR RESIDENTS
+              The Words That Matter Most.
             </span>
-            <h2 className="font-editorial text-[38px] sm:text-[48px] lg:text-[58px] font-light leading-[1.08] text-[#135A5C] tracking-tight">
-              Told by the people who live here.
+            <h2 className="font-editorial text-[30px] sm:text-[38px] lg:text-[46px] font-light leading-[1.12] text-[#135A5C] tracking-tight max-w-[860px]">
+              Nothing speaks of our journey better than the experiences of those who have lived it.
             </h2>
           </motion.div>
 
